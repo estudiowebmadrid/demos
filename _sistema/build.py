@@ -8,6 +8,7 @@ La carpeta de salida es el campo "slug" del JSON, en la raiz del repositorio.
 """
 import json
 import math
+import re
 import sys
 from pathlib import Path
 from urllib.parse import quote_plus
@@ -150,6 +151,17 @@ for _k, (_v, _m, _f) in VITRINA.items():
     TEMAS[_k].update({"vitrina": _v, "mascara": _m, "fantasma": _f})
 
 
+def url_foto(f: str, w: int, h: int, q: int) -> str:
+    """Admite: id de Unsplash, URL de Google (googleusercontent) o ruta local relativa a la demo."""
+    f = str(f)
+    if "googleusercontent.com" in f:
+        base = re.sub(r"=[^/=]*$", "", f) if re.search(r"=[whsk][^/]*$", f) else f
+        return f"{base}=w{w}-h{h}-c-k-no"
+    if f.startswith("http") or f.startswith("/") or "/" in f or f.endswith((".jpg", ".jpeg", ".png", ".webp")):
+        return f
+    return f"https://images.unsplash.com/photo-{f}?auto=format&fit=crop&w={w}&h={h}&q={q}"
+
+
 def solo_digitos(tel: str) -> str:
     return "".join(c for c in tel if c.isdigit())
 
@@ -178,6 +190,7 @@ def main():
     env = Environment(loader=FileSystemLoader(SISTEMA), autoescape=select_autoescape(["html"]))
     env.filters["cos"] = math.cos
     env.filters["sin"] = math.sin
+    env.filters["foto"] = url_foto
     rutas = [Path(a) if Path(a).is_absolute() else SISTEMA / a for a in sys.argv[1:]] or sorted((SISTEMA / "datos").glob("*.json"))
     for r in rutas:
         print("ok", construir(r, env).relative_to(RAIZ))

@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex, nofollow">
 <title>{{ nombre }} · {{ ciudad }}</title>
 <meta name="description" content="{{ lema }}">
@@ -235,7 +236,7 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;b
       {% elif opng %}
       <img class="png" src="/demos/_sistema/objetos/{{ opng }}" alt="" fetchpriority="high">
       {% else %}
-      <div class="marco">{% for f in fotos_todas[:esc|length + 1] %}<img class="{{ 'on' if loop.first }}" src="{{ U }}{{ f }}?auto=format&fit=crop&w=1100&h=1375&q=78" alt="" {% if loop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>{% endfor %}</div>
+      <div class="marco">{% for f in fotos_todas[:esc|length + 1] %}<img class="{{ 'on' if loop.first }}" src="{{ f|foto(1100,1375,78) }}" alt="" {% if loop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>{% endfor %}</div>
       {% endif %}
     </div>
 
@@ -276,7 +277,7 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;b
     <div class="paneles rev">
       {% for s in servicios[:4] %}
       <a class="panel{{ ' on' if loop.first }}" href="{{ wa_link or tel_link }}" target="_blank" rel="noopener">
-        <img src="{{ U }}{{ fotos_todas[(loop.index0 + 1) % fotos_todas|length] }}?auto=format&fit=crop&w=1400&h=1100&q=75" alt="" loading="lazy">
+        <img src="{{ fotos_todas[(loop.index0 + 1) % fotos_todas|length]|foto(1400,1100,75) }}" alt="" loading="lazy">
         <span class="vert">{{ s.nombre }}</span>
         <span class="txt"><b>{{ s.nombre }}</b>{% if s.desc %}<span>{{ s.desc }}</span>{% endif %}</span>
       </a>
@@ -289,7 +290,7 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;b
   <div class="env">
     <div class="sec-cab rev">{% set hay_precios = servicios|selectattr("precio")|list|length > 0 %}<h2>{{ "Servicios y precios" if hay_precios else "Lo que hacemos" }}</h2><p class="mini">{{ "Precios orientativos. Te confirmamos el tuyo por WhatsApp." if hay_precios else "Pregúntanos por cualquier servicio." }}</p></div>
     <ul class="lista">
-      {% for s in servicios %}<li class="rev" data-img="{{ U }}{{ fotos_todas[loop.index0 % fotos_todas|length] }}?auto=format&fit=crop&w=520&h=650&q=70"><span class="n">{{ '%02d' % loop.index }}</span><span class="nom">{{ s.nombre }}</span><span class="pre">{{ s.precio or '' }}</span>{% if s.desc %}<span class="desc">{{ s.desc }}</span>{% endif %}</li>{% endfor %}
+      {% for s in servicios %}<li class="rev" data-img="{{ fotos_todas[loop.index0 % fotos_todas|length]|foto(520,650,70) }}"><span class="n">{{ '%02d' % loop.index }}</span><span class="nom">{{ s.nombre }}</span><span class="pre">{{ s.precio or '' }}</span>{% if s.desc %}<span class="desc">{{ s.desc }}</span>{% endif %}</li>{% endfor %}
     </ul>
   </div>
   <div class="flotante" id="flotante" aria-hidden="true"><img alt=""></div>
