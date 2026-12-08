@@ -32,15 +32,18 @@
  "servicios": [
   {
    "nombre": "Croquetas de jamón, 8 unidades",
-   "precio": "9 €"
+   "precio": "9 €",
+   "palabra": "Croqueta"
   },
   {
    "nombre": "Ensaladilla rusa",
-   "precio": "8 €"
+   "precio": "8 €",
+   "palabra": "Ensaladilla"
   },
   {
    "nombre": "Callos a la madrileña",
-   "precio": "12 €"
+   "precio": "12 €",
+   "palabra": "Callos"
   },
   {
    "nombre": "Cachopo para dos",

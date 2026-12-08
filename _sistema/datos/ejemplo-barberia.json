@@ -14,15 +14,18 @@
  "servicios": [
   {
    "nombre": "Corte",
-   "precio": "14 €"
+   "precio": "14 €",
+   "palabra": "Corte"
   },
   {
    "nombre": "Degradado",
-   "precio": "16 €"
+   "precio": "16 €",
+   "palabra": "Fade"
   },
   {
    "nombre": "Corte y barba",
-   "precio": "22 €"
+   "precio": "22 €",
+   "palabra": "Barba"
   },
   {
    "nombre": "Arreglo de barba con toalla caliente",

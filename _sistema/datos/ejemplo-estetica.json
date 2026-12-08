@@ -17,17 +17,20 @@
   {
    "nombre": "Manicura semipermanente",
    "precio": "25 €",
-   "desc": "Dura tres semanas sin levantarse."
+   "desc": "Dura tres semanas sin levantarse.",
+   "palabra": "Manicura"
   },
   {
    "nombre": "Uñas de gel",
    "precio": "40 €",
-   "desc": "Esculpidas a tu medida, con el diseño que traigas."
+   "desc": "Esculpidas a tu medida, con el diseño que traigas.",
+   "palabra": "Gel"
   },
   {
    "nombre": "Lifting de pestañas",
    "precio": "45 €",
-   "desc": "Rizo natural durante seis semanas, sin extensiones."
+   "desc": "Rizo natural durante seis semanas, sin extensiones.",
+   "palabra": "Pestañas"
   },
   {
    "nombre": "Limpieza facial profunda",

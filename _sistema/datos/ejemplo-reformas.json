@@ -16,17 +16,20 @@
   {
    "nombre": "Reforma integral de piso",
    "precio": "desde 450 €/m²",
-   "desc": "Nos encargamos de todo: licencia, demolición, instalaciones y acabados."
+   "desc": "Nos encargamos de todo: licencia, demolición, instalaciones y acabados.",
+   "palabra": "Piso"
   },
   {
    "nombre": "Reforma de baño",
    "precio": "desde 4.900 €",
-   "desc": "Cambio de bañera por plato de ducha en dos días."
+   "desc": "Cambio de bañera por plato de ducha en dos días.",
+   "palabra": "Baño"
   },
   {
    "nombre": "Reforma de cocina",
    "precio": "desde 6.500 €",
-   "desc": "Muebles, encimera, electrodomésticos y alicatado."
+   "desc": "Muebles, encimera, electrodomésticos y alicatado.",
+   "palabra": "Cocina"
   },
   {
    "nombre": "Pintura y alisado de paredes",

@@ -14,17 +14,20 @@
   {
    "nombre": "Cambio de aceite y filtros",
    "precio": "desde 69 €",
-   "desc": "Aceite homologado para tu modelo, sin perder la garantía del fabricante."
+   "desc": "Aceite homologado para tu modelo, sin perder la garantía del fabricante.",
+   "palabra": "Aceite"
   },
   {
    "nombre": "Pre-ITV",
    "precio": "35 €",
-   "desc": "Revisamos luces, frenos y emisiones para que pases a la primera."
+   "desc": "Revisamos luces, frenos y emisiones para que pases a la primera.",
+   "palabra": "ITV"
   },
   {
    "nombre": "Frenos",
    "precio": "desde 90 €",
-   "desc": "Pastillas y discos, con prueba en carretera incluida."
+   "desc": "Pastillas y discos, con prueba en carretera incluida.",
+   "palabra": "Frenos"
   },
   {
    "nombre": "Diagnosis electrónica",

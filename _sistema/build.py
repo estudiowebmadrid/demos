@@ -132,6 +132,21 @@ TEMAS = {
 }
 
 
+# Ajustes de la plantilla limpia (vitrina con estados, mascara de foto, palabra fantasma)
+VITRINA = {
+    "taller": ([["#16181B", "#FFFFFF"], ["#1D2126", "#FFFFFF"], ["#16181B", "#FFFFFF"], ["#20252B", "#FFFFFF"]], "circulo", "Taller"),
+    "barberia": ([["#121C18", "#FFFFFF"], ["#18261F", "#FFFFFF"], ["#241A15", "#FFFFFF"], ["#121C18", "#FFFFFF"]], "arco", "Barbería"),
+    "clinica": ([["#F3F7F7", "#14353A"], ["#E5F0EF", "#14353A"], ["#ECF2F6", "#14353A"], ["#F3F7F7", "#14353A"]], "arco", "Fisio"),
+    "restaurante": ([["#F3EDE4", "#2A1E17"], ["#EFE3D1", "#2A1E17"], ["#F1E6D8", "#2A1E17"], ["#F3EDE4", "#2A1E17"]], "arco", "Cocina"),
+    "tatuaje": ([["#111013", "#FFFFFF"], ["#191317", "#FFFFFF"], ["#121518", "#FFFFFF"], ["#111013", "#FFFFFF"]], "recto", "Tattoo"),
+    "reformas": ([["#F1F0ED", "#1E2224"], ["#E8E5DF", "#1E2224"], ["#ECEAE6", "#1E2224"], ["#F1F0ED", "#1E2224"]], "recto", "Reforma"),
+    "estetica": ([["#F7F0F0", "#3B1F2B"], ["#F1E3E5", "#3B1F2B"], ["#F4ECEF", "#3B1F2B"], ["#F7F0F0", "#3B1F2B"]], "arco", "Belleza"),
+    "gimnasio": ([["#111215", "#FFFFFF"], ["#171A21", "#FFFFFF"], ["#111215", "#FFFFFF"], ["#191C23", "#FFFFFF"]], "recto", "Train"),
+}
+for _k, (_v, _m, _f) in VITRINA.items():
+    TEMAS[_k].update({"vitrina": _v, "mascara": _m, "fantasma": _f})
+
+
 def solo_digitos(tel: str) -> str:
     return "".join(c for c in tel if c.isdigit())
 

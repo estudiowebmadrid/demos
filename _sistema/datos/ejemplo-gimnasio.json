@@ -17,17 +17,20 @@
   {
    "nombre": "Clase de prueba",
    "precio": "gratis",
-   "desc": "Ven a una clase y decide después."
+   "desc": "Ven a una clase y decide después.",
+   "palabra": "Prueba"
   },
   {
    "nombre": "Bono 2 días por semana",
    "precio": "49 €/mes",
-   "desc": "Ideal si empiezas o vienes de una lesión."
+   "desc": "Ideal si empiezas o vienes de una lesión.",
+   "palabra": "Fuerza"
   },
   {
    "nombre": "Tarifa libre",
    "precio": "69 €/mes",
-   "desc": "Todas las clases que quieras, de 7:00 a 22:00."
+   "desc": "Todas las clases que quieras, de 7:00 a 22:00.",
+   "palabra": "Libre"
   },
   {
    "nombre": "Entrenamiento personal",

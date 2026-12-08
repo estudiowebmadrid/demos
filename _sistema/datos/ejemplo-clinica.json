@@ -16,17 +16,20 @@
   {
    "nombre": "Primera valoración",
    "precio": "40 €",
-   "desc": "Exploración completa y plan de tratamiento por escrito."
+   "desc": "Exploración completa y plan de tratamiento por escrito.",
+   "palabra": "Valora"
   },
   {
    "nombre": "Sesión de fisioterapia",
    "precio": "45 €",
-   "desc": "Una hora de tratamiento manual con el mismo fisio de principio a fin."
+   "desc": "Una hora de tratamiento manual con el mismo fisio de principio a fin.",
+   "palabra": "Fisio"
   },
   {
    "nombre": "Osteopatía",
    "precio": "50 €",
-   "desc": "Para dolores que vuelven: columna, mandíbula y cefaleas."
+   "desc": "Para dolores que vuelven: columna, mandíbula y cefaleas.",
+   "palabra": "Osteo"
   },
   {
    "nombre": "Lesiones deportivas",

@@ -15,15 +15,18 @@
  "servicios": [
   {
    "nombre": "Cuéntanos la idea",
-   "desc": "Escríbenos por WhatsApp con la idea, la zona y el tamaño aproximado."
+   "desc": "Escríbenos por WhatsApp con la idea, la zona y el tamaño aproximado.",
+   "palabra": "Idea"
   },
   {
    "nombre": "Diseño a medida",
-   "desc": "Te enseñamos el boceto y lo ajustamos hasta que sea exactamente lo que quieres."
+   "desc": "Te enseñamos el boceto y lo ajustamos hasta que sea exactamente lo que quieres.",
+   "palabra": "Boceto"
   },
   {
    "nombre": "Sesión",
-   "desc": "Material estéril de un solo uso y el tiempo que haga falta, sin prisas."
+   "desc": "Material estéril de un solo uso y el tiempo que haga falta, sin prisas.",
+   "palabra": "Tinta"
   },
   {
    "nombre": "Cuidados",
