@@ -652,7 +652,7 @@ if (sec) {
       suave += (progreso - suave) * (quieto ? 1 : .08);
       const pos = suave * N, k = Math.min(N - 1, Math.floor(pos)), f = pos - k;
       const bx = movil() ? 0 : lerp(1.1, -1.2, Math.sin(suave * Math.PI * N * .5) * .5 + .5) * 0 + (movil() ? 0 : -.2);
-      bolsa.position.set(movil() ? 0 : -.6, -.2 + Math.sin(t * 1.1) * .06 + (movil() ? .6 : 0), 0);
+      bolsa.position.set(movil() ? 0 : .15, .15 + Math.sin(t * 1.1) * .06 + (movil() ? .6 : 0), 0);
       bolsa.rotation.y = -.5 + suave * Math.PI * 2.2 + (quieto ? 0 : Math.sin(t * .6) * .05);
       bolsa.rotation.z = Math.sin(suave * Math.PI * 3) * .12; bolsa.rotation.x = .06 + Math.sin(suave * Math.PI * 2) * .08;
       const s = movil() ? .8 : 1; bolsa.scale.setScalar(s);
