@@ -19,7 +19,7 @@ RAIZ = SISTEMA.parent
 
 TEMAS = {
     "taller": {
-        "foto_hero": "1676018366904-c083ed678e60", "fotos_escenas": ["1670645948617-f06d0d4a92d0", "1616788902258-138db56fe7e5", "1723099971299-3789db53604c"], "objeto_foto": {"id": "1760836395840-fdfebd413333", "escala": 1.04},
+        "foto_hero": "1676018366904-c083ed678e60", "fotos_escenas": ["1670645948617-f06d0d4a92d0", "1616788902258-138db56fe7e5", "1723099971299-3789db53604c"], "objeto_foto": {"id": "1760836395840-fdfebd413333", "escala": 1.16},
         "etiqueta": "Taller mecánico",
         "objeto": "rueda", "escenas": [["#1F3A5F", "#FFFFFF"], ["#F2C230", "#1E2328"], ["#1E2328", "#FFFFFF"]], "particula": "#F2C230",
         "fuentes": "family=Barlow+Condensed:wght@500;700;800&family=Barlow:wght@400;500;600",
@@ -71,7 +71,7 @@ TEMAS = {
         "titulo_servicios": "Tratamientos",
     },
     "restaurante": {
-        "foto_hero": "1780639026821-f680fae0d99d", "fotos_escenas": ["1590426556824-5d005c1d0ece", "1776191707227-109f5f3f09d3", "1625418277638-6db2d521a78c"], "objeto_foto": {"id": "1642706348960-da150137a687", "escala": 1.12},
+        "foto_hero": "1780639026821-f680fae0d99d", "fotos_escenas": ["1590426556824-5d005c1d0ece", "1776191707227-109f5f3f09d3", "1625418277638-6db2d521a78c"],
         "etiqueta": "Restaurante",
         "objeto": "cuenco", "escenas": [["#5B6B2F", "#FFFFFF"], ["#E0A526", "#2A1E17"], ["#2A1E17", "#FBFAF6"]], "particula": "#E0A526",
         "fuentes": "family=Young+Serif&family=Karla:wght@400;500;700",
