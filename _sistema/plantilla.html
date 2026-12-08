@@ -279,6 +279,7 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     const idx = Math.min(escenas.length - 1, Math.floor(p * escenas.length));
     prog.style.setProperty('--p', (p * 100) + '%');
     if (escObj && !quieto) { escObj.style.setProperty('--rot', ((p - 0.5) * 8) + 'deg'); escObj.style.setProperty('--esc', 0.92 + Math.sin(p * Math.PI) * 0.1); }
+    barra.style.color = (r.top <= 0 && r.bottom > 80) ? escenas[idx].dataset.fg : '';
     if (idx !== actual) {
       actual = idx;
       escenas.forEach((e, i) => e.classList.toggle('activa', i === idx));
