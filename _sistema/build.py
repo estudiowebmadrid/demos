@@ -105,6 +105,30 @@ TEMAS = {
         "cta": "Pedir presupuesto por WhatsApp",
         "titulo_servicios": "Cómo trabajamos",
     },
+    "reformas": {
+        "etiqueta": "Reformas", "foto_hero": "1786053538161-501fbdd89629", "fotos_escenas": ["1505798577917-a65157d3320a", "1768839725085-829e6ac7ac26", "1769326541248-5e09a8ace25b"],
+        "escenas": [["#22313F", "#FFFFFF"], ["#E8B04B", "#1E2224"], ["#D9D4CC", "#1E2224"]], "particula": "#E8B04B",
+        "fuentes": "family=Archivo:wdth,wght@62..125,400..800",
+        "display": "'Archivo', sans-serif", "texto": "'Archivo', sans-serif",
+        "fondo": "#EEECE8", "superficie": "#F7F6F3", "tinta": "#1E2224", "principal": "#22313F", "acento": "#E8B04B", "suave": "#5B6166",
+        "radio": "2px", "cta": "Pedir presupuesto por WhatsApp", "titulo_servicios": "Trabajos",
+    },
+    "estetica": {
+        "etiqueta": "Centro de estética", "foto_hero": "1633681926022-84c23e8cb2d6", "fotos_escenas": ["1632345031435-8727f6897d53", "1604654894610-df63bc536371", "1775500835259-d3b3f6d6e2f2"],
+        "escenas": [["#3B1F2B", "#FFFFFF"], ["#E8C4C4", "#3B1F2B"], ["#F1EEF3", "#3B1F2B"]], "particula": "#E8C4C4",
+        "fuentes": "family=Marcellus&family=Jost:wght@400;500;600",
+        "display": "'Marcellus', serif", "texto": "'Jost', sans-serif",
+        "fondo": "#F1EEF3", "superficie": "#FAF8FB", "tinta": "#2B1720", "principal": "#3B1F2B", "acento": "#E8C4C4", "suave": "#6E5A64",
+        "radio": "999px", "cta": "Pedir cita por WhatsApp", "titulo_servicios": "Tratamientos",
+    },
+    "gimnasio": {
+        "etiqueta": "Gimnasio", "foto_hero": "1689877020200-403d8542d95d", "fotos_escenas": ["1758875570600-8daf8d2f05f3", "1632077804406-188472f1a810", "1771270786606-f5a0e57db762"],
+        "escenas": [["#15171A", "#FFFFFF"], ["#2B59FF", "#FFFFFF"], ["#E9EAEC", "#15171A"]], "particula": "#2B59FF",
+        "fuentes": "family=Anton&family=Inter+Tight:wght@400;500;700",
+        "display": "'Anton', sans-serif", "texto": "'Inter Tight', sans-serif",
+        "fondo": "#F2F3F5", "superficie": "#FFFFFF", "tinta": "#15171A", "principal": "#2B59FF", "acento": "#2B59FF", "suave": "#5A6069",
+        "radio": "6px", "cta": "Clase de prueba por WhatsApp", "titulo_servicios": "Tarifas",
+    },
 }
 
 

@@ -1,0 +1,70 @@
+{
+ "slug": "_plantillas/ejemplo-reformas",
+ "sector": "reformas",
+ "nombre": "Reformas Medina",
+ "titular": "Reformas|Medina",
+ "barrio": "Carabanchel",
+ "ciudad": "Madrid",
+ "cierre": "¿Qué quieres cambiar?",
+ "lema": "Cocinas, baños y pisos completos con presupuesto cerrado por escrito y fecha de entrega que se cumple.",
+ "direccion": "Calle del General Ricardos 120, 28019 Madrid",
+ "telefono": "600 000 000",
+ "whatsapp": "600000000",
+ "nota": "4,8",
+ "num_opiniones": 96,
+ "servicios": [
+  {
+   "nombre": "Reforma integral de piso",
+   "precio": "desde 450 €/m²",
+   "desc": "Nos encargamos de todo: licencia, demolición, instalaciones y acabados."
+  },
+  {
+   "nombre": "Reforma de baño",
+   "precio": "desde 4.900 €",
+   "desc": "Cambio de bañera por plato de ducha en dos días."
+  },
+  {
+   "nombre": "Reforma de cocina",
+   "precio": "desde 6.500 €",
+   "desc": "Muebles, encimera, electrodomésticos y alicatado."
+  },
+  {
+   "nombre": "Pintura y alisado de paredes",
+   "precio": "desde 9 €/m²",
+   "desc": "Quitamos el gotelé sin polvo por toda la casa."
+  },
+  {
+   "nombre": "Fontanería y electricidad",
+   "precio": "a consultar",
+   "desc": "Boletines, cuadros eléctricos y cambio de tuberías."
+  }
+ ],
+ "opiniones": [
+  {
+   "autor": "Marta G.",
+   "texto": "Nos reformaron el piso entero en siete semanas, justo lo que dijeron. El presupuesto no se movió."
+  },
+  {
+   "autor": "Luis R.",
+   "texto": "Limpios, puntuales y te mandan fotos del avance por WhatsApp cada día."
+  },
+  {
+   "autor": "Pilar S.",
+   "texto": "El baño quedó precioso. Repetiremos con la cocina."
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "8:00 a 18:00"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "9:00 a 13:00 (visitas)"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "Cerrado"
+  }
+ ]
+}

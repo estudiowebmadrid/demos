@@ -1,0 +1,71 @@
+{
+ "slug": "_plantillas/ejemplo-gimnasio",
+ "sector": "gimnasio",
+ "nombre": "Box Norte",
+ "titular": "Box|Norte",
+ "barrio": "Tetuán",
+ "ciudad": "Madrid",
+ "cierre": "¿Empezamos el lunes?",
+ "lema": "Entrenamiento funcional en grupos de máximo 12 personas, con un entrenador que te corrige cada repetición.",
+ "direccion": "Calle de Bravo Murillo 300, 28020 Madrid",
+ "telefono": "600 000 000",
+ "whatsapp": "600000000",
+ "instagram": "boxnorte",
+ "nota": "4,9",
+ "num_opiniones": 178,
+ "servicios": [
+  {
+   "nombre": "Clase de prueba",
+   "precio": "gratis",
+   "desc": "Ven a una clase y decide después."
+  },
+  {
+   "nombre": "Bono 2 días por semana",
+   "precio": "49 €/mes",
+   "desc": "Ideal si empiezas o vienes de una lesión."
+  },
+  {
+   "nombre": "Tarifa libre",
+   "precio": "69 €/mes",
+   "desc": "Todas las clases que quieras, de 7:00 a 22:00."
+  },
+  {
+   "nombre": "Entrenamiento personal",
+   "precio": "35 €/sesión",
+   "desc": "Una hora solo para ti, con plan y seguimiento."
+  },
+  {
+   "nombre": "Plan de nutrición",
+   "precio": "40 €",
+   "desc": "Revisión mensual con la nutricionista del centro."
+  }
+ ],
+ "opiniones": [
+  {
+   "autor": "Sergio T.",
+   "texto": "En seis meses he bajado 9 kilos y nunca me había enganchado a un gimnasio así."
+  },
+  {
+   "autor": "Laura V.",
+   "texto": "Grupos pequeños y entrenadores que te conocen por tu nombre. Se nota."
+  },
+  {
+   "autor": "Pablo J.",
+   "texto": "Ambiente buenísimo y las clases a primera hora me salvan el día."
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "7:00 a 22:00"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "9:00 a 14:00"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "Cerrado"
+  }
+ ]
+}

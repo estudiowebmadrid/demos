@@ -1,0 +1,70 @@
+{
+ "slug": "_plantillas/ejemplo-estetica",
+ "sector": "estetica",
+ "nombre": "Estudio Alma",
+ "titular": "Estudio|Alma",
+ "barrio": "Salamanca",
+ "ciudad": "Madrid",
+ "cierre": "¿Te reservamos un hueco?",
+ "lema": "Manicura, pestañas y tratamientos faciales en un estudio tranquilo, con cita y sin esperas.",
+ "direccion": "Calle de Ayala 60, 28001 Madrid",
+ "telefono": "600 000 000",
+ "whatsapp": "600000000",
+ "instagram": "estudioalma",
+ "nota": "4,9",
+ "num_opiniones": 231,
+ "servicios": [
+  {
+   "nombre": "Manicura semipermanente",
+   "precio": "25 €",
+   "desc": "Dura tres semanas sin levantarse."
+  },
+  {
+   "nombre": "Uñas de gel",
+   "precio": "40 €",
+   "desc": "Esculpidas a tu medida, con el diseño que traigas."
+  },
+  {
+   "nombre": "Lifting de pestañas",
+   "precio": "45 €",
+   "desc": "Rizo natural durante seis semanas, sin extensiones."
+  },
+  {
+   "nombre": "Limpieza facial profunda",
+   "precio": "55 €",
+   "desc": "Una hora con extracción, mascarilla y masaje."
+  },
+  {
+   "nombre": "Diseño de cejas",
+   "precio": "15 €"
+  }
+ ],
+ "opiniones": [
+  {
+   "autor": "Lucía M.",
+   "texto": "Las uñas me duran casi un mes perfectas. Y el sitio es precioso y tranquilo."
+  },
+  {
+   "autor": "Andrea P.",
+   "texto": "Puntuales con la cita y muy cuidadosas. El lifting quedó súper natural."
+  },
+  {
+   "autor": "Carmen L.",
+   "texto": "La limpieza facial es la mejor que me han hecho. Ya tengo la siguiente cita."
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "10:00 a 20:00"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "10:00 a 15:00"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "Cerrado"
+  }
+ ]
+}
