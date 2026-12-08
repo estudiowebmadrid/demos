@@ -1,0 +1,73 @@
+{
+ "slug": "me-molan-tus-unas-getafe",
+ "sector": "estetica",
+ "nombre": "Me Molan tus Uñas",
+ "titular": "Me Molan|tus Uñas",
+ "barrio": "Getafe centro",
+ "ciudad": "Getafe",
+ "tipo": "A",
+ "especialidad": "Uñas y head spa",
+ "fantasma": "Head spa",
+ "lema": "Manicura rusa, acrílicas y un head spa en cabina propia. Te sentirás como en una tarde con amigas.",
+ "direccion": "C. Gálvez, 21, 28901 Getafe",
+ "telefono": "674 863 386",
+ "whatsapp": "674863386",
+ "nota": "4,9",
+ "num_opiniones": 262,
+ "servicios": [
+  {
+   "nombre": "Manicura rusa reforzada",
+   "desc": "Cutícula perfecta y duradera.",
+   "palabra": "Rusa"
+  },
+  {
+   "nombre": "Head spa",
+   "desc": "Protocolo de bienestar en cabina.",
+   "palabra": "Head spa"
+  },
+  {
+   "nombre": "Uñas acrílicas",
+   "desc": "Largo y forma a tu gusto.",
+   "palabra": "Acrílicas"
+  },
+  {
+   "nombre": "Pedicura",
+   "desc": "",
+   "palabra": ""
+  },
+  {
+   "nombre": "Lifting de pestañas",
+   "desc": "",
+   "palabra": ""
+  },
+  {
+   "nombre": "Depilación con cera",
+   "desc": "",
+   "palabra": ""
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Las chicas son increíbles y súper majas, te hacen sentir como en una tarde de charla con amigas.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Las elegí para la manicura de mi boda y no podría estar más contenta.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Martes a viernes",
+   "horas": "11:00 a 20:00"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "10:00 a 19:00"
+  },
+  {
+   "dia": "Domingo y lunes",
+   "horas": "Cerrado"
+  }
+ ]
+}

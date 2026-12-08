@@ -1,0 +1,58 @@
+{
+ "slug": "cristal-nails-getafe",
+ "sector": "estetica",
+ "nombre": "Cristal Nails",
+ "titular": "Cristal|Nails",
+ "barrio": "Getafe centro",
+ "ciudad": "Getafe",
+ "tipo": "B",
+ "instagram": "cristalnails_getafe",
+ "lema": "Uñas, cejas y depilación en la calle Ricardo de la Vega, abiertos todos los días de la semana.",
+ "direccion": "C. Ricardo de la Vega, 2, 28901 Getafe",
+ "telefono": "624 038 416",
+ "whatsapp": "624038416",
+ "nota": "4,7",
+ "num_opiniones": 154,
+ "servicios": [
+  {
+   "nombre": "Manicura y diseños",
+   "desc": "Del natural al efecto espejo.",
+   "palabra": "Uñas"
+  },
+  {
+   "nombre": "Delineado de cejas",
+   "desc": "Mirada definida.",
+   "palabra": "Cejas"
+  },
+  {
+   "nombre": "Depilación con cera",
+   "desc": "Rápida y cuidadosa.",
+   "palabra": "Cera"
+  },
+  {
+   "nombre": "Pedicura",
+   "desc": "",
+   "palabra": ""
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Una experiencia de diez de principio a fin. Se nota el cuidado por los detalles y la amabilidad en el trato.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Excelente servicio y buen trato. Llevo meses con ellas y me encanta todo.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "10:00 a 21:00"
+  },
+  {
+   "dia": "Sábado y domingo",
+   "horas": "10:00 a 18:00"
+  }
+ ]
+}

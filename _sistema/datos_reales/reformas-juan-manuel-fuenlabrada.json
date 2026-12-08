@@ -1,0 +1,67 @@
+{
+ "slug": "reformas-juan-manuel-fuenlabrada",
+ "sector": "reformas",
+ "nombre": "Reformas Juan Manuel",
+ "titular": "Reformas|Juan Manuel",
+ "barrio": "Fuenlabrada",
+ "ciudad": "Fuenlabrada",
+ "tipo": "A",
+ "lema": "Reformas integrales, baños y cocinas con un equipo propio para todos los oficios. Un solo interlocutor de principio a fin.",
+ "direccion": "C. de Castilla la Nueva, 2, 28941 Fuenlabrada",
+ "telefono": "646 036 083",
+ "whatsapp": "646036083",
+ "nota": "5,0",
+ "num_opiniones": 54,
+ "servicios": [
+  {
+   "nombre": "Reforma integral",
+   "desc": "Pisos y locales completos.",
+   "palabra": "Integral"
+  },
+  {
+   "nombre": "Reforma de cocina",
+   "desc": "Suelo, azulejo, agua y desagües.",
+   "palabra": "Cocina"
+  },
+  {
+   "nombre": "Reforma de baño",
+   "desc": "Del alicatado a la grifería.",
+   "palabra": "Baño"
+  },
+  {
+   "nombre": "Pladur y enlucidos",
+   "desc": "",
+   "palabra": ""
+  },
+  {
+   "nombre": "Fontanería y electricidad",
+   "desc": "",
+   "palabra": ""
+  },
+  {
+   "nombre": "Pintura",
+   "desc": "",
+   "palabra": ""
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Muy contentos con el trabajo en nuestra cocina: suelo, azulejos, tomas de agua y desagües.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Si necesitas reformar tu casa, esta es la persona de confianza: profesional, eficaz y con soluciones para todo.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "8:00 a 18:00"
+  },
+  {
+   "dia": "Sábado y domingo",
+   "horas": "Cerrado"
+  }
+ ]
+}

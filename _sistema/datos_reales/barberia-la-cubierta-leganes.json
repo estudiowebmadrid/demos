@@ -1,0 +1,65 @@
+{
+ "slug": "barberia-la-cubierta-leganes",
+ "sector": "barberia",
+ "nombre": "Barbería La Cubierta",
+ "titular": "Barbería|La Cubierta",
+ "barrio": "Leganés centro",
+ "ciudad": "Leganés",
+ "tipo": "A",
+ "lema": "Corte a tijera, afeitado a navaja y barba en la Avenida de Gibraltar. Abierto también los domingos.",
+ "direccion": "Av. de Gibraltar, 7, 28912 Leganés",
+ "telefono": "919 483 779",
+ "nota": "4,8",
+ "num_opiniones": 167,
+ "servicios": [
+  {
+   "nombre": "Corte a tijera",
+   "desc": "Clásico y bien hecho.",
+   "palabra": "Tijera"
+  },
+  {
+   "nombre": "Afeitado a navaja",
+   "desc": "Apurado tradicional.",
+   "palabra": "Navaja"
+  },
+  {
+   "nombre": "Tratamiento de barba",
+   "desc": "Arreglo y acondicionado.",
+   "palabra": "Barba"
+  },
+  {
+   "nombre": "Color",
+   "desc": "Tintes para pelo y barba.",
+   "palabra": ""
+  },
+  {
+   "nombre": "Rapado",
+   "desc": "A máquina, rápido y limpio.",
+   "palabra": ""
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Si quieres un buen corte y buen trato, aquí es el lugar. Llevo 10 años cortándome el pelo con él.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Lo cortan estupendamente. Muy amables y muy profesionales. Volveré fijo.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "9:30 a 22:00"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "9:30 a 20:00"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "10:00 a 15:00"
+  }
+ ]
+}

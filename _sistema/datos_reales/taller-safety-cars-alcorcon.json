@@ -1,0 +1,74 @@
+{
+ "slug": "taller-safety-cars-alcorcon",
+ "sector": "taller",
+ "nombre": "Taller Safety Cars",
+ "titular": "Safety|Cars",
+ "barrio": "Polígono Urtinsa",
+ "ciudad": "Alcorcón",
+ "tipo": "A",
+ "lema": "Mecánica, electricidad y aire acondicionado en Alcorcón. Te explicamos todo con claridad y sin venderte lo que no necesitas.",
+ "direccion": "C. Minas, 34, 28923 Alcorcón",
+ "telefono": "912 515 111",
+ "nota": "4,8",
+ "num_opiniones": 84,
+ "servicios": [
+  {
+   "nombre": "Aire acondicionado",
+   "desc": "Carga, revisión y reparación.",
+   "palabra": "Aire"
+  },
+  {
+   "nombre": "Diagnosis",
+   "desc": "Sabemos qué tiene antes de tocar.",
+   "palabra": "Diagnosis"
+  },
+  {
+   "nombre": "Frenos",
+   "desc": "Pastillas, discos y revisión.",
+   "palabra": "Frenos"
+  },
+  {
+   "nombre": "Cambio de aceite",
+   "desc": "",
+   "palabra": ""
+  },
+  {
+   "nombre": "Suspensión y dirección",
+   "desc": "",
+   "palabra": ""
+  },
+  {
+   "nombre": "Neumáticos",
+   "desc": "",
+   "palabra": ""
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Se ha convertido en mi taller de confianza. Te explican todo con claridad, sin prisas y sin intentar venderte reparaciones.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Fui por un problema de aire acondicionado y lo solucionaron rápido. Personal muy amable.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Si buscas un taller de confianza, merece la pena desplazarse hasta Alcorcón por venir aquí.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a jueves",
+   "horas": "8:00 a 16:30"
+  },
+  {
+   "dia": "Viernes",
+   "horas": "8:00 a 14:00"
+  },
+  {
+   "dia": "Sábado y domingo",
+   "horas": "Cerrado"
+  }
+ ]
+}

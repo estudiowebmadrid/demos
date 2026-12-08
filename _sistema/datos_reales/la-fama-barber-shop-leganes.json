@@ -1,0 +1,66 @@
+{
+ "slug": "la-fama-barber-shop-leganes",
+ "sector": "barberia",
+ "nombre": "La Fama Barber Shop",
+ "titular": "La Fama|Barber Shop",
+ "barrio": "Leganés centro",
+ "ciudad": "Leganés",
+ "tipo": "A",
+ "lema": "Cortes clásicos y modernos, barba y cejas en la Avenida del Doctor Fleming. Con 4,9 de media en Google.",
+ "direccion": "Av. del Dr. Fleming, 22, local A, 28912 Leganés",
+ "telefono": "613 217 408",
+ "whatsapp": "613217408",
+ "nota": "4,9",
+ "num_opiniones": 105,
+ "servicios": [
+  {
+   "nombre": "Corte de caballero",
+   "desc": "Clásico o moderno, como lo pidas.",
+   "palabra": "Corte"
+  },
+  {
+   "nombre": "Barba y bigote",
+   "desc": "Arreglo y perfilado a navaja.",
+   "palabra": "Barba"
+  },
+  {
+   "nombre": "Cejas",
+   "desc": "Perfilado rápido para completar el corte.",
+   "palabra": "Cejas"
+  },
+  {
+   "nombre": "Color",
+   "desc": "Tintes y matices para pelo y barba.",
+   "palabra": ""
+  },
+  {
+   "nombre": "Corte infantil",
+   "desc": "Con paciencia y buen trato para los peques.",
+   "palabra": ""
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Muy buenos profesionales, atentos a los detalles. Me hicieron el corte que quería y el ambiente es muy bueno y tranquilo.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "La persona que me atendió es un fenómeno.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "10:00 a 20:30"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "10:00 a 19:30"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "Cerrado"
+  }
+ ]
+}

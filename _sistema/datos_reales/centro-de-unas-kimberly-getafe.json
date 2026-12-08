@@ -1,0 +1,66 @@
+{
+ "slug": "centro-de-unas-kimberly-getafe",
+ "sector": "estetica",
+ "nombre": "Centro de Uñas Kimberly",
+ "titular": "Kimberly|Uñas & Belleza",
+ "barrio": "Getafe",
+ "ciudad": "Getafe",
+ "tipo": "A",
+ "lema": "Manicura, pedicura, microblading y laminado de cejas en el Paseo de la Estación.",
+ "direccion": "P.º de la Estación, 14, 28902 Getafe",
+ "telefono": "624 280 362",
+ "whatsapp": "624280362",
+ "nota": "4,7",
+ "num_opiniones": 88,
+ "servicios": [
+  {
+   "nombre": "Manicura permanente con diseño",
+   "desc": "Duración y estilo.",
+   "palabra": "Manicura"
+  },
+  {
+   "nombre": "Microblading",
+   "desc": "Cejas definidas pelo a pelo.",
+   "palabra": "Cejas"
+  },
+  {
+   "nombre": "Permanente de pestañas",
+   "desc": "Rizo natural.",
+   "palabra": "Pestañas"
+  },
+  {
+   "nombre": "Pedicura permanente",
+   "desc": "",
+   "palabra": ""
+  },
+  {
+   "nombre": "Laminado de cejas",
+   "desc": "",
+   "palabra": ""
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Una experiencia de 10 de principio a fin. Todo el personal es súper agradable y profesional.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Me hicieron pedicura y manicura permanente con diseño y quedó perfecto.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "10:00 a 20:00"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "10:00 a 15:00"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "Cerrado"
+  }
+ ]
+}

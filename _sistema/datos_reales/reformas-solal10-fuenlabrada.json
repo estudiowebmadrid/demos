@@ -1,0 +1,62 @@
+{
+ "slug": "reformas-solal10-fuenlabrada",
+ "sector": "reformas",
+ "nombre": "Reformas Solal10",
+ "titular": "Reformas|Solal10",
+ "barrio": "Fuenlabrada",
+ "ciudad": "Fuenlabrada",
+ "tipo": "C",
+ "lema": "Veinte años transformando casas y negocios: albañilería, fontanería, electricidad, carpintería y pintura.",
+ "direccion": "Fuenlabrada, Madrid",
+ "telefono": "632 944 950",
+ "whatsapp": "632944950",
+ "nota": "5,0",
+ "num_opiniones": 42,
+ "servicios": [
+  {
+   "nombre": "Albañilería",
+   "desc": "Obra nueva y reforma.",
+   "palabra": "Obra"
+  },
+  {
+   "nombre": "Fontanería y electricidad",
+   "desc": "Instalaciones completas.",
+   "palabra": "Instala"
+  },
+  {
+   "nombre": "Carpintería de madera y metálica",
+   "desc": "A medida.",
+   "palabra": "Madera"
+  },
+  {
+   "nombre": "Pintura y pladur",
+   "desc": "",
+   "palabra": ""
+  },
+  {
+   "nombre": "Diseño de reformas",
+   "desc": "",
+   "palabra": ""
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Desde que Mansour entró en casa supimos que sería su empresa quien haría la obra, por su forma de trabajar.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Hemos hecho muchas obras en casa y de ninguna he salido tan contenta como de esta.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a sábado",
+   "horas": "8:00 a 20:00"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "Cerrado"
+  }
+ ]
+}

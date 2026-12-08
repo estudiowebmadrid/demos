@@ -157,7 +157,7 @@ def solo_digitos(tel: str) -> str:
 def construir(ruta_json: Path, env: Environment) -> Path:
     datos = json.loads(ruta_json.read_text(encoding="utf-8"))
     tema = TEMAS[datos["sector"]]
-    wa = solo_digitos(datos.get("whatsapp") or datos.get("telefono", ""))
+    wa = solo_digitos(datos.get("whatsapp") or "")
     if wa and not wa.startswith("34"):
         wa = "34" + wa
     contexto = {

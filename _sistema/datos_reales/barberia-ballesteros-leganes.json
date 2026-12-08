@@ -1,0 +1,56 @@
+{
+ "slug": "barberia-ballesteros-leganes",
+ "sector": "barberia",
+ "nombre": "Barbería Ballesteros",
+ "titular": "Barbería|Ballesteros",
+ "barrio": "Leganés",
+ "ciudad": "Leganés",
+ "tipo": "A",
+ "lema": "Barbería de estilo retro en la calle Holanda, con más de 450 opiniones en Google. Corte, barba y cuidado facial.",
+ "direccion": "C. de Holanda, 2, local 2, 28916 Leganés",
+ "telefono": "912 281 984",
+ "nota": "4,8",
+ "num_opiniones": 452,
+ "servicios": [
+  {
+   "nombre": "Corte a tijera",
+   "desc": "Clásico, con calma.",
+   "palabra": "Corte"
+  },
+  {
+   "nombre": "Arreglo de barba",
+   "desc": "Perfilado y cuidado.",
+   "palabra": "Barba"
+  },
+  {
+   "nombre": "Limpieza facial",
+   "desc": "Para salir como nuevo.",
+   "palabra": "Facial"
+  },
+  {
+   "nombre": "Depilación láser",
+   "desc": "Pregúntanos por las zonas.",
+   "palabra": ""
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "La mejor barbería de Leganés, sin ninguna duda. Trato excelente y barberos muy profesionales.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Llevo yendo tres años y estoy muy contento. Tanto el corte como el trato son excelentes.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a sábado",
+   "horas": "10:00 a 21:00"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "Cerrado"
+  }
+ ]
+}

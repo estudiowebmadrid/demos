@@ -1,0 +1,62 @@
+{
+ "slug": "talleres-igor-alcorcon",
+ "sector": "taller",
+ "nombre": "Talleres Igor",
+ "titular": "Talleres|Igor",
+ "barrio": "Torres Bellas",
+ "ciudad": "Alcorcón",
+ "tipo": "A",
+ "lema": "Mecánica de todas las marcas con trabajos garantizados. Y si no puedes traer el coche, lo recogemos y te lo llevamos.",
+ "direccion": "Av. Torres Bellas, s/n, 28923 Alcorcón",
+ "telefono": "912 831 859",
+ "nota": "4,5",
+ "num_opiniones": 201,
+ "servicios": [
+  {
+   "nombre": "Recogida y entrega del coche",
+   "desc": "Sin que tengas que moverte.",
+   "palabra": "Recogida"
+  },
+  {
+   "nombre": "Diagnosis electrónica",
+   "desc": "Encontramos la avería a la primera.",
+   "palabra": "Diagnosis"
+  },
+  {
+   "nombre": "Embrague y amortiguadores",
+   "desc": "Cambio con garantía.",
+   "palabra": "Embrague"
+  },
+  {
+   "nombre": "Cambio de aceite",
+   "desc": "",
+   "palabra": ""
+  },
+  {
+   "nombre": "Electricidad del automóvil",
+   "desc": "",
+   "palabra": ""
+  },
+  {
+   "nombre": "Suspensión, dirección y ABS",
+   "desc": "",
+   "palabra": ""
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Busqué un taller en Alcorcón, llamé y me dieron muy buena vibra. Fue todo un acierto.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "9:00 a 14:00 y 15:00 a 19:00"
+  },
+  {
+   "dia": "Sábado y domingo",
+   "horas": "Cerrado"
+  }
+ ]
+}

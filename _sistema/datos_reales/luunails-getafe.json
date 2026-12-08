@@ -1,0 +1,80 @@
+{
+ "slug": "luunails-getafe",
+ "sector": "estetica",
+ "nombre": "LuuNails",
+ "titular": "Luu|Nails",
+ "barrio": "Getafe",
+ "ciudad": "Getafe",
+ "tipo": "A",
+ "especialidad": "Nail art",
+ "lema": "Manicura permanente y nail art hechos con delicadeza, en la Avenida Juan Carlos I. 5 estrellas en Google.",
+ "direccion": "Av. Juan Carlos I, 11, 28905 Getafe",
+ "telefono": "643 204 775",
+ "whatsapp": "643204775",
+ "nota": "5,0",
+ "num_opiniones": 104,
+ "servicios": [
+  {
+   "nombre": "Manicura permanente",
+   "desc": "Sobre tu uña natural.",
+   "palabra": "Manicura"
+  },
+  {
+   "nombre": "Nail art",
+   "desc": "Diseños a medida.",
+   "palabra": "Nail art"
+  },
+  {
+   "nombre": "Pedicura en seco",
+   "desc": "Pies cuidados y bonitos.",
+   "palabra": "Pedicura"
+  },
+  {
+   "nombre": "Retirada de uñas",
+   "desc": "",
+   "palabra": ""
+  },
+  {
+   "nombre": "Masaje de pies",
+   "desc": "",
+   "palabra": ""
+  },
+  {
+   "nombre": "Manicura masculina",
+   "desc": "",
+   "palabra": ""
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Me encantó el trabajo. Mis uñas quedaron delicadas y exactamente como las quería.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Cuida mucho la uña, con delicadeza, y las deja preciosas. Recomendadísimo.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes",
+   "horas": "9:00 a 19:00"
+  },
+  {
+   "dia": "Martes y viernes",
+   "horas": "10:00 a 21:00"
+  },
+  {
+   "dia": "Jueves",
+   "horas": "12:00 a 21:00"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "9:00 a 20:00"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "12:00 a 17:00"
+  }
+ ]
+}

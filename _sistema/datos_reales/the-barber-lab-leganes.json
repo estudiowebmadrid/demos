@@ -1,0 +1,66 @@
+{
+ "slug": "the-barber-lab-leganes",
+ "sector": "barberia",
+ "nombre": "The Barber Lab",
+ "titular": "The Barber|Lab",
+ "barrio": "Zarzaquemada",
+ "ciudad": "Leganés",
+ "tipo": "A",
+ "fantasma": "Desde 1979",
+ "lema": "Una barbería de barrio con oficio familiar desde 1979, renovada para hoy. Cortes a tijera, máquina y barba.",
+ "direccion": "C. de los Monegros, 35, 28915 Leganés",
+ "telefono": "633 627 227",
+ "whatsapp": "633627227",
+ "nota": "4,9",
+ "num_opiniones": 91,
+ "servicios": [
+  {
+   "nombre": "Corte a tijera",
+   "desc": "El oficio de siempre.",
+   "palabra": "Tijera"
+  },
+  {
+   "nombre": "Corte a máquina",
+   "desc": "Degradados y estilos actuales.",
+   "palabra": "Máquina"
+  },
+  {
+   "nombre": "Barba",
+   "desc": "Arreglo y perfilado.",
+   "palabra": "Barba"
+  },
+  {
+   "nombre": "Corte infantil",
+   "desc": "Para toda la familia.",
+   "palabra": ""
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Es mi barbero de confianza. Me ha sacado de bastantes apuros. Lo recomiendo al cien por cien.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Simplemente espectacular. El peluquero majísimo, la atención espectacular y a buen precio.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a miércoles",
+   "horas": "10:00 a 13:30 y 15:00 a 20:00"
+  },
+  {
+   "dia": "Jueves y viernes",
+   "horas": "10:00 a 13:30 y 15:00 a 20:30"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "9:30 a 14:00"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "Cerrado"
+  }
+ ]
+}

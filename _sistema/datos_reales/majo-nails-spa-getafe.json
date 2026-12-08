@@ -1,0 +1,66 @@
+{
+ "slug": "majo-nails-spa-getafe",
+ "sector": "estetica",
+ "nombre": "Majo Nails Spa",
+ "titular": "Majo|Nails Spa",
+ "barrio": "Getafe centro",
+ "ciudad": "Getafe",
+ "tipo": "A",
+ "lema": "Manicura, pedicura, pestañas y tratamientos faciales en la calle Carabanchel, con cita y atención al detalle.",
+ "direccion": "C. Carabanchel, 10, 28902 Getafe",
+ "telefono": "641 997 502",
+ "whatsapp": "641997502",
+ "nota": "4,6",
+ "num_opiniones": 108,
+ "servicios": [
+  {
+   "nombre": "Manicura semipermanente",
+   "desc": "Uñas cuidadas durante semanas.",
+   "palabra": "Manicura"
+  },
+  {
+   "nombre": "Pedicura",
+   "desc": "Cuidado completo de pies.",
+   "palabra": "Pedicura"
+  },
+  {
+   "nombre": "Lifting y extensiones de pestañas",
+   "desc": "Mirada sin máscara.",
+   "palabra": "Pestañas"
+  },
+  {
+   "nombre": "Tratamientos faciales",
+   "desc": "",
+   "palabra": ""
+  },
+  {
+   "nombre": "Depilación",
+   "desc": "",
+   "palabra": ""
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Gracias por el trato tan encantador. La atención de María José fue estupenda.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Te sentirás cómoda y bien atendida. Es un lugar donde se cuida cada detalle.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "10:00 a 20:30"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "10:00 a 15:00"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "Cerrado"
+  }
+ ]
+}

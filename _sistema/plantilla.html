@@ -218,7 +218,7 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;b
 <header class="barra" id="barra">
   <div class="env">
     <a class="marca" href="#">{{ nombre }}</a>
-    <nav aria-label="Secciones"><a href="#elige">Servicios</a><a href="#precios">Precios</a><a href="#opiniones">Opiniones</a><a href="#visita">Dónde estamos</a></nav>
+    <nav aria-label="Secciones"><a href="#elige">Servicios</a><a href="#precios">Detalle</a><a href="#opiniones">Opiniones</a><a href="#visita">Dónde estamos</a></nav>
     {% if wa_link %}<a class="boton" href="{{ wa_link }}" target="_blank" rel="noopener">{{ icono_wa }}<span>WhatsApp</span></a>{% endif %}
   </div>
 </header>
@@ -259,7 +259,7 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;b
           <div class="pre" id="ipre"></div>
         </div></div>
         <div class="acc">
-          {% if wa_link %}<a class="boton" href="{{ wa_link }}" target="_blank" rel="noopener">{{ icono_wa }}{{ tema.cta }}</a>{% endif %}
+          {% if wa_link %}<a class="boton" href="{{ wa_link }}" target="_blank" rel="noopener">{{ icono_wa }}{{ tema.cta }}</a>{% else %}<a class="boton" href="{{ tel_link }}">Llamar al {{ telefono }}</a>{% endif %}
         </div>
       </div>
     </div>
@@ -275,7 +275,7 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;b
     </div>
     <div class="paneles rev">
       {% for s in servicios[:4] %}
-      <a class="panel{{ ' on' if loop.first }}" href="{{ wa_link or '#' }}" target="_blank" rel="noopener">
+      <a class="panel{{ ' on' if loop.first }}" href="{{ wa_link or tel_link }}" target="_blank" rel="noopener">
         <img src="{{ U }}{{ fotos_todas[(loop.index0 + 1) % fotos_todas|length] }}?auto=format&fit=crop&w=1400&h=1100&q=75" alt="" loading="lazy">
         <span class="vert">{{ s.nombre }}</span>
         <span class="txt"><b>{{ s.nombre }}</b>{% if s.desc %}<span>{{ s.desc }}</span>{% endif %}</span>
@@ -287,7 +287,7 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;b
 
 <section class="seccion" id="precios" style="padding-top:0">
   <div class="env">
-    <div class="sec-cab rev"><h2>{{ tema.titulo_servicios }} y precios</h2><p class="mini">Precios orientativos. Te confirmamos el tuyo por WhatsApp.</p></div>
+    <div class="sec-cab rev">{% set hay_precios = servicios|selectattr("precio")|list|length > 0 %}<h2>{{ "Servicios y precios" if hay_precios else "Lo que hacemos" }}</h2><p class="mini">{{ "Precios orientativos. Te confirmamos el tuyo por WhatsApp." if hay_precios else "Pregúntanos por cualquier servicio." }}</p></div>
     <ul class="lista">
       {% for s in servicios %}<li class="rev" data-img="{{ U }}{{ fotos_todas[loop.index0 % fotos_todas|length] }}?auto=format&fit=crop&w=520&h=650&q=70"><span class="n">{{ '%02d' % loop.index }}</span><span class="nom">{{ s.nombre }}</span><span class="pre">{{ s.precio or '' }}</span>{% if s.desc %}<span class="desc">{{ s.desc }}</span>{% endif %}</li>{% endfor %}
     </ul>
@@ -322,7 +322,7 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;b
   <div class="fantasma" aria-hidden="true"><span>{{ fantasma or tema.fantasma }}</span></div>
   <div class="env" style="position:relative">
     <h2>{{ cierre or "¿Hablamos?" }}</h2>
-    {% if wa_link %}<a class="boton" href="{{ wa_link }}" target="_blank" rel="noopener">{{ icono_wa }}{{ tema.cta }}</a>{% endif %}
+    {% if wa_link %}<a class="boton" href="{{ wa_link }}" target="_blank" rel="noopener">{{ icono_wa }}{{ tema.cta }}</a>{% else %}<a class="boton" href="{{ tel_link }}">Llamar al {{ telefono }}</a>{% endif %}
   </div>
 </section>
 </main>

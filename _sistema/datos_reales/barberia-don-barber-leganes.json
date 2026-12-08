@@ -1,0 +1,61 @@
+{
+ "slug": "barberia-don-barber-leganes",
+ "sector": "barberia",
+ "nombre": "Barbería Don Barber",
+ "titular": "Don|Barber",
+ "barrio": "Zarzaquemada",
+ "ciudad": "Leganés",
+ "tipo": "A",
+ "lema": "Fades, tapers y diseño de barba en la calle Bureba. Casi 300 opiniones con un 4,9 en Google.",
+ "direccion": "C. de la Bureba, 39, Bajo B2, 28915 Leganés",
+ "telefono": "611 202 872",
+ "whatsapp": "611202872",
+ "nota": "4,9",
+ "num_opiniones": 296,
+ "servicios": [
+  {
+   "nombre": "Corte adulto",
+   "desc": "Personalizado según tu estilo.",
+   "palabra": "Corte"
+  },
+  {
+   "nombre": "Fade y taper",
+   "desc": "Degradados limpios y precisos.",
+   "palabra": "Fade"
+  },
+  {
+   "nombre": "Diseño de barba",
+   "desc": "Perfilado y arreglo al detalle.",
+   "palabra": "Barba"
+  },
+  {
+   "nombre": "Corte infantil",
+   "desc": "Los peques, con toda la paciencia.",
+   "palabra": ""
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Le cortaron el pelo a mi hijo con una paciencia increíble y el corte, excelente. Un 10 de 10.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Muy buena barbería. Daniel es un barbero detallista en el corte y el trato es excelente.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "9:30 a 21:00"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "9:00 a 15:00"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "Cerrado"
+  }
+ ]
+}
