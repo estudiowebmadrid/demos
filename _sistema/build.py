@@ -38,7 +38,7 @@ TEMAS = {
     "barberia": {
         "foto_hero": "1585747860715-2ba37e788b70", "fotos_escenas": ["1621605815971-fbc98d665033", "1599351431202-1e0f0137899a", "1605497788044-5a32c7078486"],
         "etiqueta": "Barbería",
-        "objeto": "tijeras", "escenas": [["#1E3B2F", "#FFFFFF"], ["#A3302A", "#FFFFFF"], ["#B8893C", "#17251F"]], "particula": "#B8893C",
+        "objeto": "maquinilla", "escenas": [["#1E3B2F", "#FFFFFF"], ["#26292D", "#FFFFFF"], ["#B8893C", "#17251F"]], "particula": "#B8893C",
         "fuentes": "family=Zilla+Slab:wght@500;700&family=Work+Sans:wght@400;500;600",
         "display": "'Zilla Slab', serif",
         "texto": "'Work Sans', sans-serif",
@@ -143,7 +143,7 @@ VITRINA = {
     "estetica": ([["#F7F0F0", "#3B1F2B"], ["#F1E3E5", "#3B1F2B"], ["#F4ECEF", "#3B1F2B"], ["#F7F0F0", "#3B1F2B"]], "arco", "Belleza"),
     "gimnasio": ([["#111215", "#FFFFFF"], ["#171A21", "#FFFFFF"], ["#111215", "#FFFFFF"], ["#191C23", "#FFFFFF"]], "recto", "Train"),
 }
-OBJETOS_PNG = {"barberia": "tijeras.png", "tatuaje": "maquina.png", "restaurante": "paellera.png", "reformas": "taladro.png", "gimnasio": "pesa.png", "estetica": "esmalte.png"}
+OBJETOS_PNG = {"barberia": "maquinilla.png", "tatuaje": "maquina.png", "restaurante": "paellera.png", "reformas": "taladro.png", "gimnasio": "pesa.png", "estetica": "esmalte.png"}
 for _k, _png in OBJETOS_PNG.items():
     TEMAS[_k]["objeto_png"] = _png
 for _k, (_v, _m, _f) in VITRINA.items():
