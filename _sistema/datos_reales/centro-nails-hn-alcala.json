@@ -1,0 +1,59 @@
+{
+  "slug": "centro-nails-hn-alcala",
+  "sector": "estetica",
+  "nombre": "Centro Nails HN",
+  "titular": "Centro|Nails HN",
+  "barrio": "Alcalá de Henares",
+  "ciudad": "Alcalá de Henares",
+  "tipo": "A",
+  "lema": "Salón de uñas en la calle Talamanca, abierto todos los días de 9:30 a 21:00. 4,9 en Google con más de 150 opiniones.",
+  "direccion": "C. de Talamanca, 19, 28807 Alcalá de Henares",
+  "telefono": "631 804 941",
+  "whatsapp": "631804941",
+  "nota": "4,9",
+  "num_opiniones": 152,
+  "servicios": [
+    {
+      "nombre": "Manicura",
+      "desc": "Acabado limpio y delicado.",
+      "palabra": "Manos"
+    },
+    {
+      "nombre": "Uñas con diseño",
+      "desc": "Exactamente como lo quieres.",
+      "palabra": "Diseño"
+    },
+    {
+      "nombre": "Pedicura",
+      "desc": "Cuidado completo.",
+      "palabra": "Pies"
+    }
+  ],
+  "opiniones": [
+    {
+      "texto": "Las uñas quedaron preciosas, con un acabado muy limpio y delicado. El diseño quedó exactamente como lo quería.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "Me han dejado las uñas preciosas y han cuidado cada detalle. El trato ha sido estupendo, muy amables y profesionales.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "Muy amables y resultado muy bueno. Hay buen ambiente, volveré.",
+      "autor": "Cliente en Google"
+    }
+  ],
+  "horario": [
+    {
+      "dia": "Todos los días",
+      "horas": "9:30 a 21:00"
+    }
+  ],
+  "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SG6p6_cT2dI21SHkisxJNYq4GG3DNeUsGq3dKvO9GzBxcSnaRcF7rmroVcHs7pqhPbxvSTpeyLnhJpEpMdaiwmXy0noADvdl0ZkfTc5o5viwA9VGrXBjGikSE3PjpniLx0ooFG145dCXap",
+  "fotos_escenas": [
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QtiZfCi0m0GSdOZo6gRDx2S9F89VvY_-Ug-YWXhwW1jvKrqmUaaTAu984C03jp2wq5bF2KceY-yGMkeXlrKU5nC4RXg1Ia22hYeqPtlb1w9EZBIgRY1OvYFgcnhZi9suSXgYAn750_2ipq",
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T-lyh1pXO21zlyLuL3a9PIi6X2BHzGzHQhPLG2KpmdYF5DFyZ7zSs7BztmsQ3yT6S7qCfGjtkBn3il5T1IoPEspFKucGdVUqxKpe7UVtaJXM-RLXkYZMbhXiDn3nP_YWckShQS-vJMFuQ",
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TcxtLljDdV3dCPFr6bwirAEJqcHE9eeRWRAF8H8vKKPrdmPnuQnGMdRQ7df3N2Wdul1Ls1aqEuw_B-UHejlkU3rYrfAg39KhuGwSC92Urp9xXIramz0QhfH8Wua-HPhUhNMrn8ng-7nxtl"
+  ],
+  "fotos_reales": true
+}

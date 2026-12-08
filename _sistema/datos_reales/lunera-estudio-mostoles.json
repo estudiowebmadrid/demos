@@ -1,0 +1,66 @@
+{
+  "slug": "lunera-estudio-mostoles",
+  "sector": "tatuaje",
+  "nombre": "Lunera Estudio",
+  "titular": "Lunera|Estudio",
+  "barrio": "Móstoles",
+  "ciudad": "Móstoles",
+  "tipo": "A",
+  "lema": "Estudio de tatuajes en la avenida de Portugal. Diseños propios y 4,9 en Google.",
+  "direccion": "Av. de Portugal, 19, 28931 Móstoles",
+  "telefono": "624 801 921",
+  "whatsapp": "624801921",
+  "nota": "4,9",
+  "num_opiniones": 41,
+  "servicios": [
+    {
+      "nombre": "Tatuajes",
+      "desc": "Fine line, flores y diseños delicados.",
+      "palabra": "Tattoo"
+    },
+    {
+      "nombre": "Diseño propio",
+      "desc": "Captamos tu idea a la primera.",
+      "palabra": "Diseño"
+    },
+    {
+      "nombre": "Asesoramiento",
+      "desc": "Tamaño, posición y cuidados.",
+      "palabra": "Consejo"
+    }
+  ],
+  "opiniones": [
+    {
+      "texto": "Me ha aconsejado muy bien a la hora de los tamaños, la posición, el trazo y el cuidado de los tattoos. Tiene mucho talento.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "Captó mi idea a la primera, acabado perfecto. Recomendada 100 %.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "Apenas entras es otro ambiente, más lindo, más acogedor. Todo muy limpio, tanto el sitio como los materiales.",
+      "autor": "Cliente en Google"
+    }
+  ],
+  "horario": [
+    {
+      "dia": "Lunes a viernes",
+      "horas": "11:30 a 21:00"
+    },
+    {
+      "dia": "Sábado",
+      "horas": "11:30 a 19:00"
+    },
+    {
+      "dia": "Domingo",
+      "horas": "Cerrado"
+    }
+  ],
+  "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QllXQjgZy8kC46tnmSEzLuRp482IoG-zj-MuIqURlSMKYhKkfby2UFwM87gfvLzM9PebttuAOlt_tQXgnP2sGskEpkywoE9riiGSTpXKG7eDbTdI0Qo-ZMTpYI5tLOp0stV-T88gWHoKY",
+  "fotos_escenas": [
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SZCtqVrmgZMpGIguQqHHZfPBufG4drpoQp3Ve8CpJ-az21n54NRukCHpnudjAHUEDRaoZveEZb7MFjF6ftYEeQe1AVqGFDmVp29ntWOhXreecEudka8q1WHNXwzhFgbOkPflKvtK5dYKo",
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QsJ8Q1nnp_TwBICDzxuQPTlW0B8v2OsW-O6uUpJ-rXQm6UQzVfgSLR0iPQerZdgi5IBp-1gkHubJhx3PaSHBQzBJh0j2H85FGw6O7cg6Aa6MJFuqdIN1WQBKPQKMqeG0EzP-OkC_i_jquZ"
+  ],
+  "fotos_reales": true
+}

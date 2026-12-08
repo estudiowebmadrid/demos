@@ -1,0 +1,66 @@
+{
+  "slug": "barberia-vintage-mostoles",
+  "sector": "barberia",
+  "nombre": "Barbería Vintage",
+  "titular": "Barbería|Vintage",
+  "barrio": "PAU 4, Móstoles",
+  "ciudad": "Móstoles",
+  "tipo": "A",
+  "lema": "Barbería con espíritu de las de antes en la Plaza del Sol, PAU 4 de Móstoles. Más de 200 opiniones en Google.",
+  "direccion": "Pl. del Sol, 30, 28938 Móstoles",
+  "telefono": "603 804 094",
+  "whatsapp": "603804094",
+  "nota": "4,7",
+  "num_opiniones": 210,
+  "servicios": [
+    {
+      "nombre": "Corte de caballero",
+      "desc": "Trabajo al detalle y sin prisas.",
+      "palabra": "Corte"
+    },
+    {
+      "nombre": "Arreglo de barba",
+      "desc": "Como en las barberías de antes.",
+      "palabra": "Barba"
+    },
+    {
+      "nombre": "Corte y barba",
+      "desc": "El servicio completo.",
+      "palabra": "Completo"
+    }
+  ],
+  "opiniones": [
+    {
+      "texto": "Tiene ese espíritu de barbería de antes: ambiente acogedor, trabajo al detalle y sin prisas. Pero los cortes y los arreglos de barba son justo lo que hoy buscamos.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "Llevo más de 2 años yendo cada mes y medio, para el corte de pelo y el arreglo de barba, y en cada visita salgo más que satisfecho.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "Es ese lugar donde siempre te reciben con una sonrisa sincera y un trato impecable.",
+      "autor": "Cliente en Google"
+    }
+  ],
+  "horario": [
+    {
+      "dia": "Lunes a viernes",
+      "horas": "10:00 a 14:00 y 16:00 a 21:00"
+    },
+    {
+      "dia": "Sábado",
+      "horas": "10:00 a 14:00"
+    },
+    {
+      "dia": "Domingo",
+      "horas": "Cerrado"
+    }
+  ],
+  "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qi8nx4zJ8sffMoszEy_usXU8fTbJq1KNTJb0QqDXgdX9okAXvxYq8Dee73lpN964MKfK9chUV4BtDNC5L9Nr2lsRTeTDyp-WtBjp8KjhnCmS_Als-2gOc3WjqsAlbv4UHeFTdC",
+  "fotos_escenas": [
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QNHv_E5zlPCO2m2kUyeshrk4Qx7ts7D-20ocLw8Z0UeUViMKzBpaBAhyHgqEeYhZOnHwNdOEFYB2KAI5qNyGDIHVfXyezrHoGBF_q_7VofmYzlAF1F_8hpTs_z-XotkaiRxn-0IQ",
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TPWpfTWVCkxLNVkkIgLONP1VxC3H-FNjmfQ18Vgqf9HD6K6NXQyENVBk6Uhe_4P-wEjCg3NGBZK5Y4MQJKhdEMAE6zuQ-9Rf8tYxj6HHlB_EPEsOvxX_5O9pp8BwMFH6A1MCiZ"
+  ],
+  "fotos_reales": true
+}

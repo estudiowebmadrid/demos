@@ -1,0 +1,71 @@
+{
+  "slug": "dondejuanmi-mostoles",
+  "sector": "barberia",
+  "nombre": "DondeJuanmi",
+  "titular": "Donde|Juanmi",
+  "barrio": "Móstoles centro",
+  "ciudad": "Móstoles",
+  "tipo": "A",
+  "lema": "Barbería de barrio en la calle Empecinado. 5 estrellas en Google con casi 300 opiniones.",
+  "direccion": "C. Empecinado, 21, 28937 Móstoles",
+  "telefono": "601 093 766",
+  "whatsapp": "601093766",
+  "nota": "5,0",
+  "num_opiniones": 295,
+  "servicios": [
+    {
+      "nombre": "Corte de caballero",
+      "desc": "Como lo pidas, sin prisas.",
+      "palabra": "Corte"
+    },
+    {
+      "nombre": "Degradados y diseños",
+      "desc": "Líneas y dibujos a máquina.",
+      "palabra": "Diseño"
+    },
+    {
+      "nombre": "Trenzas",
+      "desc": "Trenzado a mano.",
+      "palabra": "Trenzas"
+    },
+    {
+      "nombre": "Arreglo de barba",
+      "desc": "Perfilado y cuidado.",
+      "palabra": "Barba"
+    }
+  ],
+  "opiniones": [
+    {
+      "texto": "Barbería de barrio pero con increíbles profesionales. Te tratan increíble y te cortan mejor aún. Te ofrecen agua, café, lo que necesites para estar como en casa.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "Llevo viniendo a esta barbería habitualmente y no puedo estar más contento. El trato es de 10, siempre te hacen sentir como en casa.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "Me corté con Jandry: servicio excelente, buen trato y buen ambiente en general.",
+      "autor": "Cliente en Google"
+    }
+  ],
+  "horario": [
+    {
+      "dia": "Lunes a viernes",
+      "horas": "10:00 a 14:00 y 16:00 a 20:00"
+    },
+    {
+      "dia": "Sábado",
+      "horas": "10:00 a 15:00"
+    },
+    {
+      "dia": "Domingo",
+      "horas": "Cerrado"
+    }
+  ],
+  "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SkvUSCMVXDLN1JOt_k1kdYtFFhlHwd0WUTxU5TLRMd4IIIUO1QIphNXZ6WAilo69NVEGA3yNf8l31G-uzRHKTMj2cZCub0Yf_ZpPCwyPj7_JUHDstrpDjBjk49bwPfqJ0ZCZ3uOjcsfdo",
+  "fotos_escenas": [
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R_J9foRFk_la5Z00orOaHUJBeXgtJ9YgOFQUOwFmwHYFccWQhfdk3fn2hsyr-I41EnUyh7Oh-8eVWNipItmVyhtHEzjS1c9ZaVG4PUTdOIc8o1n4vLaiEllkIx1-3alGic_cgEfCBM_UzZ",
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rame7we3swr8sBiQ-BynzuAjW3tDOBLCtLNjsKqKWZexw7d6BGT98svAK86AHmU2WT4ksf5oUF8hZTRdhmMREhLlM6j1pS5h0JcOB0Bwge46dJo-zyC10G35nPag3wx0wLEBukl6y03I8"
+  ],
+  "fotos_reales": true
+}

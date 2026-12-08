@@ -1,0 +1,72 @@
+{
+  "slug": "mi-salon-de-unas-alcala",
+  "sector": "estetica",
+  "nombre": "Mi Salón de Uñas",
+  "titular": "Mi Salón|de Uñas",
+  "barrio": "Alcalá de Henares",
+  "ciudad": "Alcalá de Henares",
+  "tipo": "A",
+  "lema": "Salón de uñas en la calle Gerardo Diego, con clientas que llevan años volviendo. Manicura, acrílico, pedicura y depilación con hilo.",
+  "direccion": "C. Gerardo Diego, 2B, 28806 Alcalá de Henares",
+  "telefono": "654 770 651",
+  "whatsapp": "654770651",
+  "nota": "4,7",
+  "num_opiniones": 127,
+  "servicios": [
+    {
+      "nombre": "Manicura",
+      "desc": "Cada tres semanas, como tú.",
+      "palabra": "Manos"
+    },
+    {
+      "nombre": "Uñas de acrílico",
+      "desc": "Que duran más de un mes.",
+      "palabra": "Acrílico"
+    },
+    {
+      "nombre": "Pedicura",
+      "desc": "Cómoda y cuidada.",
+      "palabra": "Pies"
+    },
+    {
+      "nombre": "Depilación con hilo",
+      "desc": "Cejas y rostro.",
+      "palabra": "Hilo"
+    }
+  ],
+  "opiniones": [
+    {
+      "texto": "Llevo más de nueve años haciéndome la manicura cada tres semanas y estoy encantada. Son unas profesionales maravillosas.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "Me hice las uñas de acrílico y me duraron más de un mes. Te hacen sentir como en casa desde el minuto uno.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "El salón muy coqueto y limpio, el resultado genial (pedicura y depilación con hilo) y el trato maravilloso.",
+      "autor": "Cliente en Google"
+    }
+  ],
+  "horario": [
+    {
+      "dia": "Lunes a viernes",
+      "horas": "9:30 a 20:00"
+    },
+    {
+      "dia": "Sábado",
+      "horas": "10:00 a 14:00"
+    },
+    {
+      "dia": "Domingo",
+      "horas": "Cerrado"
+    }
+  ],
+  "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sr5ofhUShkeGn4Y87BZqL0bolsl2BtvsPK8_NTIkaRPMVv68TaBHPm7NWfilYMkoIwUUNa_gXRet5t078gN53JtsUghci2hEjTkwuUiV8HpZADtNDCDNzdA9VqzM-eWnVJWvg",
+  "fotos_escenas": [
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sx0Ujjd2TwHh7IuHZLRqg2_8Dva9Pm0TA5fLStl7eCv9uHdX4JOzs9BeFWG59o_carabcAwu1ZE-dyJXfOcLuDseZ-9IuAyXdDLBkRppwDVx6WoAlF6XlifTwtJoHvLfF1qxnUOGujVidV",
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SI9x4-fqqgVvdub0Kur60PBs7n4PgGiWtItD-6644Qljb4ucSIK5Eoj_MIT1_gdQgUab96cknGYjTHiZPE80ZRcKkKd76OqFprXAW3XuMyEHH-WphMNgUA6XjgJOhSHC3L8eu6",
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TVsEDXirN181KpNmOG7cT6s2bB1TqF-W106VPtlFZOJYD8fVl70CF4_yOohZl0x2U6hgs1iplOtrMYYSiLZ1a8bk8DEbDH5OCtBp2WxKJAQdBiI9StqKYCoYpmykS5YgBHYLd8"
+  ],
+  "fotos_reales": true
+}

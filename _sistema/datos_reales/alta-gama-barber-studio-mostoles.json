@@ -1,0 +1,72 @@
+{
+  "slug": "alta-gama-barber-studio-mostoles",
+  "sector": "barberia",
+  "nombre": "Alta Gama Barber Studio",
+  "titular": "Alta Gama|Barber Studio",
+  "barrio": "Móstoles centro",
+  "ciudad": "Móstoles",
+  "tipo": "A",
+  "lema": "Barbería en la calle Juan Ocaña, con 5 estrellas y casi 400 opiniones en Google. Se pide cita por Booksy.",
+  "direccion": "C. Juan Ocaña, 16, bajo, 28931 Móstoles",
+  "telefono": "602 699 021",
+  "whatsapp": "602699021",
+  "nota": "5,0",
+  "num_opiniones": 389,
+  "servicios": [
+    {
+      "nombre": "Corte de caballero",
+      "desc": "Clásico o moderno.",
+      "palabra": "Corte"
+    },
+    {
+      "nombre": "Corte infantil",
+      "desc": "Los peques, cómodos y bien atendidos.",
+      "palabra": "Peques"
+    },
+    {
+      "nombre": "Arreglo de barba",
+      "desc": "Perfilado a navaja.",
+      "palabra": "Barba"
+    },
+    {
+      "nombre": "Reserva online",
+      "desc": "Elige día y hora en Booksy.",
+      "palabra": ""
+    }
+  ],
+  "opiniones": [
+    {
+      "texto": "Llevamos un poco más de 6 meses viniendo y la experiencia ha sido excelente: el corte profesional y la atención muy buena. Mi hijo se siente muy cómodo aquí.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "Como siempre, excelente servicio. Son los mejores haciéndole el corte a mi peque.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "Excelente trato, muy profesionales y excelente local.",
+      "autor": "Cliente en Google"
+    }
+  ],
+  "horario": [
+    {
+      "dia": "Lunes a viernes",
+      "horas": "10:00 a 20:00"
+    },
+    {
+      "dia": "Sábado",
+      "horas": "10:00 a 15:00"
+    },
+    {
+      "dia": "Domingo",
+      "horas": "Cerrado"
+    }
+  ],
+  "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SUFRcULtr5v_fAVhsBRPLzBWPwHuWyHfgXvK_W9g6y_6UlUFYzP7lRc9i4k7jfII3PpB0_heZywtvMvUvmIvZYkv_xw3vlNTVlvPwU3vexGSX_NfWY8obJfP4_-mqn781dr5jrNDlJv06c",
+  "fotos_escenas": [
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SZnlF1KXR4rZHTPRcpMZS5i5nZRlHl6vs3H0nEvjJ1xzbKmB2sbXC0b9hoOF_PCl34niv-jp1YxWpcg_NdV4ZvPbesCwzAGAekQLXA1YgQBy6nvT7mKWdKC5YX4oUwRpa_NPuSOXtDqMFo",
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RyUQDW-BKfpiANGyKrVxU--FejjzpLeoQj8W7GJVx5yxz1VT_sEAFxv1TEyIb37y9QLFNNQuEVm3cGllgRIiTuv7RhbNBVD9zZ7QlvhK2ILo5XjLICecvrM_UXYDURB99bQaPjOZoexfnZ",
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S2xcPTNcqzkyWaMx06yrba_pUbIEFxoEsSDPmJpHf6BwniIDPP6DJBgIcXZcqEwmyBkUJuC0l8Ra_LgJrBtdeWwZTbtrdHwVYVy5OmO8kKduBQIn3u3-eCMcjKJEDS40tGPWzJEJbynQvQ"
+  ],
+  "fotos_reales": true
+}

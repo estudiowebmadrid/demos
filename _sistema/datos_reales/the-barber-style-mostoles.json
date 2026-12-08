@@ -1,0 +1,72 @@
+{
+  "slug": "the-barber-style-mostoles",
+  "sector": "barberia",
+  "nombre": "The Barber Style",
+  "titular": "The Barber|Style",
+  "barrio": "Móstoles",
+  "ciudad": "Móstoles",
+  "tipo": "A",
+  "lema": "Barbería en la calle de las Palmas con más de 500 opiniones en Google. Abierta también los domingos por la mañana.",
+  "direccion": "C. de las Palmas, 8, 28937 Móstoles",
+  "telefono": "643 686 577",
+  "whatsapp": "643686577",
+  "nota": "4,9",
+  "num_opiniones": 514,
+  "servicios": [
+    {
+      "nombre": "Corte de caballero",
+      "desc": "Rápido y con buena calidad.",
+      "palabra": "Corte"
+    },
+    {
+      "nombre": "Degradados",
+      "desc": "A máquina, al detalle.",
+      "palabra": "Fade"
+    },
+    {
+      "nombre": "Arreglo de barba",
+      "desc": "Bien perfilada.",
+      "palabra": "Barba"
+    },
+    {
+      "nombre": "Corte infantil",
+      "desc": "Familias que vuelven desde hace años.",
+      "palabra": "Peques"
+    }
+  ],
+  "opiniones": [
+    {
+      "texto": "He ido por primera vez (abren los domingos y es el día que puedo) y ha sido un excelente servicio. Aunque no tenía cita, me atendieron casi sin espera.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "Estoy encantadísima con el corte de pelo de mi hijo. Llevamos viniendo a esta peluquería desde que tenía cinco años y siempre hemos confiado en ellos.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "Fue la primera vez que fui y pienso repetir. El chico que me atendió estuvo muy atento y me hizo un corte perfecto.",
+      "autor": "Cliente en Google"
+    }
+  ],
+  "horario": [
+    {
+      "dia": "Lunes a viernes",
+      "horas": "9:30 a 14:00 y 16:00 a 21:00"
+    },
+    {
+      "dia": "Sábado",
+      "horas": "9:00 a 21:00"
+    },
+    {
+      "dia": "Domingo",
+      "horas": "10:00 a 15:00"
+    }
+  ],
+  "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QDlZeWGywOnfU_wh932CBow3bc8Z1Fd5nR0TaDgnM1bg0HppUeDru40j063-UKSxGU8v-qDi_DNcZ_n2-IwpnutmNS934G8PStEg9iqPQWWSFNiieXH7laB9Fqrx024cf0UueAIQ",
+  "fotos_escenas": [
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qf13fJE5UGIdCLD8ugt9Tl2zrAMQoGVe3tRnRZzf95gvRzYLqS5qTPAw7-j4UMNBe-n5ukPsBvdT84B9K4Tf-l7HwFv5uTmVLwMA81UVdjr1hDuRic8SV0bQevZS0Ky75tbVs",
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q5tudoJVliBQRg5HqgbB9qVrv4qU5WK8hQ_4KbsFtfhl_lToh5_KZMe4r5rkssXMMfSJLtxIV8UrWCwhCTXj3nqY0oeOgPqLj-eXuH8ff8pSIjsJ4K7UxPoYcD2cIzKSfl4xHb",
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R57saQhiCxixpvtU-MFjdeO6Gjn_EPwD628nAsR2hmtiO1_k1XN31ENGp54JbmbMeQLa9VT651QtOjVxzltQvWoAzq5oaUUGLxrkEcY05WEB72EqeJlAkvGVJXv4WBsDHJ8bws"
+  ],
+  "fotos_reales": true
+}

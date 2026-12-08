@@ -1,0 +1,67 @@
+{
+  "slug": "jd-tattoo-mostoles",
+  "sector": "tatuaje",
+  "nombre": "JD Tattoo",
+  "titular": "JD|Tattoo",
+  "barrio": "Móstoles",
+  "ciudad": "Móstoles",
+  "tipo": "B",
+  "lema": "Estudio de tatuajes en la calle Río Segre. Realismo y detalle, con 5 estrellas en Google.",
+  "direccion": "C. Río Segre, 2, 28935 Móstoles",
+  "telefono": "695 149 474",
+  "whatsapp": "695149474",
+  "nota": "5,0",
+  "num_opiniones": 79,
+  "servicios": [
+    {
+      "nombre": "Realismo",
+      "desc": "Mucho detalle, bien trabajado.",
+      "palabra": "Realismo"
+    },
+    {
+      "nombre": "Tatuajes a medida",
+      "desc": "Tu idea, plasmada tal cual.",
+      "palabra": "Diseño"
+    },
+    {
+      "nombre": "Primer tatuaje",
+      "desc": "Con calma y confianza.",
+      "palabra": "Primero"
+    }
+  ],
+  "opiniones": [
+    {
+      "texto": "Era el primer tatuaje grande de realismo que me hacía y ha quedado espectacular, súper bien trabajado y con muchísimo detalle.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "El estudio está impecable y el trato es súper cercano. Al ser mi primer tatuaje estaba algo nerviosa, pero supo transmitirme toda la confianza.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "Desde que entras se nota lo limpio y cuidado que está todo, algo que para mí es fundamental a la hora de hacerme un tatuaje.",
+      "autor": "Cliente en Google"
+    }
+  ],
+  "horario": [
+    {
+      "dia": "Lunes a viernes",
+      "horas": "10:00 a 14:00 y 16:00 a 19:00"
+    },
+    {
+      "dia": "Sábado",
+      "horas": "10:00 a 14:00"
+    },
+    {
+      "dia": "Domingo",
+      "horas": "Cerrado"
+    }
+  ],
+  "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SwYB5ycBzh32yBzDwFFmEQqTMY_BeHmEf4GcEHW8RkmCFNQe4KN4paj5c3k4LDASkmRbnpWEd9giHXLEYkO8PYJnzDm6vM3PmAtrjJkHwKDK24b5SSgDpP5KZtUWq6orY09dDkLeJKqN0k",
+  "fotos_escenas": [
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QHc2WrNYpsEWlM52f2HPEb7UtN7syHJ1XOY6lNaWXjxtZvGMHAQR0cxZm_ez5Ta1qbcFle5RVITAsEzB25iYD61FGxsrmsF7jSQL4XzfnbIT8FRBhRCYZuczBvU21cyZLQjxnWHXtx14Yb",
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TfRvknpwO2J-E_pV9QQipwqntXiqB08e7377my1D4W4P4Cj14tIo08CyZhZxDgNPG46bzGgMnfR__XfMg2oBZviRubnWmSDflb7ga2yWrkzqIVTAzld5is2rbZVAbVnEJisq8-5k4W8JRK",
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TXIcHffX-w7R8EWH0HTl7LtAgnSFzQE9tOmVEwM9RSBR34MOQzTv1HHSfFl5w0AFIC3PpbLviw6jHqBc16ZecKT394g2eV9U_4l4XEysH4zK1JP4pDGaqbzO0hfKXlsVHXLsZPzX168sk"
+  ],
+  "fotos_reales": true
+}

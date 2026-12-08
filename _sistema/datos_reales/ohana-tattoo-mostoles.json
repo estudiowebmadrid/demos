@@ -1,0 +1,63 @@
+{
+  "slug": "ohana-tattoo-mostoles",
+  "sector": "tatuaje",
+  "nombre": "Ohana Tattoo",
+  "titular": "Ohana|Tattoo",
+  "barrio": "Móstoles",
+  "ciudad": "Móstoles",
+  "tipo": "A",
+  "lema": "Estudio de tatuajes y piercing en la avenida Carlos V. 4,9 en Google con casi 300 opiniones.",
+  "direccion": "Av. Carlos V, 62, local 6, 28938 Móstoles",
+  "telefono": "651 019 642",
+  "whatsapp": "651019642",
+  "nota": "4,9",
+  "num_opiniones": 288,
+  "servicios": [
+    {
+      "nombre": "Tatuajes",
+      "desc": "Primer tatuaje o el siguiente.",
+      "palabra": "Tattoo"
+    },
+    {
+      "nombre": "Piercing",
+      "desc": "Rápido, con higiene y seguridad.",
+      "palabra": "Piercing"
+    },
+    {
+      "nombre": "Diseño a medida",
+      "desc": "Tu idea, dibujada para ti.",
+      "palabra": "Diseño"
+    }
+  ],
+  "opiniones": [
+    {
+      "texto": "Me hice mi primer tatuaje allí y salí encantada. El trato es muy bueno, te transmite muchísima confianza.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "Fui a hacerme un piercing y estoy encantada: todo muy fácil, rápido y con mucha higiene y seguridad.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "Súper buen trato desde antes de llegar. No nos hizo falta cita y fue un encanto.",
+      "autor": "Cliente en Google"
+    }
+  ],
+  "horario": [
+    {
+      "dia": "Lunes a sábado",
+      "horas": "11:00 a 21:00"
+    },
+    {
+      "dia": "Domingo",
+      "horas": "Cerrado"
+    }
+  ],
+  "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SeJ4vrscyW8IrW6dzi24Ocigemh0V8nGloyfeoRWfZxAqNkmfNhrulQ7CRB9czafzQVjKcxcivNs5GXZmz5TS8i977KwDKrA5sD3Az1gWElPOs4--ohlVfz2EiINK_KlsfqPkfbw",
+  "fotos_escenas": [
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TCE7aw1Mt2ge-nc6TGW6dd34qalAUPDO0YC0TOjwgKGyZm4rpdowLrh0Cj8wuK_ljhmO7wU4seF66eHS4xaK0Qdv5gTHeQpZJgzpXgcxOgod56Is80wtj_RROKZDfNi646qgct3pcvHkZd",
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TJZ7s9uIX37htvm9ijOtxW_I3_aPDLYhyn4j4lRNEeyu_N3DUlPd8ehEHesVY-lTutn-60gqI76wrQ3PWcty_V8E5ov8IjxcnvqMVgMnSAVaX0D5_cQcVIdnaWtL6Hh-2P04w",
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SmoIgfXxxT4fdASjcegyReDk2lW2nKUncGWlNoRv2SmMEnYZgPMA1hP2iyktOQy8bbF5U9Iv2Jpc632KTq5CJRsFc8j5NTfU_WJ5pFbzXdePLAWyucWGSj_9B82I9MZqDd-rVz6GFILnw"
+  ],
+  "fotos_reales": true
+}

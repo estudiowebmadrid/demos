@@ -1,0 +1,67 @@
+{
+  "slug": "sibarita-tattoo-mostoles",
+  "sector": "tatuaje",
+  "nombre": "Sibarita Tattoo",
+  "titular": "Sibarita|Tattoo",
+  "barrio": "Móstoles",
+  "ciudad": "Móstoles",
+  "tipo": "B",
+  "lema": "Estudio de tatuajes en la avenida del Dos de Mayo. Diseños hechos a mano y 4,9 en Google con más de 250 opiniones.",
+  "direccion": "Av. del Dos de Mayo, 25, 28934 Móstoles",
+  "telefono": "623 502 646",
+  "whatsapp": "623502646",
+  "nota": "4,9",
+  "num_opiniones": 254,
+  "servicios": [
+    {
+      "nombre": "Tatuajes",
+      "desc": "Realismo, líneas y color.",
+      "palabra": "Tattoo"
+    },
+    {
+      "nombre": "Diseños a mano",
+      "desc": "Se dibuja antes de tatuar.",
+      "palabra": "Diseño"
+    },
+    {
+      "nombre": "Primer tatuaje",
+      "desc": "Te acompañamos y aconsejamos en la curación.",
+      "palabra": "Primero"
+    }
+  ],
+  "opiniones": [
+    {
+      "texto": "El estudio es perfecto, grande y súper limpio. Hace los diseños a mano, increíbles, y tiene un montón de paciencia.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "Llegué con una idea y quería cambiar algunos detalles, y lo supo adaptar a la perfección. Además me ayudó con consejos para la curación.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "Me hice mi primer tatuaje grande y quedó increíble. Cuidó absolutamente todos los detalles, haciendo primero un diseño perfecto.",
+      "autor": "Cliente en Google"
+    }
+  ],
+  "horario": [
+    {
+      "dia": "Martes a viernes",
+      "horas": "10:00 a 14:00 y 15:30 a 20:00"
+    },
+    {
+      "dia": "Sábado",
+      "horas": "10:00 a 14:00"
+    },
+    {
+      "dia": "Domingo y lunes",
+      "horas": "Cerrado"
+    }
+  ],
+  "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RO3TIKEjCceH-xyxHQSUlcBI6AFNoOCT8R1_wXyGZqTYWRQgke1fFBkHds8QJAdT7bxYcbErTJ8kEUszTWVUEI-_0HmRfGep4RxEst1ITQOormH7Ux9j6UdwY6AYJC-lij7LPOtg",
+  "fotos_escenas": [
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TqvI2K9rJ7VmWC98t40UE4RRW4BGiBk9ME6eI5DIBlAj9ksqRleswYlZhJI3ebGHSMpagKdyNWgdJ5uqM6xVG8KdomVGxrxXc-1Ja05B5i4zVmdo4xxLOwLVKUQipn_EvkI1NtKdBCRSWh",
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rlo2C2s_KO_UdZGQprEcGwErUJgdq6YiCiVcHXPuvcSDdIf6xblEZRdHuuCesuII3GhWSjOD759yO8rH0FVOcr6A8z-FvfJ-1GZVQDLMz2srB8wU0zD4PQWWo5nEcwtr6ePDcy",
+    "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RVvw8FQHGzMREg6ZkqZKftM-wq7cLlwKpq67EH3fuoWnKJeVQ9Tula2ha1LaSgGE3rxTc3zoy1nwpoSJJ8NMaKLbPNKTE0pyp78AdYQTpP3rGHmfNLyaiJFwmHitc0h7zgOrG8Jg"
+  ],
+  "fotos_reales": true
+}
