@@ -53,6 +53,13 @@ h1,h2,h3{font-family:var(--display);font-weight:700;line-height:.92}
 .nota{display:flex;align-items:center;gap:10px;font-weight:500;animation:aparece .8s ease 1s both}
 @keyframes aparece{from{opacity:0;transform:translateY(16px)}}
 .estrellas{color:var(--acen);letter-spacing:2px}
+.hero-obj{position:absolute;z-index:2;right:max(-3vw,-50px);top:50%;width:min(50vw,660px);translate:0 -50%;animation:entra 1.6s cubic-bezier(.2,.9,.2,1) .15s both}
+@keyframes entra{from{opacity:0;scale:.55;rotate:-90deg}}
+.hero-obj .flota{animation:flota 7s ease-in-out infinite}
+@keyframes flota{50%{transform:translateY(-16px)}}
+.redondo{aspect-ratio:1;border-radius:50%;overflow:hidden;transform:rotate(var(--giro,0deg));box-shadow:0 50px 90px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.06)}
+.redondo img{width:100%;height:100%;object-fit:cover;transform:scale(var(--k,1))}
+.hero:has(.hero-obj){background:radial-gradient(900px 700px at 78% 50%,color-mix(in srgb,var(--t0) 14%,transparent),transparent 70%),var(--e0)}
 .hero-foto{position:absolute;inset:0;z-index:1;overflow:hidden}
 .hero-foto img{width:100%;height:115%;object-fit:cover;transform:translateY(var(--py,0px)) scale(var(--zm,1.08));animation:acerca 2.2s cubic-bezier(.2,.9,.2,1) both}
 @keyframes acerca{from{scale:1.18;filter:brightness(.4)}}
@@ -134,6 +141,8 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media (max-width:860px){
   .barra nav{display:none}.barra .boton span{display:none}
   .hero{align-items:flex-end;padding-top:120px}
+  .hero-obj{width:70vw;right:-12vw;top:120px;translate:0 0}
+  .hero:has(.hero-obj){padding-top:72vw}
   .hero-foto::after{background:linear-gradient(0deg,var(--e0) 30%,color-mix(in srgb,var(--e0) 60%,transparent) 60%,color-mix(in srgb,var(--e0) 25%,transparent))}
   .hero h1{font-size:clamp(3.2rem,15vw,5rem)}
   .escenario .env{grid-template-columns:1fr;align-content:center;gap:10px}
@@ -163,7 +172,9 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <main>
 <section class="hero">
-  <div class="hero-foto" aria-hidden="true"><img src="https://images.unsplash.com/photo-1676018366904-c083ed678e60?auto=format&fit=crop&w=2000&q=75" alt="" fetchpriority="high"></div>
+  
+  <div class="hero-obj" aria-hidden="true"><div class="flota"><div class="redondo" style="--k:1.04"><img src="https://images.unsplash.com/photo-1760836395840-fdfebd413333?auto=format&fit=crop&w=1300&h=1300&q=80" alt="" fetchpriority="high"></div></div></div>
+  
   <div class="env">
     <div class="hero-txt">
       <p class="lugar">Taller mecánico en Getafe Norte, Getafe</p>
@@ -272,6 +283,7 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const barra = document.getElementById('barra');
   const heroFoto = document.querySelector('.hero-foto img');
+  const redondo = document.querySelector('.redondo');
   const fotos = [...document.querySelectorAll('.ef')];
   const hist = document.getElementById('historia');
   const escenario = document.getElementById('escenario');
@@ -286,6 +298,7 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     const r = hist.getBoundingClientRect();
     barra.classList.toggle('solida', y > h * 0.85 && (r.bottom < 80 || r.top > 80));
     if (!quieto) {
+      if (redondo) redondo.style.setProperty('--giro', (y * 0.25) + 'deg');
       if (heroFoto && y < h * 1.2) { heroFoto.style.setProperty('--py', (y * 0.35) + 'px'); heroFoto.style.setProperty('--zm', 1.08 + y / h * 0.12); }
       desl.forEach((el, i) => {
         const b = el.getBoundingClientRect();

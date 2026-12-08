@@ -19,7 +19,7 @@ RAIZ = SISTEMA.parent
 
 TEMAS = {
     "taller": {
-        "foto_hero": "1676018366904-c083ed678e60", "fotos_escenas": ["1670645948617-f06d0d4a92d0", "1616788902258-138db56fe7e5", "1723099971299-3789db53604c"],
+        "foto_hero": "1676018366904-c083ed678e60", "fotos_escenas": ["1670645948617-f06d0d4a92d0", "1616788902258-138db56fe7e5", "1723099971299-3789db53604c"], "objeto_foto": {"id": "1760836395840-fdfebd413333", "escala": 1.04},
         "etiqueta": "Taller mecánico",
         "objeto": "rueda", "escenas": [["#1F3A5F", "#FFFFFF"], ["#F2C230", "#1E2328"], ["#1E2328", "#FFFFFF"]], "particula": "#F2C230",
         "fuentes": "family=Barlow+Condensed:wght@500;700;800&family=Barlow:wght@400;500;600",
@@ -54,7 +54,7 @@ TEMAS = {
         "titulo_servicios": "Precios",
     },
     "clinica": {
-        "foto_hero": "1649751361457-01d3a696c7e6", "fotos_escenas": ["1768507423533-b87b62769758", "1645005512968-0c1fe99f0093", "1772122028843-9139d23af4fb"],
+        "foto_hero": "1706353399656-210cca727a33", "fotos_escenas": ["1758691463000-08b98131daf3", "1540205895360-4ad4cffb3aa8", "1519823551278-64ac92734fb1"],
         "etiqueta": "Clínica",
         "objeto": "orbes", "escenas": [["#0F5257", "#FFFFFF"], ["#8FD3C1", "#14353A"], ["#DCEBF2", "#14353A"]], "particula": "#8FD3C1",
         "fuentes": "family=Manrope:wght@400;500;600;700;800",
@@ -71,7 +71,7 @@ TEMAS = {
         "titulo_servicios": "Tratamientos",
     },
     "restaurante": {
-        "foto_hero": "1414235077428-338989a2e8c0", "fotos_escenas": ["1774978472596-7a19e9d2c3b9", "1571167366136-b57e07761625", "1555939594-58d7cb561ad1"],
+        "foto_hero": "1780639026821-f680fae0d99d", "fotos_escenas": ["1590426556824-5d005c1d0ece", "1776191707227-109f5f3f09d3", "1625418277638-6db2d521a78c"], "objeto_foto": {"id": "1642706348960-da150137a687", "escala": 1.12},
         "etiqueta": "Restaurante",
         "objeto": "cuenco", "escenas": [["#5B6B2F", "#FFFFFF"], ["#E0A526", "#2A1E17"], ["#2A1E17", "#FBFAF6"]], "particula": "#E0A526",
         "fuentes": "family=Young+Serif&family=Karla:wght@400;500;700",
@@ -89,7 +89,7 @@ TEMAS = {
         "titulo_servicios": "De la carta",
     },
     "tatuaje": {
-        "foto_hero": "1769605767701-6e5a680ef685", "fotos_escenas": ["1775134061575-80f4bbd1a189", "1568515045052-f9a854d70bfd", "1769485016772-c5a4234a6be3"],
+        "foto_hero": "1552627019-947c3789ffb5", "fotos_escenas": ["1564426622559-5af68da63b96", "1565058379802-bbe93b2f703a", "1760877611905-0f885a3ce551"],
         "etiqueta": "Estudio de tatuaje",
         "objeto": "maquina", "escenas": [["#1D1A22", "#FFFFFF"], ["#B3261E", "#FFFFFF"], ["#1F6F78", "#FFFFFF"]], "particula": "#E9E6E1",
         "fuentes": "family=Pirata+One&family=IBM+Plex+Sans:wght@400;500;600",
