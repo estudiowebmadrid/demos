@@ -150,6 +150,18 @@ for _k, _png in OBJETOS_PNG.items():
 for _k, (_v, _m, _f) in VITRINA.items():
     TEMAS[_k].update({"vitrina": _v, "mascara": _m, "fantasma": _f})
 
+# Sectores tradicionales sin objeto recortado: portada en dos columnas con las fotos reales del negocio.
+# "oficio": carpinteria, cerrajeria, tapiceria, cristaleria, toldos, fontaneria, electricidad, imprenta...
+# "comercio": floristeria, panaderia, pasteleria, carniceria, zapateria, ferreteria, merceria, optica...
+import copy as _copy
+TEMAS["oficio"] = _copy.deepcopy(TEMAS["reformas"])
+TEMAS["oficio"].update({"etiqueta": "Oficio", "fantasma": "Oficio", "titulo_servicios": "Lo que hacemos"})
+TEMAS["oficio"].pop("objeto_png", None)
+TEMAS["comercio"] = _copy.deepcopy(TEMAS["restaurante"])
+TEMAS["comercio"].update({"etiqueta": "Comercio", "fantasma": "Tienda", "cta": "Preguntar por WhatsApp", "titulo_servicios": "Lo que encontrarás"})
+TEMAS["comercio"].pop("objeto_png", None)
+TEMAS["comercio"].pop("objeto_foto", None)
+
 
 def url_foto(f: str, w: int, h: int, q: int) -> str:
     """Admite: id de Unsplash, URL de Google (googleusercontent) o ruta local relativa a la demo."""
@@ -168,7 +180,10 @@ def solo_digitos(tel: str) -> str:
 
 def construir(ruta_json: Path, env: Environment) -> Path:
     datos = json.loads(ruta_json.read_text(encoding="utf-8"))
-    tema = TEMAS[datos["sector"]]
+    tema = dict(TEMAS[datos["sector"]])
+    for _k in ("etiqueta", "fantasma", "cta", "titulo_servicios"):
+        if datos.get(_k):
+            tema[_k] = datos[_k]
     wa = solo_digitos(datos.get("whatsapp") or "")
     if wa and not wa.startswith("34"):
         wa = "34" + wa
