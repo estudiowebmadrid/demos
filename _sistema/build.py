@@ -19,6 +19,8 @@ RAIZ = SISTEMA.parent
 
 TEMAS = {
     "taller": {
+        "etiqueta": "Taller mecánico",
+        "objeto": "rueda", "escenas": [["#1F3A5F", "#FFFFFF"], ["#F2C230", "#1E2328"], ["#1E2328", "#FFFFFF"]], "particula": "#F2C230",
         "fuentes": "family=Barlow+Condensed:wght@500;700;800&family=Barlow:wght@400;500;600",
         "display": "'Barlow Condensed', sans-serif",
         "texto": "'Barlow', sans-serif",
@@ -33,6 +35,8 @@ TEMAS = {
         "titulo_servicios": "Lo que hacemos en el taller",
     },
     "barberia": {
+        "etiqueta": "Barbería",
+        "objeto": "tijeras", "escenas": [["#1E3B2F", "#FFFFFF"], ["#A3302A", "#FFFFFF"], ["#B8893C", "#17251F"]], "particula": "#B8893C",
         "fuentes": "family=Zilla+Slab:wght@500;700&family=Work+Sans:wght@400;500;600",
         "display": "'Zilla Slab', serif",
         "texto": "'Work Sans', sans-serif",
@@ -48,6 +52,8 @@ TEMAS = {
         "titulo_servicios": "Precios",
     },
     "clinica": {
+        "etiqueta": "Clínica",
+        "objeto": "orbes", "escenas": [["#0F5257", "#FFFFFF"], ["#8FD3C1", "#14353A"], ["#DCEBF2", "#14353A"]], "particula": "#8FD3C1",
         "fuentes": "family=Manrope:wght@400;500;600;700;800",
         "display": "'Manrope', sans-serif",
         "texto": "'Manrope', sans-serif",
@@ -62,6 +68,8 @@ TEMAS = {
         "titulo_servicios": "Tratamientos",
     },
     "restaurante": {
+        "etiqueta": "Restaurante",
+        "objeto": "cuenco", "escenas": [["#5B6B2F", "#FFFFFF"], ["#E0A526", "#2A1E17"], ["#2A1E17", "#FBFAF6"]], "particula": "#E0A526",
         "fuentes": "family=Young+Serif&family=Karla:wght@400;500;700",
         "display": "'Young Serif', serif",
         "texto": "'Karla', sans-serif",
@@ -77,6 +85,8 @@ TEMAS = {
         "titulo_servicios": "De la carta",
     },
     "tatuaje": {
+        "etiqueta": "Estudio de tatuaje",
+        "objeto": "maquina", "escenas": [["#1D1A22", "#FFFFFF"], ["#B3261E", "#FFFFFF"], ["#1F6F78", "#FFFFFF"]], "particula": "#E9E6E1",
         "fuentes": "family=Pirata+One&family=IBM+Plex+Sans:wght@400;500;600",
         "display": "'Pirata One', serif",
         "texto": "'IBM Plex Sans', sans-serif",

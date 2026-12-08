@@ -9,251 +9,415 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;700&amp;family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
 <style>
 :root{
   --fondo:#E9EDEA;--sup:#F6F8F6;--tinta:#17251F;
   --prin:#1E3B2F;--acen:#B8893C;--suave:#56655D;
-  --radio:2px;--rojo:#A3302A;--pizarra:#17251F;
-  --display:&#39;Zilla Slab&#39;, serif;--texto:&#39;Work Sans&#39;, sans-serif;
-  --ancho:1120px;
+  --radio:2px;--display:&#39;Zilla Slab&#39;, serif;--texto:&#39;Work Sans&#39;, sans-serif;
+  --e0:#1E3B2F;--t0:#FFFFFF;
+  --part:#B8893C;--hueco:#1E3B2F;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--texto);background:var(--fondo);color:var(--tinta);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
-img,svg,iframe{display:block;max-width:100%}
+body{font-family:var(--texto);background:var(--fondo);color:var(--tinta);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+svg,iframe{display:block;max-width:100%}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--acen);outline-offset:3px}
-.envoltura{max-width:var(--ancho);margin:0 auto;padding:0 24px}
-h1,h2,h3{font-family:var(--display);line-height:1.05;font-weight:700}
-h2{font-size:clamp(2rem,4vw,2.9rem);margin-bottom:28px}
-section{padding:88px 0}
+.env{max-width:1200px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:.92}
+.boton{display:inline-flex;align-items:center;gap:10px;background:var(--acen);color:var(--tinta);text-decoration:none;font-weight:700;padding:16px 26px;border-radius:var(--radio);font-size:1rem;transition:transform .2s cubic-bezier(.3,1.6,.5,1)}
+.boton:hover{transform:translateY(-2px) scale(1.03)}
+.boton svg{width:20px;height:20px;flex:none}
+.boton.linea{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
 
 /* barra */
-.barra{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--fondo) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid color-mix(in srgb,var(--tinta) 12%,transparent)}
-.barra .envoltura{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
-.marca{font-family:var(--display);font-size:1.45rem;font-weight:700;text-decoration:none;white-space:nowrap}
-.barra nav{display:flex;gap:26px;font-size:.95rem}
-.barra nav a{text-decoration:none;color:var(--suave)}
-.barra nav a:hover{color:var(--tinta)}
-.boton{display:inline-flex;align-items:center;gap:10px;background:var(--prin);color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:var(--radio);font-size:1rem;transition:transform .15s ease,background .15s ease}
-.boton:hover{transform:translateY(-1px);background:color-mix(in srgb,var(--prin) 85%,#000)}
-.boton svg{width:20px;height:20px;flex:none}
-.boton.secundario{background:transparent;color:var(--tinta);box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--tinta) 25%,transparent)}
+.barra{position:fixed;inset:0 0 auto;z-index:40;transition:background .3s,color .3s;color:var(--t0)}
+.barra .env{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.barra.solida{background:color-mix(in srgb,var(--fondo) 90%,transparent);backdrop-filter:blur(12px);color:var(--tinta)}
+.marca{font-family:var(--display);font-size:1.5rem;font-weight:700;text-decoration:none;white-space:nowrap}
+.barra nav{display:flex;gap:28px;font-weight:500}
+.barra nav a{text-decoration:none;opacity:.8}.barra nav a:hover{opacity:1}
 .barra .boton{padding:10px 16px;font-size:.92rem}
 
-/* hero comun */
-.hero{padding:72px 0 96px;overflow:hidden}
-.hero .envoltura{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
-.lugar{color:var(--suave);font-weight:500;margin-bottom:14px}
-.hero h1{font-size:clamp(3rem,7.5vw,6rem);letter-spacing:-.01em;margin-bottom:20px}
-.lema{font-size:1.2rem;max-width:34ch;color:color-mix(in srgb,var(--tinta) 80%,transparent);margin-bottom:32px}
-.acciones{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
-.nota{display:flex;align-items:center;gap:10px;color:var(--suave);font-size:.95rem}
-.estrellas{color:var(--acen);letter-spacing:2px;font-size:1.05rem}
+/* hero */
+.hero{position:relative;min-height:100svh;background:var(--e0);color:var(--t0);overflow:hidden;display:flex;align-items:center;padding:110px 0 70px}
+.hero .env{position:relative;z-index:3;width:100%}
+.hero-txt{max-width:640px}
+.lugar{font-weight:500;opacity:.8;margin-bottom:18px}
+.hero h1{font-size:clamp(3.6rem,10.5vw,9.5rem);letter-spacing:-.02em;margin-bottom:26px}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.04em;white-space:nowrap}
+.hero h1 .ch{display:inline-block;transform:translateY(105%);animation:sube .9s cubic-bezier(.2,.9,.2,1) forwards;animation-delay:calc(var(--i) * 35ms + .15s)}
+@keyframes sube{to{transform:none}}
+.lema{font-size:1.2rem;max-width:36ch;opacity:.9;margin-bottom:34px;animation:aparece .8s ease .7s both}
+.acciones{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px;animation:aparece .8s ease .85s both}
+.nota{display:flex;align-items:center;gap:10px;font-weight:500;animation:aparece .8s ease 1s both}
+@keyframes aparece{from{opacity:0;transform:translateY(16px)}}
+.estrellas{color:var(--acen);letter-spacing:2px}
+.hero-obj{position:absolute;z-index:2;right:max(-4vw,-60px);top:50%;width:min(52vw,640px);translate:0 -50%;animation:entra 1.4s cubic-bezier(.2,.9,.2,1) .2s both}
+@keyframes entra{from{opacity:0;scale:.6;rotate:-40deg}}
+.hero-obj .flota{animation:flota 6s ease-in-out infinite}
+@keyframes flota{50%{transform:translateY(-18px) rotate(3deg)}}
+.hero-obj .obj{width:100%;transform:rotate(var(--giro,0deg));filter:drop-shadow(0 40px 50px rgba(0,0,0,.35))}
+.parts{position:absolute;inset:0;z-index:1;pointer-events:none;color:var(--part)}
+.par{position:absolute;opacity:.9}
+.par svg{width:100%;height:100%;animation:deriva 7s ease-in-out infinite alternate}
+@keyframes deriva{to{transform:translate(10px,-14px) rotate(25deg)}}
+.vapor path{stroke-dasharray:6 18;animation:humo 2.5s linear infinite}
+@keyframes humo{to{stroke-dashoffset:-48}}
+.aguja{animation:pica .12s linear infinite alternate}
+@keyframes pica{to{transform:translateY(-5px)}}
 
-/* servicios: lista de precios con puntos guia */
-.lista{list-style:none;max-width:760px}
-.lista li{padding:18px 0;border-bottom:1px solid color-mix(in srgb,var(--tinta) 14%,transparent)}
-.lista .fila{display:flex;align-items:baseline;gap:12px}
-.lista .nom{font-weight:600;font-size:1.1rem}
-.lista .guia{flex:1;border-bottom:2px dotted color-mix(in srgb,var(--tinta) 28%,transparent);transform:translateY(-4px)}
-.lista .precio{font-family:var(--display);font-size:1.3rem;white-space:nowrap}
-.lista .desc{color:var(--suave);font-size:.95rem;margin-top:4px;max-width:60ch}
+/* cinta */
+.cinta{background:var(--acen);color:var(--tinta);overflow:hidden;padding:18px 0;font-family:var(--display);font-size:clamp(1.4rem,3vw,2.2rem);white-space:nowrap;transform:rotate(-1.5deg) scale(1.02);position:relative;z-index:5;margin-top:-14px}
+.cinta .pista{display:inline-flex;gap:48px;animation:corre 26s linear infinite;padding-left:48px}
+.cinta span::after{content:"✦";margin-left:48px;opacity:.6}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* historia: escenas que cambian de color */
+.historia{height:calc(3 * 100vh + 40vh);position:relative}
+.escenario{position:sticky;top:0;height:100vh;overflow:hidden;background:var(--bg,var(--e0));color:var(--fg,var(--t0));transition:background .7s ease,color .7s ease}
+.escenario .env{height:100%;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:40px}
+.escena{grid-area:1/1;opacity:0;transform:translateY(60px);transition:opacity .6s ease,transform .8s cubic-bezier(.2,.9,.2,1);pointer-events:none}
+.escena.activa{opacity:1;transform:none;pointer-events:auto}
+.escena .cuenta{font-weight:600;opacity:.7;margin-bottom:14px;font-variant-numeric:tabular-nums}
+.escena h2{font-size:clamp(2.6rem,8vw,7.5rem);letter-spacing:-.02em;margin-bottom:22px}
+.escena p{font-size:1.15rem;max-width:40ch;opacity:.9;margin-bottom:18px}
+.escena .precio{font-family:var(--display);font-size:2.2rem}
+.escena-obj{grid-area:1/2;width:min(40vw,480px);justify-self:center;transform:rotate(var(--giro2,0deg)) scale(var(--esc,1));transition:transform .2s linear}
+.escena-obj .obj{width:100%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.3))}
+.barra-prog{position:absolute;left:28px;right:28px;bottom:32px;height:3px}
+.barra-prog::before{content:"";position:absolute;inset:0;background:currentColor;opacity:.2}
+.barra-prog i{position:absolute;inset:0 auto 0 0;width:var(--p,0%);background:currentColor}
+
+/* precios */
+.seccion{padding:120px 0;overflow:hidden}
+.titulo-grande{font-size:clamp(3rem,9vw,8rem);letter-spacing:-.02em;margin-bottom:56px;white-space:nowrap;will-change:transform}
+.lista{list-style:none}
+.lista li{display:grid;grid-template-columns:1fr auto;gap:8px 24px;padding:24px 0;border-top:2px solid color-mix(in srgb,var(--tinta) 14%,transparent);opacity:0;transform:translateY(30px);transition:opacity .6s ease,transform .7s cubic-bezier(.2,.9,.2,1);transition-delay:calc(var(--i) * 70ms)}
+.lista li.vis{opacity:1;transform:none}
+.lista .nom{font-family:var(--display);font-size:clamp(1.5rem,3vw,2.3rem);line-height:1.1;transition:color .2s}
+.lista .precio{font-family:var(--display);font-size:clamp(1.5rem,3vw,2.3rem);color:var(--prin)}
+.lista .desc{grid-column:1/-1;color:var(--suave);max-width:60ch}
+.lista li:hover .nom{color:var(--prin)}
 
 /* opiniones */
-#opiniones{background:var(--sup)}
-.opi-cab{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:40px}
-.opi-cab h2{margin:0}
-.media{display:flex;align-items:baseline;gap:12px}
-.media b{font-family:var(--display);font-size:3.4rem;line-height:1}
-.media span{color:var(--suave)}
-.opis{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
-.opis blockquote{border-left:3px solid var(--acen);padding-left:20px}
-.opis p{font-size:1.05rem;margin-bottom:14px}
-.opis cite{font-style:normal;font-weight:600;color:var(--suave);font-size:.95rem}
+.opiniones{background:var(--tinta);color:var(--fondo);padding:120px 0;overflow:hidden}
+.opi-cab{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:30px;margin-bottom:56px}
+.opi-cab h2{font-size:clamp(2.6rem,6vw,5rem);max-width:12ch}
+.media{display:flex;align-items:center;gap:18px}
+.media b{font-family:var(--display);font-size:clamp(5rem,12vw,9rem);line-height:.8;color:var(--acen)}
+.fila-opis{display:flex;gap:24px;width:max-content;animation:corre 50s linear infinite}
+.fila-opis.inv{animation-direction:reverse;margin-top:24px}
+.fila-opis:hover{animation-play-state:paused}
+.op{width:380px;flex:none;background:color-mix(in srgb,var(--fondo) 8%,transparent);border:1px solid color-mix(in srgb,var(--fondo) 16%,transparent);border-radius:calc(var(--radio) + 6px);padding:26px}
+.op p{margin:10px 0 16px}
+.op cite{font-style:normal;font-weight:700;opacity:.75}
 
 /* visita */
-.visita{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
-.horario{width:100%;border-collapse:collapse;margin-bottom:28px}
-.horario td{padding:10px 0;border-bottom:1px solid color-mix(in srgb,var(--tinta) 12%,transparent)}
+.visita{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.visita h2{font-size:clamp(2.6rem,6vw,5rem);margin-bottom:34px}
+.horario{width:100%;border-collapse:collapse;margin-bottom:28px;font-size:1.05rem}
+.horario td{padding:12px 0;border-bottom:1px solid color-mix(in srgb,var(--tinta) 14%,transparent)}
 .horario td:last-child{text-align:right;font-variant-numeric:tabular-nums}
-.horario .cerrado{color:var(--suave)}
-.datos p{margin-bottom:6px}
-.datos a{font-weight:600}
-.mapa{width:100%;height:420px;border:0;border-radius:var(--radio);filter:grayscale(.25)}
+.datos p{margin-bottom:6px}.datos a{font-weight:700}
+.mapa{width:100%;height:460px;border:0;border-radius:calc(var(--radio) + 6px);clip-path:inset(8% 8% round 20px);transition:clip-path 1s cubic-bezier(.2,.9,.2,1)}
+.mapa.vis{clip-path:inset(0 0 round calc(var(--radio) + 6px))}
 
-footer{padding:40px 0 110px;color:var(--suave);font-size:.9rem;border-top:1px solid color-mix(in srgb,var(--tinta) 12%,transparent)}
-footer .envoltura{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+/* cierre */
+.cierre{background:var(--e0);color:var(--t0);text-align:center;padding:140px 0;position:relative;overflow:hidden}
+.cierre h2{font-size:clamp(3rem,9vw,8rem);margin-bottom:36px;letter-spacing:-.02em}
+footer{background:var(--e0);color:var(--t0);padding:28px 0 110px;font-size:.9rem;border-top:1px solid color-mix(in srgb,var(--t0) 18%,transparent)}
+footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
-.wa-flota{position:fixed;right:20px;bottom:20px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.wa-flota{position:fixed;right:20px;bottom:20px;z-index:50;width:62px;height:62px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.25);animation:late 2.4s ease-in-out 3s infinite}
 .wa-flota svg{width:32px;height:32px}
+@keyframes late{0%,80%,100%{transform:scale(1)}90%{transform:scale(1.12)}}
 
-/* ===== TALLER ===== */
-.s-taller .hero h1{text-transform:uppercase;font-weight:800;letter-spacing:.005em;line-height:.92}
-.s-taller .boton{text-transform:uppercase;letter-spacing:.04em;font-family:var(--display);font-size:1.1rem}
-.s-taller .barra .boton{font-size:.95rem}
-.raya{height:14px;background:repeating-linear-gradient(-45deg,var(--acen) 0 18px,var(--tinta) 18px 36px)}
-.taco{width:100%;max-width:440px;margin-left:auto}
-.taco .aguja{transform-origin:200px 200px;transform:rotate(-120deg);animation:arranque 2.4s cubic-bezier(.2,.8,.2,1) .4s forwards}
-@keyframes arranque{0%{transform:rotate(-120deg)}45%{transform:rotate(95deg)}70%{transform:rotate(-60deg)}100%{transform:rotate(-90deg)}}
-.s-taller #servicios h2,.s-taller #opiniones h2,.s-taller #visita h2{text-transform:uppercase}
-
-/* ===== BARBERIA ===== */
-.s-barberia .hero .envoltura{grid-template-columns:auto 1fr;gap:56px}
-.poste{width:58px;height:440px;border-radius:30px;border:6px solid var(--acen);background:repeating-linear-gradient(-35deg,var(--rojo) 0 22px,#fff 22px 44px,var(--prin) 44px 66px,#fff 66px 88px);background-size:100% 214px;animation:gira 3.5s linear infinite;box-shadow:inset 0 0 0 3px rgba(0,0,0,.08)}
-@keyframes gira{to{background-position:0 214px}}
-.s-barberia .hero h1{font-size:clamp(3.2rem,8vw,6.6rem)}
-.s-barberia .precio{color:var(--prin)}
-.s-barberia .marca{color:var(--prin)}
-
-/* ===== CLINICA ===== */
-.s-clinica .hero{background:radial-gradient(1000px 500px at 85% 40%,color-mix(in srgb,var(--acen) 35%,transparent),transparent 70%)}
-.s-clinica .estrellas{color:var(--prin)}
-.s-clinica .hero h1{font-weight:800;letter-spacing:-.03em;font-size:clamp(2.8rem,6vw,4.8rem)}
-.respira{position:relative;width:min(380px,80vw);aspect-ratio:1;margin-left:auto;display:grid;place-items:center}
-.respira span{position:absolute;inset:0;border-radius:50%;border:2px solid color-mix(in srgb,var(--prin) 30%,transparent);animation:respira 6s ease-in-out infinite}
-.respira span:nth-child(2){inset:14%;animation-delay:.4s;background:color-mix(in srgb,var(--acen) 30%,transparent)}
-.respira span:nth-child(3){inset:30%;animation-delay:.8s;background:var(--prin);border:0}
-.respira em{position:relative;color:#fff;font-style:normal;font-weight:700;font-size:1.1rem}
-@keyframes respira{0%,100%{transform:scale(.94)}50%{transform:scale(1.04)}}
-.s-clinica .lista{display:grid;grid-template-columns:1fr 1fr;column-gap:48px;max-width:none}
-.s-clinica .guia{visibility:hidden}
-
-/* ===== RESTAURANTE ===== */
-.s-restaurante .hero h1{font-weight:400}
-.pizarra{background:var(--pizarra);color:#F3EFE6;padding:36px 34px;border-radius:var(--radio);transform:rotate(1.2deg);box-shadow:0 18px 40px rgba(42,30,23,.22);border:10px solid #7A5A3C}
-.pizarra h3{font-weight:400;font-size:1.7rem;margin-bottom:18px;color:var(--acen)}
-.pizarra ul{list-style:none}
-.pizarra li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px dashed rgba(243,239,230,.25);font-size:1.05rem}
-.pizarra li:last-child{border:0}
-.s-restaurante .precio{color:var(--prin)}
-
-/* ===== TATUAJE ===== */
-.s-tatuaje .hero h1{font-weight:400;font-size:clamp(3.4rem,8vw,6.8rem);line-height:.95}
-.s-tatuaje .boton:not(.secundario){background:var(--tinta)}
-.flash{width:100%;max-width:420px;margin-left:auto}
-.flash .trazo{fill:none;stroke:var(--tinta);stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:aguja 3s ease forwards .3s}
-.flash .relleno{opacity:0;animation:tinta .8s ease forwards 2.9s}
-@keyframes aguja{to{stroke-dashoffset:0}}
-@keyframes tinta{to{opacity:1}}
-.pasos{list-style:none;counter-reset:p;display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
-.pasos li{counter-increment:p;border-top:3px solid var(--tinta);padding-top:16px}
-.pasos li::before{content:counter(p);font-family:var(--display);font-size:2.6rem;color:var(--prin);display:block;line-height:1;margin-bottom:10px}
-.pasos b{display:block;font-size:1.1rem;margin-bottom:6px}
-.pasos p{color:var(--suave);font-size:.95rem}
+/* toques por sector */
+.s-taller .hero h1,.s-taller .escena h2,.s-taller .titulo-grande,.s-taller .cierre h2{text-transform:uppercase;font-weight:800}
+.s-taller .boton{text-transform:uppercase;letter-spacing:.04em}
+.s-restaurante h1,.s-restaurante h2,.s-tatuaje h1,.s-tatuaje h2{font-weight:400}
+.s-clinica h1,.s-clinica h2{font-weight:800;letter-spacing:-.04em}
 
 @media (max-width:860px){
-  .barra nav{display:none}
-  .hero .envoltura,.s-barberia .hero .envoltura,.visita{grid-template-columns:1fr}
-  .taco,.respira,.flash{margin:0 auto;max-width:320px}
-  .poste{width:100%;height:46px;border-radius:24px;background:repeating-linear-gradient(55deg,var(--rojo) 0 22px,#fff 22px 44px,var(--prin) 44px 66px,#fff 66px 88px);background-size:214px 100%;animation-name:gira-h}
-  .opis,.s-clinica .lista,.pasos{grid-template-columns:1fr}
-  section{padding:64px 0}
-  .barra .boton span{display:none}
+  .barra nav{display:none}.barra .boton span{display:none}
+  .hero{align-items:flex-end;padding-top:120px}
+  .hero-obj{width:62vw;right:-10vw;top:150px;translate:0 0}
+  .hero{padding-top:62vw}
+  .hero h1{font-size:clamp(3.2rem,15vw,5rem)}
+  .escenario .env{grid-template-columns:1fr;align-content:center;gap:10px}
+  .escena-obj{grid-area:1/1;width:52vw;justify-self:end}
+  .escena{grid-area:2/1}
+  .visita{grid-template-columns:1fr}
+  .op{width:300px}
+  .seccion{padding:80px 0}
 }
-@keyframes gira-h{to{background-position:214px 0}}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
-  .taco .aguja{transform:rotate(-90deg)}
-  .flash .trazo{stroke-dashoffset:0}.flash .relleno{opacity:1}
+  .hero h1 .ch{transform:none}.lista li{opacity:1;transform:none}.mapa{clip-path:none}
 }
 </style>
 </head>
 <body class="s-barberia">
 
 
-<header class="barra">
-  <div class="envoltura">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+
+  <symbol id="p1" viewBox="0 0 40 40"><rect x="2" y="14" width="36" height="8" rx="2" fill="currentColor"/><rect x="3" y="22" width="2" height="12" fill="currentColor"/><rect x="7" y="22" width="2" height="12" fill="currentColor"/><rect x="11" y="22" width="2" height="12" fill="currentColor"/><rect x="15" y="22" width="2" height="12" fill="currentColor"/><rect x="19" y="22" width="2" height="12" fill="currentColor"/><rect x="23" y="22" width="2" height="12" fill="currentColor"/><rect x="27" y="22" width="2" height="12" fill="currentColor"/><rect x="31" y="22" width="2" height="12" fill="currentColor"/><rect x="35" y="22" width="2" height="12" fill="currentColor"/></symbol>
+  <symbol id="p2" viewBox="0 0 40 40"><path d="M6 34 C10 18 22 10 36 6" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M10 36 C16 22 26 16 36 14" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/></symbol>
+  <symbol id="p3" viewBox="0 0 40 40"><path d="M20 2 L24 16 L38 20 L24 24 L20 38 L16 24 L2 20 L16 16 Z" fill="currentColor"/></symbol>
+
+</defs></svg>
+
+
+<header class="barra" id="barra">
+  <div class="env">
     <a class="marca" href="#">Barbería El Tupé</a>
-    <nav aria-label="Secciones">
-      <a href="#servicios">Precios</a>
-      <a href="#opiniones">Opiniones</a>
-      <a href="#visita">Dónde estamos</a>
-    </nav>
+    <nav aria-label="Secciones"><a href="#precios">Precios</a><a href="#opiniones">Opiniones</a><a href="#visita">Dónde estamos</a></nav>
     <a class="boton" href="https://wa.me/34600000000?text=Hola%2C+os+escribo+desde+la+web+de+Barber%C3%ADa+El+Tup%C3%A9" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg><span>WhatsApp</span></a>
   </div>
 </header>
 
 <main>
-
 <section class="hero">
-  <div class="envoltura">
-    <div class="poste" aria-hidden="true"></div>
-    <div>
+  <div class="parts" aria-hidden="true">
+    
+    <span class="par" style="left:6%;top:18%;width:38px;height:38px" data-v="0.5" data-r="10"><svg style="animation-delay:-1s"><use href="#p1"/></svg></span>
+    
+    <span class="par" style="left:14%;top:74%;width:28px;height:28px" data-v="-0.3" data-r="-20"><svg style="animation-delay:-2s"><use href="#p2"/></svg></span>
+    
+    <span class="par" style="left:26%;top:40%;width:20px;height:20px" data-v="0.8" data-r="40"><svg style="animation-delay:-3s"><use href="#p3"/></svg></span>
+    
+    <span class="par" style="left:40%;top:88%;width:32px;height:32px" data-v="0.4" data-r="-10"><svg style="animation-delay:-4s"><use href="#p1"/></svg></span>
+    
+    <span class="par" style="left:47%;top:12%;width:24px;height:24px" data-v="-0.6" data-r="60"><svg style="animation-delay:-5s"><use href="#p2"/></svg></span>
+    
+    <span class="par" style="left:58%;top:66%;width:18px;height:18px" data-v="0.9" data-r="15"><svg style="animation-delay:-6s"><use href="#p3"/></svg></span>
+    
+    <span class="par" style="left:66%;top:22%;width:40px;height:40px" data-v="-0.4" data-r="-35"><svg style="animation-delay:-7s"><use href="#p1"/></svg></span>
+    
+    <span class="par" style="left:75%;top:82%;width:26px;height:26px" data-v="0.6" data-r="25"><svg style="animation-delay:-8s"><use href="#p2"/></svg></span>
+    
+    <span class="par" style="left:86%;top:36%;width:34px;height:34px" data-v="-0.7" data-r="-50"><svg style="animation-delay:-9s"><use href="#p3"/></svg></span>
+    
+    <span class="par" style="left:93%;top:70%;width:24px;height:24px" data-v="0.5" data-r="5"><svg style="animation-delay:-10s"><use href="#p1"/></svg></span>
+    
+    <span class="par" style="left:53%;top:44%;width:16px;height:16px" data-v="-0.9" data-r="80"><svg style="animation-delay:-11s"><use href="#p2"/></svg></span>
+    
+    <span class="par" style="left:32%;top:60%;width:18px;height:18px" data-v="0.7" data-r="-15"><svg style="animation-delay:-12s"><use href="#p3"/></svg></span>
+    
+  </div>
+  <div class="hero-obj"><div class="flota">
+
+<svg viewBox="0 0 400 400" class="obj" aria-hidden="true">
+  <defs>
+    <linearGradient id="gOro" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a5a22"/><stop offset=".35" stop-color="#f3d58c"/><stop offset=".6" stop-color="#c79a45"/><stop offset="1" stop-color="#6e4f1c"/></linearGradient>
+    <linearGradient id="gHoja" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d969e"/><stop offset=".5" stop-color="#f7f9fa"/><stop offset="1" stop-color="#9aa3ab"/></linearGradient>
+  </defs>
+  
+  <g transform="rotate(17 200 215)">
+    <path d="M191 215 L200 24 Q216 120 213 215 Z" fill="url(#gHoja)" stroke="#5f676e" stroke-width="2"/>
+    <rect x="193" y="212" width="16" height="70" rx="6" fill="url(#gOro)"/>
+    <ellipse cx="201" cy="326" rx="40" ry="46" fill="none" stroke="url(#gOro)" stroke-width="16"/>
+    <path d="M238 336 q34 6 40 30" fill="none" stroke="url(#gOro)" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  
+  <g transform="rotate(-17 200 215)">
+    <path d="M191 215 L200 24 Q216 120 213 215 Z" fill="url(#gHoja)" stroke="#5f676e" stroke-width="2"/>
+    <rect x="193" y="212" width="16" height="70" rx="6" fill="url(#gOro)"/>
+    <ellipse cx="201" cy="326" rx="40" ry="46" fill="none" stroke="url(#gOro)" stroke-width="16"/>
+    
+  </g>
+  
+  <circle cx="200" cy="215" r="12" fill="url(#gOro)" stroke="#5a3f14" stroke-width="2"/>
+  <circle cx="200" cy="215" r="4" fill="#5a3f14"/>
+</svg>
+
+</div></div>
+  <div class="env">
+    <div class="hero-txt">
       <p class="lugar">Barbería en Lavapiés, Madrid</p>
-      <h1>Barbería El Tupé</h1>
+      <h1 aria-label="Barbería El Tupé"><span class="ln" aria-hidden="true"><span class="ch" style="--i:0">B</span><span class="ch" style="--i:1">a</span><span class="ch" style="--i:2">r</span><span class="ch" style="--i:3">b</span><span class="ch" style="--i:4">e</span><span class="ch" style="--i:5">r</span><span class="ch" style="--i:6">í</span><span class="ch" style="--i:7">a</span></span><span class="ln" aria-hidden="true"><span class="ch" style="--i:8">E</span><span class="ch" style="--i:9">l</span> <span class="ch" style="--i:11">T</span><span class="ch" style="--i:12">u</span><span class="ch" style="--i:13">p</span><span class="ch" style="--i:14">é</span></span></h1>
       <p class="lema">Cortes clásicos y degradados con navaja, toalla caliente y sin prisas.</p>
       <div class="acciones">
         <a class="boton" href="https://wa.me/34600000000?text=Hola%2C+os+escribo+desde+la+web+de+Barber%C3%ADa+El+Tup%C3%A9" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg>Reservar por WhatsApp</a>
-        <a class="boton secundario" href="#servicios">Ver precios</a>
+        <a class="boton linea" href="#precios">Ver precios</a>
       </div>
       <p class="nota"><span class="estrellas" aria-hidden="true">★★★★★</span>4,9 de media en 387 opiniones de Google</p>
     </div>
   </div>
 </section>
 
+<div class="cinta" aria-hidden="true"><div class="pista"><span>Corte</span><span>Degradado</span><span>Corte y barba</span><span>Arreglo de barba con toalla caliente</span><span>Afeitado clásico a navaja</span><span>Corte niño, hasta 12 años</span><span>Corte</span><span>Degradado</span><span>Corte y barba</span><span>Arreglo de barba con toalla caliente</span><span>Afeitado clásico a navaja</span><span>Corte niño, hasta 12 años</span></div></div>
 
+<section class="historia" id="historia">
+  <div class="escenario" id="escenario">
+    <div class="env">
+      
+      <article class="escena activa" data-bg="#1E3B2F" data-fg="#FFFFFF">
+        <p class="cuenta">1 / 3</p>
+        <h2>Corte</h2>
+        
+        <div class="precio">14 €</div>
+      </article>
+      
+      <article class="escena" data-bg="#A3302A" data-fg="#FFFFFF">
+        <p class="cuenta">2 / 3</p>
+        <h2>Degradado</h2>
+        
+        <div class="precio">16 €</div>
+      </article>
+      
+      <article class="escena" data-bg="#B8893C" data-fg="#17251F">
+        <p class="cuenta">3 / 3</p>
+        <h2>Corte y barba</h2>
+        
+        <div class="precio">22 €</div>
+      </article>
+      
+      <div class="escena-obj" aria-hidden="true">
 
-<section id="servicios">
-  <div class="envoltura">
-    <h2>Precios</h2>
+<svg viewBox="0 0 400 400" class="obj" aria-hidden="true">
+  <defs>
+    <linearGradient id="gOro" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a5a22"/><stop offset=".35" stop-color="#f3d58c"/><stop offset=".6" stop-color="#c79a45"/><stop offset="1" stop-color="#6e4f1c"/></linearGradient>
+    <linearGradient id="gHoja" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d969e"/><stop offset=".5" stop-color="#f7f9fa"/><stop offset="1" stop-color="#9aa3ab"/></linearGradient>
+  </defs>
+  
+  <g transform="rotate(17 200 215)">
+    <path d="M191 215 L200 24 Q216 120 213 215 Z" fill="url(#gHoja)" stroke="#5f676e" stroke-width="2"/>
+    <rect x="193" y="212" width="16" height="70" rx="6" fill="url(#gOro)"/>
+    <ellipse cx="201" cy="326" rx="40" ry="46" fill="none" stroke="url(#gOro)" stroke-width="16"/>
+    <path d="M238 336 q34 6 40 30" fill="none" stroke="url(#gOro)" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  
+  <g transform="rotate(-17 200 215)">
+    <path d="M191 215 L200 24 Q216 120 213 215 Z" fill="url(#gHoja)" stroke="#5f676e" stroke-width="2"/>
+    <rect x="193" y="212" width="16" height="70" rx="6" fill="url(#gOro)"/>
+    <ellipse cx="201" cy="326" rx="40" ry="46" fill="none" stroke="url(#gOro)" stroke-width="16"/>
     
+  </g>
+  
+  <circle cx="200" cy="215" r="12" fill="url(#gOro)" stroke="#5a3f14" stroke-width="2"/>
+  <circle cx="200" cy="215" r="4" fill="#5a3f14"/>
+</svg>
+
+</div>
+    </div>
+    <div class="barra-prog" aria-hidden="true"><i></i></div>
+  </div>
+</section>
+
+<section class="seccion" id="precios">
+  <div class="env">
+    <h2 class="titulo-grande desliza">Precios</h2>
     <ul class="lista">
-      
-      <li><div class="fila"><span class="nom">Corte</span><span class="guia"></span><span class="precio">14 €</span></div></li>
-      
-      <li><div class="fila"><span class="nom">Degradado</span><span class="guia"></span><span class="precio">16 €</span></div></li>
-      
-      <li><div class="fila"><span class="nom">Corte y barba</span><span class="guia"></span><span class="precio">22 €</span></div></li>
-      
-      <li><div class="fila"><span class="nom">Arreglo de barba con toalla caliente</span><span class="guia"></span><span class="precio">12 €</span></div></li>
-      
-      <li><div class="fila"><span class="nom">Afeitado clásico a navaja</span><span class="guia"></span><span class="precio">15 €</span></div></li>
-      
-      <li><div class="fila"><span class="nom">Corte niño, hasta 12 años</span><span class="guia"></span><span class="precio">11 €</span></div></li>
-      
+      <li class="rev" style="--i:0"><span class="nom">Corte</span><span class="precio">14 €</span></li><li class="rev" style="--i:1"><span class="nom">Degradado</span><span class="precio">16 €</span></li><li class="rev" style="--i:2"><span class="nom">Corte y barba</span><span class="precio">22 €</span></li><li class="rev" style="--i:3"><span class="nom">Arreglo de barba con toalla caliente</span><span class="precio">12 €</span></li><li class="rev" style="--i:4"><span class="nom">Afeitado clásico a navaja</span><span class="precio">15 €</span></li><li class="rev" style="--i:5"><span class="nom">Corte niño, hasta 12 años</span><span class="precio">11 €</span></li>
     </ul>
-    
   </div>
 </section>
 
-<section id="opiniones">
-  <div class="envoltura">
+<section class="opiniones" id="opiniones">
+  <div class="env">
     <div class="opi-cab">
-      <h2>Lo que dicen los clientes</h2>
-      <div class="media"><b>4,9</b><span><span class="estrellas" aria-hidden="true">★★★★★</span><br>387 opiniones en Google</span></div>
-    </div>
-    <div class="opis">
-      <blockquote><p>El mejor degradado que me han hecho en Madrid. Y te atienden a la hora que te dan.</p><cite>Marcos R.</cite></blockquote><blockquote><p>Ambiente de barbería de siempre, buena música y la toalla caliente es un lujo.</p><cite>Hugo S.</cite></blockquote><blockquote><p>Voy cada tres semanas desde hace dos años. Nunca he salido mal.</p><cite>Iván L.</cite></blockquote>
+      <h2>Lo que dicen de Barbería El Tupé</h2>
+      <div class="media"><b class="contador" data-fin="4,9">4,9</b><span><span class="estrellas" aria-hidden="true">★★★★★</span><br>387 opiniones en Google</span></div>
     </div>
   </div>
+  
+  <div class="fila-opis" >
+    <blockquote class="op"><span class="estrellas" aria-hidden="true">★★★★★</span><p>El mejor degradado que me han hecho en Madrid. Y te atienden a la hora que te dan.</p><cite>Marcos R.</cite></blockquote><blockquote class="op"><span class="estrellas" aria-hidden="true">★★★★★</span><p>Ambiente de barbería de siempre, buena música y la toalla caliente es un lujo.</p><cite>Hugo S.</cite></blockquote><blockquote class="op"><span class="estrellas" aria-hidden="true">★★★★★</span><p>Voy cada tres semanas desde hace dos años. Nunca he salido mal.</p><cite>Iván L.</cite></blockquote><blockquote class="op"><span class="estrellas" aria-hidden="true">★★★★★</span><p>El mejor degradado que me han hecho en Madrid. Y te atienden a la hora que te dan.</p><cite>Marcos R.</cite></blockquote><blockquote class="op"><span class="estrellas" aria-hidden="true">★★★★★</span><p>Ambiente de barbería de siempre, buena música y la toalla caliente es un lujo.</p><cite>Hugo S.</cite></blockquote><blockquote class="op"><span class="estrellas" aria-hidden="true">★★★★★</span><p>Voy cada tres semanas desde hace dos años. Nunca he salido mal.</p><cite>Iván L.</cite></blockquote>
+  </div>
+  
+  <div class="fila-opis inv" aria-hidden="true">
+    <blockquote class="op"><span class="estrellas" aria-hidden="true">★★★★★</span><p>Voy cada tres semanas desde hace dos años. Nunca he salido mal.</p><cite>Iván L.</cite></blockquote><blockquote class="op"><span class="estrellas" aria-hidden="true">★★★★★</span><p>Ambiente de barbería de siempre, buena música y la toalla caliente es un lujo.</p><cite>Hugo S.</cite></blockquote><blockquote class="op"><span class="estrellas" aria-hidden="true">★★★★★</span><p>El mejor degradado que me han hecho en Madrid. Y te atienden a la hora que te dan.</p><cite>Marcos R.</cite></blockquote><blockquote class="op"><span class="estrellas" aria-hidden="true">★★★★★</span><p>Voy cada tres semanas desde hace dos años. Nunca he salido mal.</p><cite>Iván L.</cite></blockquote><blockquote class="op"><span class="estrellas" aria-hidden="true">★★★★★</span><p>Ambiente de barbería de siempre, buena música y la toalla caliente es un lujo.</p><cite>Hugo S.</cite></blockquote><blockquote class="op"><span class="estrellas" aria-hidden="true">★★★★★</span><p>El mejor degradado que me han hecho en Madrid. Y te atienden a la hora que te dan.</p><cite>Marcos R.</cite></blockquote>
+  </div>
+  
 </section>
 
-<section id="visita">
-  <div class="envoltura visita">
+<section class="seccion" id="visita">
+  <div class="env visita">
     <div>
-      <h2>Dónde estamos</h2>
-      <table class="horario">
-        <tr><td>Lunes a viernes</td><td class="">10:00 a 20:30</td></tr><tr><td>Sábado</td><td class="">10:00 a 15:00</td></tr><tr><td>Domingo</td><td class="cerrado">Cerrado</td></tr>
-      </table>
+      <h2 class="desliza">Dónde estamos</h2>
+      <table class="horario"><tr><td>Lunes a viernes</td><td>10:00 a 20:30</td></tr><tr><td>Sábado</td><td>10:00 a 15:00</td></tr><tr><td>Domingo</td><td>Cerrado</td></tr></table>
       <div class="datos">
         <p>Calle del Ave María 30, 28012 Madrid</p>
         <p><a href="tel:+34600000000">600 000 000</a></p>
         <p><a href="https://instagram.com/barberiaeltupe" target="_blank" rel="noopener">@barberiaeltupe</a></p>
       </div>
     </div>
-    <iframe class="mapa" src="https://www.google.com/maps?q=Calle+del+Ave+Mar%C3%ADa+30%2C+28012+Madrid&amp;output=embed" loading="lazy" title="Mapa de Barbería El Tupé" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <iframe class="mapa rev" src="https://www.google.com/maps?q=Calle+del+Ave+Mar%C3%ADa+30%2C+28012+Madrid&amp;output=embed" loading="lazy" title="Mapa de Barbería El Tupé" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</section>
+
+<section class="cierre">
+  <div class="env">
+    <h2 class="desliza">¿Te toca corte?</h2>
+    <a class="boton" href="https://wa.me/34600000000?text=Hola%2C+os+escribo+desde+la+web+de+Barber%C3%ADa+El+Tup%C3%A9" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg>Reservar por WhatsApp</a>
   </div>
 </section>
 </main>
 
 <footer>
-  <div class="envoltura">
-    <span>Barbería El Tupé, Calle del Ave María 30, 28012 Madrid</span>
-    <span>Propuesta de diseño web para Barbería El Tupé</span>
-  </div>
+  <div class="env"><span>Barbería El Tupé, Calle del Ave María 30, 28012 Madrid</span><span>Propuesta de diseño web para Barbería El Tupé</span></div>
 </footer>
 
-<a class="wa-flota" href="https://wa.me/34600000000?text=Hola%2C+os+escribo+desde+la+web+de+Barber%C3%ADa+El+Tup%C3%A9" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp" style="color:#fff"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg></a>
+<a class="wa-flota" href="https://wa.me/34600000000?text=Hola%2C+os+escribo+desde+la+web+de+Barber%C3%ADa+El+Tup%C3%A9" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg></a>
+
+<script>
+(() => {
+  const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const barra = document.getElementById('barra');
+  const heroObj = document.querySelector('.hero-obj .obj');
+  const parts = [...document.querySelectorAll('.par')];
+  const hist = document.getElementById('historia');
+  const escenario = document.getElementById('escenario');
+  const escenas = [...document.querySelectorAll('.escena')];
+  const escObj = document.querySelector('.escena-obj');
+  const prog = document.querySelector('.barra-prog');
+  const desl = [...document.querySelectorAll('.desliza')];
+  let actual = -1;
+
+  function marco() {
+    const y = scrollY, h = innerHeight;
+    const r = hist.getBoundingClientRect();
+    barra.classList.toggle('solida', y > h * 0.85 && (r.bottom < 80 || r.top > 80));
+    if (!quieto) {
+      if (heroObj) heroObj.style.setProperty('--giro', (y * 0.18) + 'deg');
+      parts.forEach(p => { p.style.transform = `translateY(${y * p.dataset.v}px) rotate(${+p.dataset.r + y * 0.12}deg)`; });
+      desl.forEach((el, i) => {
+        const b = el.getBoundingClientRect();
+        const t = Math.min(1, Math.max(0, (h - b.top) / (h + b.height)));
+        el.style.transform = `translateX(${(0.5 - t) * (i % 2 ? -140 : 140)}px)`;
+      });
+    }
+    const p = Math.min(1, Math.max(0, -r.top / (r.height - h)));
+    const idx = Math.min(escenas.length - 1, Math.floor(p * escenas.length));
+    prog.style.setProperty('--p', (p * 100) + '%');
+    if (escObj && !quieto) { escObj.style.setProperty('--giro2', (p * 540) + 'deg'); escObj.style.setProperty('--esc', 0.85 + Math.sin(p * Math.PI) * 0.25); }
+    if (idx !== actual) {
+      actual = idx;
+      escenas.forEach((e, i) => e.classList.toggle('activa', i === idx));
+      escenario.style.setProperty('--bg', escenas[idx].dataset.bg);
+      escenario.style.setProperty('--fg', escenas[idx].dataset.fg);
+    }
+  }
+  let pendiente = false;
+  addEventListener('scroll', () => { if (!pendiente) { pendiente = true; requestAnimationFrame(() => { marco(); pendiente = false; }); } }, { passive: true });
+  addEventListener('resize', marco);
+  marco();
+
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vis'); io.unobserve(e.target); } }), { threshold: 0.15 });
+  document.querySelectorAll('.rev').forEach(el => io.observe(el));
+
+  const c = document.querySelector('.contador');
+  if (c && !quieto) {
+    const fin = parseFloat(c.dataset.fin.replace(',', '.'));
+    const io2 = new IntersectionObserver(es => { if (es[0].isIntersecting) { io2.disconnect(); const t0 = performance.now();
+      const paso = t => { const k = Math.min(1, (t - t0) / 1400); c.textContent = (fin * (1 - Math.pow(1 - k, 3))).toFixed(1).replace('.', ','); if (k < 1) requestAnimationFrame(paso); };
+      requestAnimationFrame(paso); } });
+    io2.observe(c);
+  }
+})();
+</script>
 </body>
 </html>
