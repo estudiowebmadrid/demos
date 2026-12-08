@@ -14,7 +14,7 @@
 :root{
   --fondo:#E9EDEA;--sup:#F6F8F6;--tinta:#17251F;
   --prin:#1E3B2F;--acen:#B8893C;--suave:#56655D;
-  --radio:2px;--display:&#39;Zilla Slab&#39;, serif;--texto:&#39;Work Sans&#39;, sans-serif;
+  --radio:2px;--display:'Zilla Slab', serif;--texto:'Work Sans', sans-serif;
   --e0:#1E3B2F;--t0:#FFFFFF;
   --part:#B8893C;--hueco:#1E3B2F;
 }
@@ -42,7 +42,7 @@ h1,h2,h3{font-family:var(--display);font-weight:700;line-height:.92}
 /* hero */
 .hero{position:relative;min-height:100svh;background:var(--e0);color:var(--t0);overflow:hidden;display:flex;align-items:center;padding:110px 0 70px}
 .hero .env{position:relative;z-index:3;width:100%}
-.hero-txt{max-width:640px}
+.hero-txt{max-width:min(760px,60vw)}
 .lugar{font-weight:500;opacity:.8;margin-bottom:18px}
 .hero h1{font-size:clamp(3.6rem,10.5vw,9.5rem);letter-spacing:-.02em;margin-bottom:26px}
 .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.04em;white-space:nowrap}

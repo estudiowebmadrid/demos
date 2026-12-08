@@ -14,7 +14,7 @@
 :root{
   --fondo:{{ tema.fondo }};--sup:{{ tema.superficie }};--tinta:{{ tema.tinta }};
   --prin:{{ tema.principal }};--acen:{{ tema.acento }};--suave:{{ tema.suave }};
-  --radio:{{ tema.radio }};--display:{{ tema.display }};--texto:{{ tema.texto }};
+  --radio:{{ tema.radio }};--display:{{ tema.display|safe }};--texto:{{ tema.texto|safe }};
   --e0:{{ tema.escenas[0][0] }};--t0:{{ tema.escenas[0][1] }};
   --part:{{ tema.particula }};--hueco:{{ tema.escenas[0][0] }};
 }
@@ -42,7 +42,7 @@ h1,h2,h3{font-family:var(--display);font-weight:700;line-height:.92}
 /* hero */
 .hero{position:relative;min-height:100svh;background:var(--e0);color:var(--t0);overflow:hidden;display:flex;align-items:center;padding:110px 0 70px}
 .hero .env{position:relative;z-index:3;width:100%}
-.hero-txt{max-width:640px}
+.hero-txt{max-width:min(760px,60vw)}
 .lugar{font-weight:500;opacity:.8;margin-bottom:18px}
 .hero h1{font-size:clamp(3.6rem,10.5vw,9.5rem);letter-spacing:-.02em;margin-bottom:26px}
 .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.04em;white-space:nowrap}
