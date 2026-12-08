@@ -211,6 +211,28 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;b
   *,*::before,*::after{animation:none!important;transition:none!important}
   .cab h1 .ln span{transform:none}.rev{opacity:1;transform:none}.mapa{clip-path:none}
 }
+
+/* ===== OBRA: del plano a la foto (modo plano) ===== */
+.obra{position:relative;background:#0D2742}
+.obra .escena{position:sticky;top:0;height:100vh;overflow:hidden;color:#EAF3FF}
+.obra canvas{position:absolute;inset:0;width:100%;height:100%;display:block;transform-origin:50% 50%}
+.obra .reja{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(170,205,240,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(170,205,240,.08) 1px,transparent 1px);background-size:48px 48px;transition:opacity .6s}
+.obra .velo{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(8,22,38,.55) 0%,rgba(8,22,38,0) 28%,rgba(8,22,38,0) 52%,rgba(8,22,38,.82) 100%)}
+.obra .gigante{position:absolute;left:-2vw;right:-2vw;top:50%;transform:translateY(-50%);font-family:var(--display);font-weight:800;font-size:clamp(7rem,24vw,26rem);line-height:.8;white-space:nowrap;text-transform:uppercase;color:transparent;-webkit-text-stroke:1.5px rgba(220,235,250,.28);pointer-events:none;letter-spacing:-.02em;transition:opacity .5s}
+.obra .sello{position:absolute;top:92px;left:40px;font:500 .72rem/1.5 ui-monospace,Menlo,Consolas,monospace;color:#BFD8F2;opacity:.85}
+.obra .sello b{display:block;font-size:.95rem;color:#fff;font-weight:600}
+.obra .cota{position:absolute;top:92px;right:40px;text-align:right;font:500 .72rem/1.5 ui-monospace,Menlo,Consolas,monospace;color:#BFD8F2}
+.obra .cota .num{font-family:var(--display);font-size:2.4rem;line-height:1;color:#fff;font-weight:700}
+.obra .base{position:absolute;left:0;right:0;bottom:0;padding:0 40px 40px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end;max-width:1400px;margin:0 auto}
+.obra h1{font-size:clamp(3rem,7.4vw,7.2rem);color:#fff;letter-spacing:-.02em;text-transform:none}
+.obra h1 .ln{display:block;overflow:hidden}.obra h1 .ln span{display:block}
+.obra .txt{max-width:46ch;margin-top:16px;color:#D6E6F6;font-size:1.02rem;min-height:3.2em;transition:opacity .35s}
+.obra .acc{display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.obra .acc .det{font-size:.85rem;color:#D6E6F6}
+.obra .rotulo{transition:opacity .35s,transform .35s}.obra .rotulo.cambia{opacity:0;transform:translateY(14px)}
+.obra .barrita{position:absolute;left:40px;right:40px;bottom:14px;height:2px;background:rgba(255,255,255,.15)}
+.obra .barrita i{display:block;height:100%;width:0;background:var(--acen)}
+@media(max-width:760px){.obra .base{grid-template-columns:1fr;padding:0 22px 34px}.obra .acc{align-items:flex-start}.obra .sello{left:22px;top:84px}.obra .cota{right:22px;top:84px}.obra .barrita{left:22px;right:22px}}
 </style>
 </head>
 <body class="s-estetica">
@@ -225,6 +247,7 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;b
 </header>
 
 <main>
+
 <section class="vitrina" id="vitrina" aria-label="Mi Salón de Uñas">
   <div class="escenario modo-obj" id="escenario">
     <div class="lineas" aria-hidden="true"></div>
@@ -263,6 +286,7 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;b
   </div>
   <script type="application/json" id="estados2">[{"desc": "Cada tres semanas, como t\u00fa.", "nombre": "Manicura", "palabra": "Manos"}, {"desc": "Que duran m\u00e1s de un mes.", "nombre": "U\u00f1as de acr\u00edlico", "palabra": "Acr\u00edlico"}, {"desc": "C\u00f3moda y cuidada.", "nombre": "Pedicura", "palabra": "Pies"}]</script>
 </section>
+
 
 <section class="seccion" id="elige">
   <div class="env">
@@ -348,7 +372,8 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;b
 <script>
 (() => {
   const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const esc = JSON.parse(document.getElementById('estados2').textContent);
+  const _e2 = document.getElementById('estados2');
+  const esc = _e2 ? JSON.parse(_e2.textContent) : [];
   const colores = [["#F7F0F0", "#3B1F2B"], ["#F1E3E5", "#3B1F2B"], ["#F4ECEF", "#3B1F2B"], ["#F7F0F0", "#3B1F2B"]];
   const base = { nom: "Mi Sal\u00f3n de U\u00f1as", det: document.getElementById('idet').innerHTML, pre: '', pal: "Belleza" };
   const estados = [base, ...esc.map(s => ({ nom: s.nombre, det: s.desc || '', pre: s.precio || '', pal: s.palabra || s.nombre.split(' ')[0].replace(/[,.]/g, '') }))];
@@ -382,8 +407,8 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;b
     barra.style.setProperty('--fg', dentro ? colores[actual % colores.length][1] : '');
   }
   let pend = false;
-  addEventListener('scroll', () => { if (!pend) { pend = true; requestAnimationFrame(() => { marco(); pend = false; }); } }, { passive: true });
-  addEventListener('resize', marco); marco();
+  if (_e2) addEventListener('scroll', () => { if (!pend) { pend = true; requestAnimationFrame(() => { marco(); pend = false; }); } }, { passive: true });
+  if (_e2) { addEventListener('resize', marco); marco(); }
 
   const paneles = [...document.querySelectorAll('.panel')];
   paneles.forEach(p => p.addEventListener('mouseenter', () => paneles.forEach(q => q.classList.toggle('on', q === p))));
@@ -406,6 +431,98 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;b
 
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vis'); io.unobserve(e.target); } }), { threshold: 0.12 });
   document.querySelectorAll('.rev').forEach(el => io.observe(el));
+})();
+</script>
+<script>
+(() => {
+  const obra = document.getElementById('obra'); if (!obra) return;
+  const D = JSON.parse(document.getElementById('obra-datos').textContent);
+  const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const cv = document.getElementById('lienzo'), cx = cv.getContext('2d');
+  const reja = document.getElementById('reja'), gig = document.getElementById('gigante'), barra = document.getElementById('barra');
+  const rot = document.getElementById('rotulo'), otit = document.getElementById('otit'), otxt = document.getElementById('otxt');
+  const onum = document.getElementById('onum'), fase = document.getElementById('fase'), obarra = document.getElementById('obarra');
+  const N = D.fotos.length, W = 960, H = 600, B = 24;
+  cv.width = W; cv.height = H;
+  const sc = []; // escenas: {img, bordes:Int32Array, orden:Float32Array, bloques:[{x,y,o}]}
+  const ruido = (x, y) => { const s = Math.sin(x * 12.9898 + y * 78.233) * 43758.5453; return s - Math.floor(s); };
+  function prepara(img) {
+    const o = document.createElement('canvas'); o.width = W; o.height = H; const c = o.getContext('2d');
+    const r = Math.max(W / img.naturalWidth, H / img.naturalHeight), w = img.naturalWidth * r, h = img.naturalHeight * r;
+    c.drawImage(img, (W - w) / 2, (H - h) / 2, w, h);
+    let px; try { px = c.getImageData(0, 0, W, H).data; } catch (e) { return { img: o, bordes: new Int32Array(0), orden: new Float32Array(0), bloques: [] }; }
+    const g = new Float32Array(W * H);
+    for (let i = 0; i < W * H; i++) g[i] = px[i * 4] * .3 + px[i * 4 + 1] * .59 + px[i * 4 + 2] * .11;
+    const m = new Float32Array(W * H); const hist = new Uint32Array(256);
+    for (let y = 1; y < H - 1; y++) for (let x = 1; x < W - 1; x++) {
+      const i = y * W + x;
+      const gx = -g[i - W - 1] - 2 * g[i - 1] - g[i + W - 1] + g[i - W + 1] + 2 * g[i + 1] + g[i + W + 1];
+      const gy = -g[i - W - 1] - 2 * g[i - W] - g[i - W + 1] + g[i + W - 1] + 2 * g[i + W] + g[i + W + 1];
+      const v = Math.min(255, Math.sqrt(gx * gx + gy * gy) / 4); m[i] = v; hist[v | 0]++;
+    }
+    let acum = 0, umbral = 255; const meta = W * H * 0.085;
+    for (let v = 255; v > 0; v--) { acum += hist[v]; if (acum > meta) { umbral = v; break; } }
+    const b = [], ord = [];
+    for (let y = 1; y < H - 1; y++) for (let x = 1; x < W - 1; x++) { const i = y * W + x; if (m[i] >= umbral) { b.push(i); ord.push(Math.min(.999, (x / W) * .45 + (1 - y / H) * .25 + ruido(x >> 4, y >> 4) * .3)); } }
+    const bl = []; for (let y = 0; y < H; y += B) for (let x = 0; x < W; x += B) bl.push({ x, y, o: Math.min(.999, (1 - y / H) * .35 + ruido(x, y) * .65) });
+    return { img: o, bordes: Int32Array.from(b), orden: Float32Array.from(ord), bloques: bl };
+  }
+  let listas = 0;
+  D.fotos.forEach((u, k) => { const im = new Image(); im.crossOrigin = 'anonymous'; im.referrerPolicy = 'no-referrer';
+    im.onload = () => { sc[k] = prepara(im); listas++; pinta(); }; im.onerror = () => { sc[k] = null; listas++; }; im.src = u; });
+  const lienzo = cx.createImageData(W, H);
+  const cl = (v, a, b) => Math.min(1, Math.max(0, (v - a) / (b - a)));
+  const suave = t => t * t * (3 - 2 * t);
+  function dibujaEscena(s, tl, tf, alfa) {
+    if (!s) return;
+    if (tf < 1 && s.bordes.length) {
+      const d = lienzo.data; d.fill(0);
+      const la = 1 - tf * .75;
+      for (let j = 0; j < s.bordes.length; j++) if (s.orden[j] < tl) { const p = s.bordes[j] * 4; d[p] = 222; d[p + 1] = 238; d[p + 2] = 255; d[p + 3] = 235 * la * alfa; }
+      const tmp = dibujaEscena.t || (dibujaEscena.t = Object.assign(document.createElement('canvas'), { width: W, height: H }));
+      tmp.getContext('2d').putImageData(lienzo, 0, 0);
+      if (tf > 0) pintaBloques(s, tf, alfa);
+      cx.drawImage(tmp, 0, 0);
+    } else pintaBloques(s, tf, alfa);
+  }
+  function pintaBloques(s, tf, alfa) {
+    cx.globalAlpha = alfa;
+    if (tf >= 1 || quieto) { cx.drawImage(s.img, 0, 0); cx.globalAlpha = 1; return; }
+    for (const b of s.bloques) if (b.o < tf) cx.drawImage(s.img, b.x, b.y, B, B, b.x, b.y, B, B);
+    cx.globalAlpha = 1;
+  }
+  let actual = -1;
+  function rotulo(k) {
+    if (k === actual) return; actual = k;
+    rot.classList.add('cambia');
+    setTimeout(() => {
+      const t = (D.titulos[k] || '').split('|');
+      otit.innerHTML = t.map(l => '<span class="ln"><span>' + l.replace(/</g, '&lt;') + '</span></span>').join('');
+      otxt.textContent = D.textos[k] || ''; gig.textContent = D.palabras[k] || (D.titulos[k] || '').split(' ')[0];
+      onum.textContent = String(k + 1).padStart(2, '0'); rot.classList.remove('cambia');
+    }, quieto ? 0 : 320);
+  }
+  function pinta() {
+    const r = obra.getBoundingClientRect(), h = innerHeight;
+    const p = Math.min(1, Math.max(0, -r.top / (r.height - h)));
+    obarra.style.width = (p * 100) + '%';
+    const pos = p * N, k = Math.min(N - 1, Math.floor(pos)), t = pos - k;
+    rotulo(k);
+    cx.setTransform(1, 0, 0, 1, 0, 0); cx.fillStyle = '#0D2742'; cx.fillRect(0, 0, W, H);
+    const tl = quieto ? 1 : cl(t, 0, .42), tf = quieto ? 1 : suave(cl(t, .36, .7)), tz = (k < N - 1 && !quieto) ? suave(cl(t, .74, 1)) : 0;
+    fase.textContent = tf <= 0 ? 'Plano' : tf < 1 ? 'Construyendo' : 'Terminado';
+    reja.style.opacity = String(1 - tf * .85 + tz * .85);
+    if (tz > 0) { // la camara entra: la escena se acerca y aparece el plano de la siguiente
+      const s = 1 + tz * .9; cx.setTransform(s, 0, 0, s, W / 2 * (1 - s), H / 2 * (1 - s));
+      dibujaEscena(sc[k], 1, 1, 1 - tz * .85);
+      cx.setTransform(1, 0, 0, 1, 0, 0);
+      if (tz > .35) dibujaEscena(sc[k + 1], cl(tz, .35, 1) * .35, 0, cl(tz, .35, .8));
+    } else dibujaEscena(sc[k], tl, tf, 1);
+    const dentro = r.bottom > 70; barra.classList.toggle('solida', !dentro); barra.style.setProperty('--fg', dentro ? '#FFFFFF' : '');
+  }
+  let pend = false;
+  addEventListener('scroll', () => { if (!pend) { pend = true; requestAnimationFrame(() => { pinta(); pend = false; }); } }, { passive: true });
+  addEventListener('resize', pinta); pinta();
 })();
 </script>
 </body>
