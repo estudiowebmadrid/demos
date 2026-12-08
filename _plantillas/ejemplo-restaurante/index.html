@@ -75,6 +75,9 @@ h1,h2,h3{font-family:var(--display);font-weight:600;line-height:.95}
 .pieza .marco img.on{clip-path:inset(0 0 0 0);transform:scale(1)}
 .pieza .gira{position:absolute;inset:0;border-radius:50%;overflow:hidden;transform:rotate(var(--giro,0deg));box-shadow:0 60px 110px -30px rgba(0,0,0,.6)}
 .pieza .gira img{width:100%;height:100%;object-fit:cover;transform:scale(var(--k,1))}
+.pieza.png-obj{--ar:1;width:min(42vw,58vh,600px)}
+.pieza .png{width:100%;height:100%;object-fit:contain;transform:rotate(var(--giro,0deg)) scale(var(--esc,1));filter:drop-shadow(0 45px 45px rgba(0,0,0,.35)) drop-shadow(0 10px 12px rgba(0,0,0,.2));animation:flota 7s ease-in-out infinite}
+@keyframes flota{50%{translate:0 -14px}}
 .pieza .gira::after{content:"";position:absolute;left:50%;top:50%;width:13%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#5b6168,#1f2226 70%);box-shadow:inset 0 0 0 3px #9aa1a8}
 
 .pie{position:absolute;left:0;right:0;bottom:28px;z-index:3}
@@ -222,13 +225,13 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;b
 
 <main>
 <section class="vitrina" id="vitrina" aria-label="Casa Lola">
-  <div class="escenario modo-split" id="escenario">
+  <div class="escenario modo-obj" id="escenario">
     <div class="lineas" aria-hidden="true"></div>
     <div class="fantasma" id="fantasma" aria-hidden="true"><span>Cocina</span></div>
 
-    <div class="pieza arco">
+    <div class="pieza png-obj">
       
-      <div class="marco"><img class="on" src="https://images.unsplash.com/photo-1780639026821-f680fae0d99d?auto=format&fit=crop&w=1100&h=1375&q=78" alt="" fetchpriority="high"><img class="" src="https://images.unsplash.com/photo-1590426556824-5d005c1d0ece?auto=format&fit=crop&w=1100&h=1375&q=78" alt="" loading="lazy"><img class="" src="https://images.unsplash.com/photo-1776191707227-109f5f3f09d3?auto=format&fit=crop&w=1100&h=1375&q=78" alt="" loading="lazy"><img class="" src="https://images.unsplash.com/photo-1625418277638-6db2d521a78c?auto=format&fit=crop&w=1100&h=1375&q=78" alt="" loading="lazy"></div>
+      <img class="png" src="/demos/_sistema/objetos/paellera.png" alt="" fetchpriority="high">
       
     </div>
 
@@ -351,7 +354,7 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;b
   const vit = document.getElementById('vitrina'), escn = document.getElementById('escenario'), barra = document.getElementById('barra');
   const fant = document.getElementById('fantasma'), info = document.getElementById('info');
   const cnum = document.getElementById('cnum'), pista = [...document.querySelectorAll('#pista i')];
-  const fotos = [...document.querySelectorAll('.pieza .marco img')], gira = document.querySelector('.pieza .gira');
+  const fotos = [...document.querySelectorAll('.pieza .marco img')], gira = document.querySelector('.pieza .gira'), png = document.querySelector('.pieza .png');
   let actual = 0;
 
   function estado(i) {
@@ -372,6 +375,7 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;b
     const p = Math.min(1, Math.max(0, -r.top / (r.height - h)));
     estado(Math.min(estados.length - 1, Math.floor(p * estados.length)));
     if (gira && !quieto) gira.style.setProperty('--giro', (p * 720) + 'deg');
+    if (png && !quieto) { png.style.setProperty('--giro', (-12 + p * 34) + 'deg'); png.style.setProperty('--esc', 0.92 + Math.sin(p * Math.PI) * 0.12); }
     const dentro = r.bottom > 70;
     barra.classList.toggle('solida', !dentro);
     barra.style.setProperty('--fg', dentro ? colores[actual % colores.length][1] : '');

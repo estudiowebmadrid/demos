@@ -143,6 +143,9 @@ VITRINA = {
     "estetica": ([["#F7F0F0", "#3B1F2B"], ["#F1E3E5", "#3B1F2B"], ["#F4ECEF", "#3B1F2B"], ["#F7F0F0", "#3B1F2B"]], "arco", "Belleza"),
     "gimnasio": ([["#111215", "#FFFFFF"], ["#171A21", "#FFFFFF"], ["#111215", "#FFFFFF"], ["#191C23", "#FFFFFF"]], "recto", "Train"),
 }
+OBJETOS_PNG = {"barberia": "tijeras.png", "tatuaje": "maquina.png", "restaurante": "paellera.png", "reformas": "taladro.png", "gimnasio": "pesa.png", "estetica": "esmalte.png"}
+for _k, _png in OBJETOS_PNG.items():
+    TEMAS[_k]["objeto_png"] = _png
 for _k, (_v, _m, _f) in VITRINA.items():
     TEMAS[_k].update({"vitrina": _v, "mascara": _m, "fantasma": _f})
 
