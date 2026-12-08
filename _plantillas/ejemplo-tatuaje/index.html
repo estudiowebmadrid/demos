@@ -375,7 +375,7 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;b
   const _e2 = document.getElementById('estados2');
   const esc = _e2 ? JSON.parse(_e2.textContent) : [];
   const colores = [["#111013", "#FFFFFF"], ["#191317", "#FFFFFF"], ["#121518", "#FFFFFF"], ["#111013", "#FFFFFF"]];
-  const base = { nom: "Tinta Brava", det: document.getElementById('idet').innerHTML, pre: '', pal: "Tattoo" };
+  const base = { nom: "Tinta Brava", det: (document.getElementById('idet') || {}).innerHTML || '', pre: '', pal: "Tattoo" };
   const estados = [base, ...esc.map(s => ({ nom: s.nombre, det: s.desc || '', pre: s.precio || '', pal: s.palabra || s.nombre.split(' ')[0].replace(/[,.]/g, '') }))];
   const vit = document.getElementById('vitrina'), escn = document.getElementById('escenario'), barra = document.getElementById('barra');
   const fant = document.getElementById('fantasma'), info = document.getElementById('info');

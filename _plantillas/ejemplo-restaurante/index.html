@@ -375,7 +375,7 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;b
   const _e2 = document.getElementById('estados2');
   const esc = _e2 ? JSON.parse(_e2.textContent) : [];
   const colores = [["#F3EDE4", "#2A1E17"], ["#EFE3D1", "#2A1E17"], ["#F1E6D8", "#2A1E17"], ["#F3EDE4", "#2A1E17"]];
-  const base = { nom: "Casa Lola", det: document.getElementById('idet').innerHTML, pre: '', pal: "Cocina" };
+  const base = { nom: "Casa Lola", det: (document.getElementById('idet') || {}).innerHTML || '', pre: '', pal: "Cocina" };
   const estados = [base, ...esc.map(s => ({ nom: s.nombre, det: s.desc || '', pre: s.precio || '', pal: s.palabra || s.nombre.split(' ')[0].replace(/[,.]/g, '') }))];
   const vit = document.getElementById('vitrina'), escn = document.getElementById('escenario'), barra = document.getElementById('barra');
   const fant = document.getElementById('fantasma'), info = document.getElementById('info');
