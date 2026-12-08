@@ -1,0 +1,68 @@
+{
+ "slug": "_plantillas/ejemplo-taller",
+ "sector": "taller",
+ "nombre": "Talleres Hermanos Ruiz",
+ "barrio": "Getafe Norte",
+ "ciudad": "Getafe",
+ "lema": "Mecánica, diagnosis y ITV sin sorpresas: te decimos el precio antes de tocar el coche.",
+ "direccion": "Calle de Madrid 24, 28901 Getafe",
+ "telefono": "600 000 000",
+ "whatsapp": "600000000",
+ "nota": "4,8",
+ "num_opiniones": 212,
+ "servicios": [
+  {
+   "nombre": "Cambio de aceite y filtros",
+   "precio": "desde 69 €",
+   "desc": "Aceite homologado para tu modelo, sin perder la garantía del fabricante."
+  },
+  {
+   "nombre": "Pre-ITV",
+   "precio": "35 €",
+   "desc": "Revisamos luces, frenos y emisiones para que pases a la primera."
+  },
+  {
+   "nombre": "Frenos",
+   "precio": "desde 90 €",
+   "desc": "Pastillas y discos, con prueba en carretera incluida."
+  },
+  {
+   "nombre": "Diagnosis electrónica",
+   "precio": "40 €",
+   "desc": "Leemos la centralita y te explicamos qué tiene el coche en tu idioma."
+  },
+  {
+   "nombre": "Neumáticos",
+   "precio": "a consultar",
+   "desc": "Montaje, equilibrado y alineado. Trabajamos con todas las marcas."
+  }
+ ],
+ "opiniones": [
+  {
+   "autor": "Javier M.",
+   "texto": "Me dieron el presupuesto por WhatsApp con fotos de la pieza. Cobraron lo que dijeron, ni un euro más."
+  },
+  {
+   "autor": "Lucía P.",
+   "texto": "Llevé el coche con un ruido que nadie encontraba. Lo vieron en una mañana."
+  },
+  {
+   "autor": "Andrés G.",
+   "texto": "Rápidos y honestos. Ya es mi taller de confianza para los dos coches de casa."
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "8:30 a 14:00 y 15:30 a 19:00"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "9:00 a 13:30"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "Cerrado"
+  }
+ ]
+}

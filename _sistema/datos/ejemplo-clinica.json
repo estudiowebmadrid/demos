@@ -1,0 +1,75 @@
+{
+ "slug": "_plantillas/ejemplo-clinica",
+ "sector": "clinica",
+ "especialidad": "Fisioterapia y osteopatía",
+ "nombre": "Fisioterapia Alameda",
+ "barrio": "el centro",
+ "ciudad": "Alcalá de Henares",
+ "lema": "Tratamos el dolor de espalda, cuello y lesiones deportivas con sesiones de una hora, siempre con el mismo fisio.",
+ "direccion": "Calle Mayor 40, 28801 Alcalá de Henares",
+ "telefono": "600 000 000",
+ "whatsapp": "600000000",
+ "frase_circulo": "Respira hondo",
+ "nota": "4,9",
+ "num_opiniones": 164,
+ "servicios": [
+  {
+   "nombre": "Primera valoración",
+   "precio": "40 €",
+   "desc": "Exploración completa y plan de tratamiento por escrito."
+  },
+  {
+   "nombre": "Sesión de fisioterapia",
+   "precio": "45 €",
+   "desc": "Una hora de tratamiento manual con el mismo fisio de principio a fin."
+  },
+  {
+   "nombre": "Osteopatía",
+   "precio": "50 €",
+   "desc": "Para dolores que vuelven: columna, mandíbula y cefaleas."
+  },
+  {
+   "nombre": "Lesiones deportivas",
+   "precio": "45 €",
+   "desc": "Esguinces, roturas fibrilares y vuelta a la competición."
+  },
+  {
+   "nombre": "Punción seca",
+   "precio": "+10 €",
+   "desc": "Se añade a la sesión cuando la contractura lo necesita."
+  },
+  {
+   "nombre": "Bono de 5 sesiones",
+   "precio": "200 €",
+   "desc": "Para tratamientos de varias semanas."
+  }
+ ],
+ "opiniones": [
+  {
+   "autor": "Carmen D.",
+   "texto": "Llegué con una lumbalgia que no me dejaba ni sentarme. A la tercera sesión estaba trabajando normal."
+  },
+  {
+   "autor": "Pablo T.",
+   "texto": "Me trataron un esguince antes de un torneo y llegué. Te explican todo lo que hacen."
+  },
+  {
+   "autor": "Elena V.",
+   "texto": "Profesionales y muy cercanos. Se nota que les importa cómo estás."
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "9:00 a 21:00"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "Cerrado"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "Cerrado"
+  }
+ ]
+}

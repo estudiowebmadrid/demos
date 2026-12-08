@@ -1,0 +1,68 @@
+{
+ "slug": "_plantillas/ejemplo-barberia",
+ "sector": "barberia",
+ "nombre": "Barbería El Tupé",
+ "barrio": "Lavapiés",
+ "ciudad": "Madrid",
+ "lema": "Cortes clásicos y degradados con navaja, toalla caliente y sin prisas.",
+ "direccion": "Calle del Ave María 30, 28012 Madrid",
+ "telefono": "600 000 000",
+ "whatsapp": "600000000",
+ "instagram": "barberiaeltupe",
+ "nota": "4,9",
+ "num_opiniones": 387,
+ "servicios": [
+  {
+   "nombre": "Corte",
+   "precio": "14 €"
+  },
+  {
+   "nombre": "Degradado",
+   "precio": "16 €"
+  },
+  {
+   "nombre": "Corte y barba",
+   "precio": "22 €"
+  },
+  {
+   "nombre": "Arreglo de barba con toalla caliente",
+   "precio": "12 €"
+  },
+  {
+   "nombre": "Afeitado clásico a navaja",
+   "precio": "15 €"
+  },
+  {
+   "nombre": "Corte niño, hasta 12 años",
+   "precio": "11 €"
+  }
+ ],
+ "opiniones": [
+  {
+   "autor": "Marcos R.",
+   "texto": "El mejor degradado que me han hecho en Madrid. Y te atienden a la hora que te dan."
+  },
+  {
+   "autor": "Hugo S.",
+   "texto": "Ambiente de barbería de siempre, buena música y la toalla caliente es un lujo."
+  },
+  {
+   "autor": "Iván L.",
+   "texto": "Voy cada tres semanas desde hace dos años. Nunca he salido mal."
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "10:00 a 20:30"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "10:00 a 15:00"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "Cerrado"
+  }
+ ]
+}

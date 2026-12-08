@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Talleres Hermanos Ruiz · Getafe</title>
+<meta name="description" content="Mecánica, diagnosis y ITV sin sorpresas: te decimos el precio antes de tocar el coche.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700;800&amp;family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --fondo:#E7E5E0;--sup:#F4F3F0;--tinta:#1E2328;
+  --prin:#1F3A5F;--acen:#F2C230;--suave:#5C6670;
+  --radio:4px;--rojo:#1F3A5F;--pizarra:#1E2328;
+  --display:&#39;Barlow Condensed&#39;, sans-serif;--texto:&#39;Barlow&#39;, sans-serif;
+  --ancho:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--texto);background:var(--fondo);color:var(--tinta);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg,iframe{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acen);outline-offset:3px}
+.envoltura{max-width:var(--ancho);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);line-height:1.05;font-weight:700}
+h2{font-size:clamp(2rem,4vw,2.9rem);margin-bottom:28px}
+section{padding:88px 0}
+
+/* barra */
+.barra{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--fondo) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid color-mix(in srgb,var(--tinta) 12%,transparent)}
+.barra .envoltura{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.marca{font-family:var(--display);font-size:1.45rem;font-weight:700;text-decoration:none;white-space:nowrap}
+.barra nav{display:flex;gap:26px;font-size:.95rem}
+.barra nav a{text-decoration:none;color:var(--suave)}
+.barra nav a:hover{color:var(--tinta)}
+.boton{display:inline-flex;align-items:center;gap:10px;background:var(--prin);color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:var(--radio);font-size:1rem;transition:transform .15s ease,background .15s ease}
+.boton:hover{transform:translateY(-1px);background:color-mix(in srgb,var(--prin) 85%,#000)}
+.boton svg{width:20px;height:20px;flex:none}
+.boton.secundario{background:transparent;color:var(--tinta);box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--tinta) 25%,transparent)}
+.barra .boton{padding:10px 16px;font-size:.92rem}
+
+/* hero comun */
+.hero{padding:72px 0 96px;overflow:hidden}
+.hero .envoltura{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.lugar{color:var(--suave);font-weight:500;margin-bottom:14px}
+.hero h1{font-size:clamp(3rem,7.5vw,6rem);letter-spacing:-.01em;margin-bottom:20px}
+.lema{font-size:1.2rem;max-width:34ch;color:color-mix(in srgb,var(--tinta) 80%,transparent);margin-bottom:32px}
+.acciones{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+.nota{display:flex;align-items:center;gap:10px;color:var(--suave);font-size:.95rem}
+.estrellas{color:var(--acen);letter-spacing:2px;font-size:1.05rem}
+
+/* servicios: lista de precios con puntos guia */
+.lista{list-style:none;max-width:760px}
+.lista li{padding:18px 0;border-bottom:1px solid color-mix(in srgb,var(--tinta) 14%,transparent)}
+.lista .fila{display:flex;align-items:baseline;gap:12px}
+.lista .nom{font-weight:600;font-size:1.1rem}
+.lista .guia{flex:1;border-bottom:2px dotted color-mix(in srgb,var(--tinta) 28%,transparent);transform:translateY(-4px)}
+.lista .precio{font-family:var(--display);font-size:1.3rem;white-space:nowrap}
+.lista .desc{color:var(--suave);font-size:.95rem;margin-top:4px;max-width:60ch}
+
+/* opiniones */
+#opiniones{background:var(--sup)}
+.opi-cab{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.opi-cab h2{margin:0}
+.media{display:flex;align-items:baseline;gap:12px}
+.media b{font-family:var(--display);font-size:3.4rem;line-height:1}
+.media span{color:var(--suave)}
+.opis{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.opis blockquote{border-left:3px solid var(--acen);padding-left:20px}
+.opis p{font-size:1.05rem;margin-bottom:14px}
+.opis cite{font-style:normal;font-weight:600;color:var(--suave);font-size:.95rem}
+
+/* visita */
+.visita{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.horario{width:100%;border-collapse:collapse;margin-bottom:28px}
+.horario td{padding:10px 0;border-bottom:1px solid color-mix(in srgb,var(--tinta) 12%,transparent)}
+.horario td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.horario .cerrado{color:var(--suave)}
+.datos p{margin-bottom:6px}
+.datos a{font-weight:600}
+.mapa{width:100%;height:420px;border:0;border-radius:var(--radio);filter:grayscale(.25)}
+
+footer{padding:40px 0 110px;color:var(--suave);font-size:.9rem;border-top:1px solid color-mix(in srgb,var(--tinta) 12%,transparent)}
+footer .envoltura{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+.wa-flota{position:fixed;right:20px;bottom:20px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.wa-flota svg{width:32px;height:32px}
+
+/* ===== TALLER ===== */
+.s-taller .hero h1{text-transform:uppercase;font-weight:800;letter-spacing:.005em;line-height:.92}
+.s-taller .boton{text-transform:uppercase;letter-spacing:.04em;font-family:var(--display);font-size:1.1rem}
+.s-taller .barra .boton{font-size:.95rem}
+.raya{height:14px;background:repeating-linear-gradient(-45deg,var(--acen) 0 18px,var(--tinta) 18px 36px)}
+.taco{width:100%;max-width:440px;margin-left:auto}
+.taco .aguja{transform-origin:200px 200px;transform:rotate(-120deg);animation:arranque 2.4s cubic-bezier(.2,.8,.2,1) .4s forwards}
+@keyframes arranque{0%{transform:rotate(-120deg)}45%{transform:rotate(95deg)}70%{transform:rotate(-60deg)}100%{transform:rotate(-90deg)}}
+.s-taller #servicios h2,.s-taller #opiniones h2,.s-taller #visita h2{text-transform:uppercase}
+
+/* ===== BARBERIA ===== */
+.s-barberia .hero .envoltura{grid-template-columns:auto 1fr;gap:56px}
+.poste{width:58px;height:440px;border-radius:30px;border:6px solid var(--acen);background:repeating-linear-gradient(-35deg,var(--rojo) 0 22px,#fff 22px 44px,var(--prin) 44px 66px,#fff 66px 88px);background-size:100% 214px;animation:gira 3.5s linear infinite;box-shadow:inset 0 0 0 3px rgba(0,0,0,.08)}
+@keyframes gira{to{background-position:0 214px}}
+.s-barberia .hero h1{font-size:clamp(3.2rem,8vw,6.6rem)}
+.s-barberia .precio{color:var(--prin)}
+.s-barberia .marca{color:var(--prin)}
+
+/* ===== CLINICA ===== */
+.s-clinica .hero{background:radial-gradient(1000px 500px at 85% 40%,color-mix(in srgb,var(--acen) 35%,transparent),transparent 70%)}
+.s-clinica .estrellas{color:var(--prin)}
+.s-clinica .hero h1{font-weight:800;letter-spacing:-.03em;font-size:clamp(2.8rem,6vw,4.8rem)}
+.respira{position:relative;width:min(380px,80vw);aspect-ratio:1;margin-left:auto;display:grid;place-items:center}
+.respira span{position:absolute;inset:0;border-radius:50%;border:2px solid color-mix(in srgb,var(--prin) 30%,transparent);animation:respira 6s ease-in-out infinite}
+.respira span:nth-child(2){inset:14%;animation-delay:.4s;background:color-mix(in srgb,var(--acen) 30%,transparent)}
+.respira span:nth-child(3){inset:30%;animation-delay:.8s;background:var(--prin);border:0}
+.respira em{position:relative;color:#fff;font-style:normal;font-weight:700;font-size:1.1rem}
+@keyframes respira{0%,100%{transform:scale(.94)}50%{transform:scale(1.04)}}
+.s-clinica .lista{display:grid;grid-template-columns:1fr 1fr;column-gap:48px;max-width:none}
+.s-clinica .guia{visibility:hidden}
+
+/* ===== RESTAURANTE ===== */
+.s-restaurante .hero h1{font-weight:400}
+.pizarra{background:var(--pizarra);color:#F3EFE6;padding:36px 34px;border-radius:var(--radio);transform:rotate(1.2deg);box-shadow:0 18px 40px rgba(42,30,23,.22);border:10px solid #7A5A3C}
+.pizarra h3{font-weight:400;font-size:1.7rem;margin-bottom:18px;color:var(--acen)}
+.pizarra ul{list-style:none}
+.pizarra li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px dashed rgba(243,239,230,.25);font-size:1.05rem}
+.pizarra li:last-child{border:0}
+.s-restaurante .precio{color:var(--prin)}
+
+/* ===== TATUAJE ===== */
+.s-tatuaje .hero h1{font-weight:400;font-size:clamp(3.4rem,8vw,6.8rem);line-height:.95}
+.s-tatuaje .boton:not(.secundario){background:var(--tinta)}
+.flash{width:100%;max-width:420px;margin-left:auto}
+.flash .trazo{fill:none;stroke:var(--tinta);stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:aguja 3s ease forwards .3s}
+.flash .relleno{opacity:0;animation:tinta .8s ease forwards 2.9s}
+@keyframes aguja{to{stroke-dashoffset:0}}
+@keyframes tinta{to{opacity:1}}
+.pasos{list-style:none;counter-reset:p;display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.pasos li{counter-increment:p;border-top:3px solid var(--tinta);padding-top:16px}
+.pasos li::before{content:counter(p);font-family:var(--display);font-size:2.6rem;color:var(--prin);display:block;line-height:1;margin-bottom:10px}
+.pasos b{display:block;font-size:1.1rem;margin-bottom:6px}
+.pasos p{color:var(--suave);font-size:.95rem}
+
+@media (max-width:860px){
+  .barra nav{display:none}
+  .hero .envoltura,.s-barberia .hero .envoltura,.visita{grid-template-columns:1fr}
+  .taco,.respira,.flash{margin:0 auto;max-width:320px}
+  .poste{width:100%;height:46px;border-radius:24px;background:repeating-linear-gradient(55deg,var(--rojo) 0 22px,#fff 22px 44px,var(--prin) 44px 66px,#fff 66px 88px);background-size:214px 100%;animation-name:gira-h}
+  .opis,.s-clinica .lista,.pasos{grid-template-columns:1fr}
+  section{padding:64px 0}
+  .barra .boton span{display:none}
+}
+@keyframes gira-h{to{background-position:214px 0}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .taco .aguja{transform:rotate(-90deg)}
+  .flash .trazo{stroke-dashoffset:0}.flash .relleno{opacity:1}
+}
+</style>
+</head>
+<body class="s-taller">
+
+
+<header class="barra">
+  <div class="envoltura">
+    <a class="marca" href="#">Talleres Hermanos Ruiz</a>
+    <nav aria-label="Secciones">
+      <a href="#servicios">Lo que hacemos en el taller</a>
+      <a href="#opiniones">Opiniones</a>
+      <a href="#visita">Dónde estamos</a>
+    </nav>
+    <a class="boton" href="https://wa.me/34600000000?text=Hola%2C+os+escribo+desde+la+web+de+Talleres+Hermanos+Ruiz" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg><span>WhatsApp</span></a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="envoltura">
+    <div>
+      <p class="lugar">Taller mecánico en Getafe Norte, Getafe</p>
+      <h1>Talleres Hermanos Ruiz</h1>
+      <p class="lema">Mecánica, diagnosis y ITV sin sorpresas: te decimos el precio antes de tocar el coche.</p>
+      <div class="acciones">
+        <a class="boton" href="https://wa.me/34600000000?text=Hola%2C+os+escribo+desde+la+web+de+Talleres+Hermanos+Ruiz" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg>Pedir cita por WhatsApp</a>
+        <a class="boton secundario" href="tel:+34600000000">Llamar al 600 000 000</a>
+      </div>
+      <p class="nota"><span class="estrellas" aria-hidden="true">★★★★★</span>4,8 de media en 212 opiniones de Google</p>
+    </div>
+    <svg class="taco" viewBox="0 0 400 400" role="img" aria-label="Cuentarrevoluciones">
+      <circle cx="200" cy="200" r="178" fill="var(--tinta)"/>
+      <circle cx="200" cy="200" r="160" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="2"/>
+      <path d="M 61.4 280 A 160 160 0 1 1 338.6 280" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="16"/>
+      <path d="M 360 200 A 160 160 0 0 1 338.6 280" fill="none" stroke="#C0392B" stroke-width="16"/>
+      
+      <g transform="rotate(-120 200 200)"><line x1="200" y1="48" x2="200" y2="70" stroke="#fff" stroke-width="4"/></g>
+      
+      <g transform="rotate(-90 200 200)"><line x1="200" y1="48" x2="200" y2="70" stroke="#fff" stroke-width="4"/></g>
+      
+      <g transform="rotate(-60 200 200)"><line x1="200" y1="48" x2="200" y2="70" stroke="#fff" stroke-width="4"/></g>
+      
+      <g transform="rotate(-30 200 200)"><line x1="200" y1="48" x2="200" y2="70" stroke="#fff" stroke-width="4"/></g>
+      
+      <g transform="rotate(0 200 200)"><line x1="200" y1="48" x2="200" y2="70" stroke="#fff" stroke-width="4"/></g>
+      
+      <g transform="rotate(30 200 200)"><line x1="200" y1="48" x2="200" y2="70" stroke="#fff" stroke-width="4"/></g>
+      
+      <g transform="rotate(60 200 200)"><line x1="200" y1="48" x2="200" y2="70" stroke="#fff" stroke-width="4"/></g>
+      
+      <g transform="rotate(90 200 200)"><line x1="200" y1="48" x2="200" y2="70" stroke="#fff" stroke-width="4"/></g>
+      
+      <g transform="rotate(120 200 200)"><line x1="200" y1="48" x2="200" y2="70" stroke="#fff" stroke-width="4"/></g>
+      
+      
+      <text x="109.06717007069486" y="260.4997184854173" fill="#fff" font-family="Barlow Condensed" font-weight="700" font-size="26" text-anchor="middle">0</text>
+      
+      <text x="95.00000000036968" y="207.9997213730717" fill="#fff" font-family="Barlow Condensed" font-weight="700" font-size="26" text-anchor="middle">1</text>
+      
+      <text x="109.06744869740972" y="155.4997989184633" fill="#fff" font-family="Barlow Condensed" font-weight="700" font-size="26" text-anchor="middle">2</text>
+      
+      <text x="147.50016086541422" y="117.06723972713347" fill="#fff" font-family="Barlow Condensed" font-weight="700" font-size="26" text-anchor="middle">3</text>
+      
+      <text x="200.00013931346416" y="103.00000000009241" fill="#fff" font-family="Barlow Condensed" font-weight="700" font-size="26" text-anchor="middle">4</text>
+      
+      <text x="252.50008043264552" y="117.0673790404909" fill="#fff" font-family="Barlow Condensed" font-weight="700" font-size="26" text-anchor="middle">5</text>
+      
+      <text x="290.93269061626785" y="155.50004021633816" fill="#fff" font-family="Barlow Condensed" font-weight="700" font-size="26" text-anchor="middle">6</text>
+      
+      <text x="305.0" y="208.0" fill="#fff" font-family="Barlow Condensed" font-weight="700" font-size="26" text-anchor="middle">7</text>
+      
+      <text x="290.93269061626785" y="260.49995978366184" fill="#fff" font-family="Barlow Condensed" font-weight="700" font-size="26" text-anchor="middle">8</text>
+      
+      <text x="200" y="262" fill="var(--acen)" font-family="Barlow Condensed" font-size="18" text-anchor="middle" letter-spacing="2">x1000 rpm</text>
+      <g class="aguja"><line x1="200" y1="200" x2="200" y2="62" stroke="var(--acen)" stroke-width="6" stroke-linecap="round"/></g>
+      <circle cx="200" cy="200" r="16" fill="var(--acen)"/><circle cx="200" cy="200" r="6" fill="var(--tinta)"/>
+    </svg>
+  </div>
+</section>
+<div class="raya" aria-hidden="true"></div>
+
+
+
+<section id="servicios">
+  <div class="envoltura">
+    <h2>Lo que hacemos en el taller</h2>
+    
+    <ul class="lista">
+      
+      <li><div class="fila"><span class="nom">Cambio de aceite y filtros</span><span class="guia"></span><span class="precio">desde 69 €</span></div><p class="desc">Aceite homologado para tu modelo, sin perder la garantía del fabricante.</p></li>
+      
+      <li><div class="fila"><span class="nom">Pre-ITV</span><span class="guia"></span><span class="precio">35 €</span></div><p class="desc">Revisamos luces, frenos y emisiones para que pases a la primera.</p></li>
+      
+      <li><div class="fila"><span class="nom">Frenos</span><span class="guia"></span><span class="precio">desde 90 €</span></div><p class="desc">Pastillas y discos, con prueba en carretera incluida.</p></li>
+      
+      <li><div class="fila"><span class="nom">Diagnosis electrónica</span><span class="guia"></span><span class="precio">40 €</span></div><p class="desc">Leemos la centralita y te explicamos qué tiene el coche en tu idioma.</p></li>
+      
+      <li><div class="fila"><span class="nom">Neumáticos</span><span class="guia"></span><span class="precio">a consultar</span></div><p class="desc">Montaje, equilibrado y alineado. Trabajamos con todas las marcas.</p></li>
+      
+    </ul>
+    
+  </div>
+</section>
+
+<section id="opiniones">
+  <div class="envoltura">
+    <div class="opi-cab">
+      <h2>Lo que dicen los clientes</h2>
+      <div class="media"><b>4,8</b><span><span class="estrellas" aria-hidden="true">★★★★★</span><br>212 opiniones en Google</span></div>
+    </div>
+    <div class="opis">
+      <blockquote><p>Me dieron el presupuesto por WhatsApp con fotos de la pieza. Cobraron lo que dijeron, ni un euro más.</p><cite>Javier M.</cite></blockquote><blockquote><p>Llevé el coche con un ruido que nadie encontraba. Lo vieron en una mañana.</p><cite>Lucía P.</cite></blockquote><blockquote><p>Rápidos y honestos. Ya es mi taller de confianza para los dos coches de casa.</p><cite>Andrés G.</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="visita">
+  <div class="envoltura visita">
+    <div>
+      <h2>Dónde estamos</h2>
+      <table class="horario">
+        <tr><td>Lunes a viernes</td><td class="">8:30 a 14:00 y 15:30 a 19:00</td></tr><tr><td>Sábado</td><td class="">9:00 a 13:30</td></tr><tr><td>Domingo</td><td class="cerrado">Cerrado</td></tr>
+      </table>
+      <div class="datos">
+        <p>Calle de Madrid 24, 28901 Getafe</p>
+        <p><a href="tel:+34600000000">600 000 000</a></p>
+        
+      </div>
+    </div>
+    <iframe class="mapa" src="https://www.google.com/maps?q=Calle+de+Madrid+24%2C+28901+Getafe&amp;output=embed" loading="lazy" title="Mapa de Talleres Hermanos Ruiz" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="envoltura">
+    <span>Talleres Hermanos Ruiz, Calle de Madrid 24, 28901 Getafe</span>
+    <span>Propuesta de diseño web para Talleres Hermanos Ruiz</span>
+  </div>
+</footer>
+
+<a class="wa-flota" href="https://wa.me/34600000000?text=Hola%2C+os+escribo+desde+la+web+de+Talleres+Hermanos+Ruiz" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp" style="color:#fff"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg></a>
+</body>
+</html>

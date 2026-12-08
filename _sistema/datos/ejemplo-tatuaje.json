@@ -1,0 +1,57 @@
+{
+ "slug": "_plantillas/ejemplo-tatuaje",
+ "sector": "tatuaje",
+ "nombre": "Tinta Brava",
+ "barrio": "Malasaña",
+ "ciudad": "Madrid",
+ "instagram": "tintabrava.tattoo",
+ "palabra_filacteria": "Tinta Brava",
+ "lema": "Tradicional, neotradicional y línea fina. Cada diseño se dibuja para ti, nunca sale de un catálogo.",
+ "direccion": "Calle del Espíritu Santo 15, 28004 Madrid",
+ "telefono": "600 000 000",
+ "whatsapp": "600000000",
+ "nota": "5,0",
+ "num_opiniones": 143,
+ "servicios": [
+  {
+   "nombre": "Cuéntanos la idea",
+   "desc": "Escríbenos por WhatsApp con la idea, la zona y el tamaño aproximado."
+  },
+  {
+   "nombre": "Diseño a medida",
+   "desc": "Te enseñamos el boceto y lo ajustamos hasta que sea exactamente lo que quieres."
+  },
+  {
+   "nombre": "Sesión",
+   "desc": "Material estéril de un solo uso y el tiempo que haga falta, sin prisas."
+  },
+  {
+   "nombre": "Cuidados",
+   "desc": "Te damos la guía de curado y revisamos el tatuaje gratis si necesita retoque."
+  }
+ ],
+ "opiniones": [
+  {
+   "autor": "Sara B.",
+   "texto": "Llegué con una idea vaga y salí con el tatuaje que tenía en la cabeza. La línea es perfecta."
+  },
+  {
+   "autor": "Álex C.",
+   "texto": "Estudio limpísimo y trato de diez. Ya voy a por el tercero."
+  },
+  {
+   "autor": "Nerea O.",
+   "texto": "Me explicaron todo el proceso y el curado fue genial. Muy recomendable."
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Martes a sábado",
+   "horas": "11:00 a 20:00"
+  },
+  {
+   "dia": "Domingo y lunes",
+   "horas": "Cerrado"
+  }
+ ]
+}

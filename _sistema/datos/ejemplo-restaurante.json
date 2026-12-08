@@ -1,0 +1,82 @@
+{
+ "slug": "_plantillas/ejemplo-restaurante",
+ "sector": "restaurante",
+ "especialidad": "Cocina casera",
+ "nombre": "Casa Lola",
+ "barrio": "Chamberí",
+ "ciudad": "Madrid",
+ "lema": "Menú del día con guisos de cuchara, pescado de lonja y postres hechos en casa.",
+ "direccion": "Calle de Ponzano 18, 28010 Madrid",
+ "telefono": "600 000 000",
+ "whatsapp": "600000000",
+ "nota": "4,7",
+ "num_opiniones": 529,
+ "pizarra": [
+  {
+   "nombre": "Lentejas estofadas",
+   "precio": "incluido"
+  },
+  {
+   "nombre": "Merluza a la romana",
+   "precio": "incluido"
+  },
+  {
+   "nombre": "Arroz con leche",
+   "precio": "incluido"
+  },
+  {
+   "nombre": "Menú del día completo",
+   "precio": "14,50 €"
+  }
+ ],
+ "servicios": [
+  {
+   "nombre": "Croquetas de jamón, 8 unidades",
+   "precio": "9 €"
+  },
+  {
+   "nombre": "Ensaladilla rusa",
+   "precio": "8 €"
+  },
+  {
+   "nombre": "Callos a la madrileña",
+   "precio": "12 €"
+  },
+  {
+   "nombre": "Cachopo para dos",
+   "precio": "24 €"
+  },
+  {
+   "nombre": "Tarta de queso de la casa",
+   "precio": "6 €"
+  }
+ ],
+ "opiniones": [
+  {
+   "autor": "Rosa F.",
+   "texto": "El menú del día de toda la vida, bien hecho y a buen precio. Las croquetas, imprescindibles."
+  },
+  {
+   "autor": "Diego A.",
+   "texto": "Vamos con la oficina cada viernes. Siempre hay sitio si avisas por WhatsApp."
+  },
+  {
+   "autor": "Teresa N.",
+   "texto": "La tarta de queso merece el viaje. Servicio rápido y muy amable."
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a jueves",
+   "horas": "13:00 a 16:30"
+  },
+  {
+   "dia": "Viernes y sábado",
+   "horas": "13:00 a 16:30 y 20:30 a 23:30"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "Cerrado"
+  }
+ ]
+}
