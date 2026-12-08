@@ -233,6 +233,18 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;b
 .obra .barrita{position:absolute;left:40px;right:40px;bottom:14px;height:2px;background:rgba(255,255,255,.15)}
 .obra .barrita i{display:block;height:100%;width:0;background:var(--acen)}
 @media(max-width:760px){.obra .base{grid-template-columns:1fr;padding:0 22px 34px}.obra .acc{align-items:flex-start}.obra .sello{left:22px;top:84px}.obra .cota{right:22px;top:84px}.obra .barrita{left:22px;right:22px}}
+
+/* ===== TIENDA: producto 3D (modo producto) ===== */
+.tienda{background:var(--tb,#E9DCC8)}
+.tienda .escena{background:var(--tb,#E9DCC8);color:var(--tf,#1E1A16);transition:background-color .9s var(--curva),color .9s}
+.tienda canvas{position:absolute;inset:0;width:100%;height:100%}
+.tienda .gigante{-webkit-text-stroke:0;color:var(--tg,rgba(0,0,0,.07));font-size:clamp(8rem,27vw,30rem);transition:color .9s,opacity .4s}
+.tienda .gigante.sale{opacity:0}
+.tienda .sello,.tienda .cota,.tienda .txt,.tienda .acc .det{color:inherit;opacity:.8}
+.tienda .sello b,.tienda .cota .num,.tienda h1{color:inherit}
+.tienda .tfoto{display:none;position:absolute;right:6vw;top:18vh;width:42vw;height:56vh;object-fit:cover;border-radius:6px}
+.tienda.sin3d .tfoto{display:block}
+.tienda .barrita{background:color-mix(in srgb,currentColor 18%,transparent)}
 </style>
 </head>
 <body class="s-barberia">
@@ -536,6 +548,146 @@ footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;b
   addEventListener('scroll', () => { if (!pend) { pend = true; requestAnimationFrame(() => { pinta(); pend = false; }); } }, { passive: true });
   addEventListener('resize', pinta); pinta();
 })();
+</script>
+<script type="module">
+const sec = document.getElementById('tienda');
+if (sec) {
+  const D = JSON.parse(document.getElementById('tienda-datos').textContent);
+  const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const N = D.fotos.length;
+  const esc = document.getElementById('tescena'), gig = document.getElementById('tgig'), barra = document.getElementById('barra');
+  const trot = document.getElementById('trot'), ttit = document.getElementById('ttit'), ttxt = document.getElementById('ttxt'), tnum = document.getElementById('tnum'), tbarra = document.getElementById('tbarra');
+  const PAL = D.colores || ['#E9DCC8', '#B8432F', '#2F4A3A', '#E2B04A', '#1F2B44', '#D98C9B'];
+  const oscuro = h => { const n = parseInt(h.slice(1), 16); return ((n >> 16) * .3 + ((n >> 8) & 255) * .59 + (n & 255) * .11) < 140; };
+  let actual = -1;
+  function rotulo(k) {
+    if (k === actual) return; actual = k;
+    const bg = PAL[k % PAL.length], os = oscuro(bg);
+    sec.style.setProperty('--tb', bg); esc.style.setProperty('--tb', bg);
+    esc.style.setProperty('--tf', os ? '#FFFFFF' : '#1E1A16'); esc.style.setProperty('--tg', os ? 'rgba(255,255,255,.09)' : 'rgba(0,0,0,.07)');
+    trot.classList.add('cambia'); gig.classList.add('sale');
+    setTimeout(() => {
+      const t = (D.titulos[k] || '').split('|');
+      ttit.innerHTML = t.map(l => '<span class="ln"><span>' + l.replace(/</g, '&lt;') + '</span></span>').join('');
+      ttxt.textContent = D.textos[k] || ''; gig.textContent = D.palabras[k] || (D.titulos[k] || '').split(' ')[0];
+      tnum.textContent = String(k + 1).padStart(2, '0'); trot.classList.remove('cambia'); gig.classList.remove('sale');
+    }, quieto ? 0 : 320);
+    barra.style.setProperty('--fg', os ? '#FFFFFF' : '#1E1A16');
+  }
+  let progreso = 0;
+  function scroll() {
+    const r = sec.getBoundingClientRect(), h = innerHeight;
+    progreso = Math.min(1, Math.max(0, -r.top / (r.height - h)));
+    tbarra.style.width = (progreso * 100) + '%';
+    rotulo(Math.min(N - 1, Math.floor(progreso * N)));
+    const dentro = r.bottom > 70; barra.classList.toggle('solida', !dentro); if (!dentro) barra.style.setProperty('--fg', '');
+  }
+  addEventListener('scroll', scroll, { passive: true }); addEventListener('resize', scroll); scroll();
+
+  try {
+    const THREE = await import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js');
+    const cv = document.getElementById('t3d');
+    const rnd = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true });
+    rnd.setPixelRatio(Math.min(2, devicePixelRatio)); rnd.shadowMap.enabled = true; rnd.shadowMap.type = THREE.PCFSoftShadowMap;
+    rnd.outputColorSpace = THREE.SRGBColorSpace; rnd.toneMapping = THREE.ACESFilmicToneMapping;
+    const scene = new THREE.Scene();
+    const cam = new THREE.PerspectiveCamera(32, 1, .1, 100); cam.position.set(0, .4, 9);
+    scene.add(new THREE.HemisphereLight(0xffffff, 0x8a7a66, 1.15));
+    const sol = new THREE.DirectionalLight(0xffffff, 2.2); sol.position.set(3, 6, 5); sol.castShadow = true; sol.shadow.mapSize.set(1024, 1024); sol.shadow.radius = 6;
+    Object.assign(sol.shadow.camera, { left: -4, right: 4, top: 4, bottom: -4 }); scene.add(sol);
+    const suelo = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), new THREE.ShadowMaterial({ opacity: .18 })); suelo.rotation.x = -Math.PI / 2; suelo.position.y = -1.45; suelo.receiveShadow = true; scene.add(suelo);
+
+    // --- la bolsa de la tienda, con su nombre impreso ---
+    await (document.fonts ? document.fonts.ready : Promise.resolve());
+    const tx = document.createElement('canvas'); tx.width = 1024; tx.height = 1280; const c = tx.getContext('2d');
+    c.fillStyle = '#C9A57B'; c.fillRect(0, 0, 1024, 1280);
+    for (let i = 0; i < 9000; i++) { c.fillStyle = `rgba(${Math.random() < .5 ? '90,60,30' : '255,240,220'},${Math.random() * .06})`; c.fillRect(Math.random() * 1024, Math.random() * 1280, 2 + Math.random() * 6, 1); }
+    const disp = getComputedStyle(document.documentElement).getPropertyValue('--display') || 'serif';
+    c.fillStyle = '#2A1E14'; c.textAlign = 'center';
+    const palabras = D.nombre.split(' '); let lineas = [], l = '';
+    c.font = `700 130px ${disp}`;
+    palabras.forEach(p => { const t = l ? l + ' ' + p : p; if (c.measureText(t).width > 820 && l) { lineas.push(l); l = p; } else l = t; }); lineas.push(l);
+    const tam = Math.min(130, 900 / Math.max(...lineas.map(x => c.measureText(x).width)) * 130);
+    c.font = `700 ${tam}px ${disp}`;
+    const y0 = 640 - (lineas.length - 1) * tam * .55;
+    lineas.forEach((x, i) => c.fillText(x, 512, y0 + i * tam * 1.05));
+    c.font = `500 40px ${disp}`; c.globalAlpha = .75; c.fillText((D.especialidad + ' · ' + D.ciudad).toUpperCase(), 512, y0 + lineas.length * tam * 1.05 + 40); c.globalAlpha = 1;
+    c.strokeStyle = '#2A1E14'; c.lineWidth = 4; c.strokeRect(70, 70, 884, 1140);
+    const tex = new THREE.CanvasTexture(tx); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+    const kraft = new THREE.MeshStandardMaterial({ color: 0xC9A57B, roughness: .92 });
+    const frente = new THREE.MeshStandardMaterial({ map: tex, roughness: .9 });
+    const dentro = new THREE.MeshStandardMaterial({ color: 0x8C6A45, roughness: 1, side: THREE.BackSide });
+    const nada = new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false });
+    const W = 1.9, H = 2.4, P = .9;
+    const bolsa = new THREE.Group();
+    const caja = new THREE.Mesh(new THREE.BoxGeometry(W, H, P), [kraft, kraft, nada, kraft, frente, frente]); caja.castShadow = true; bolsa.add(caja);
+    const interior = new THREE.Mesh(new THREE.BoxGeometry(W * .98, H * .98, P * .96), [dentro, dentro, nada, dentro, dentro, dentro]); bolsa.add(interior);
+    const asaMat = new THREE.MeshStandardMaterial({ color: 0x3B2A1C, roughness: .7 });
+    [-1, 1].forEach(s => { const a = new THREE.Mesh(new THREE.TorusGeometry(.42, .035, 12, 40, Math.PI), asaMat); a.position.set(0, H / 2, s * P * .32); a.castShadow = true; bolsa.add(a); });
+    scene.add(bolsa);
+
+    // --- particulas del oficio, a varias profundidades ---
+    const e = (D.especialidad || '').toLowerCase();
+    const tipo = /flor|planta|vivero/.test(e) ? ['petalo', [0xE6788F, 0xF3C5CF, 0xFFFFFF, 0xC0394E]] :
+      /pan|paster|horno|confit|obrador/.test(e) ? ['grano', [0xE7C58C, 0xC6904B, 0xF6E9D2, 0x8F5A2B]] :
+      /carn|charc|embut/.test(e) ? ['hoja', [0x6E8B3D, 0x9DB35A, 0xF2EDE4, 0xB33A2A]] :
+      /fruta|verdu/.test(e) ? ['grano', [0xE2462E, 0xF2A33A, 0x7BA23F, 0xF4D03F]] :
+      /ferret|cerraj|herr/.test(e) ? ['disco', [0x9AA3AB, 0xC7CCD1, 0x5D646B, 0xE2B04A]] :
+      ['petalo', [0xE2B04A, 0xB8432F, 0xFFFFFF, 0x2F4A3A]];
+    const forma = new THREE.Shape();
+    if (tipo[0] === 'hoja') { forma.moveTo(0, -.18); forma.quadraticCurveTo(.12, 0, 0, .18); forma.quadraticCurveTo(-.12, 0, 0, -.18); }
+    else { forma.absellipse(0, 0, .13, .08, 0, Math.PI * 2); }
+    const geoP = tipo[0] === 'grano' ? new THREE.SphereGeometry(.07, 12, 8).scale(1, .6, 1.6) : tipo[0] === 'disco' ? new THREE.CylinderGeometry(.08, .08, .03, 6) : new THREE.ShapeGeometry(forma, 8);
+    const parts = [];
+    for (let i = 0; i < 70; i++) {
+      const m = new THREE.Mesh(geoP, new THREE.MeshStandardMaterial({ color: tipo[1][i % tipo[1].length], roughness: .6, side: THREE.DoubleSide }));
+      const ang = Math.random() * Math.PI * 2, rad = 1.6 + Math.random() * 3.2;
+      m.userData = { ang, rad, y: (Math.random() - .5) * 5, z: (Math.random() - .5) * 5, v: .3 + Math.random() * .9, r: new THREE.Vector3(Math.random() * 6, Math.random() * 6, Math.random() * 6) };
+      m.scale.setScalar(.7 + Math.random() * 1.3); m.castShadow = true; scene.add(m); parts.push(m);
+    }
+
+    // --- las fotos reales del negocio, como tarjetas en el espacio ---
+    const carga = new THREE.TextureLoader(); carga.setCrossOrigin('anonymous');
+    const fotos = D.fotos.map((u, k) => {
+      const t = carga.load(u); t.colorSpace = THREE.SRGBColorSpace;
+      const g = new THREE.Group();
+      const marco = new THREE.Mesh(new THREE.BoxGeometry(2.24, 1.6, .03), new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: .8 }));
+      const img = new THREE.Mesh(new THREE.PlaneGeometry(2.1, 1.46), new THREE.MeshBasicMaterial({ map: t, toneMapped: false })); img.position.z = .02;
+      marco.castShadow = true; g.add(marco, img); scene.add(g); return g;
+    });
+
+    const resize = () => { const w = cv.clientWidth, h = cv.clientHeight; rnd.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); };
+    addEventListener('resize', resize); resize();
+    const movil = () => cv.clientWidth < 760;
+    let suave = 0; const reloj = new THREE.Clock();
+    const lerp = (a, b, t) => a + (b - a) * t, cl = (v, a, b) => Math.min(1, Math.max(0, (v - a) / (b - a)));
+    function frame() {
+      const t = reloj.getElapsedTime();
+      suave += (progreso - suave) * (quieto ? 1 : .08);
+      const pos = suave * N, k = Math.min(N - 1, Math.floor(pos)), f = pos - k;
+      const bx = movil() ? 0 : lerp(1.1, -1.2, Math.sin(suave * Math.PI * N * .5) * .5 + .5) * 0 + (movil() ? 0 : -.2);
+      bolsa.position.set(movil() ? 0 : -.6, -.2 + Math.sin(t * 1.1) * .06 + (movil() ? .6 : 0), 0);
+      bolsa.rotation.y = -.5 + suave * Math.PI * 2.2 + (quieto ? 0 : Math.sin(t * .6) * .05);
+      bolsa.rotation.z = Math.sin(suave * Math.PI * 3) * .12; bolsa.rotation.x = .06 + Math.sin(suave * Math.PI * 2) * .08;
+      const s = movil() ? .8 : 1; bolsa.scale.setScalar(s);
+      parts.forEach((m, i) => { const u = m.userData, a = u.ang + suave * u.v * 4 + t * .05 * u.v;
+        m.position.set(Math.cos(a) * u.rad, u.y + Math.sin(t * .4 + i) * .15 - suave * u.v * 2.5, u.z + Math.sin(a) * 1.2);
+        m.rotation.set(u.r.x + t * .3 * u.v + suave * 6, u.r.y + suave * 4, u.r.z + t * .2); });
+      fotos.forEach((g, i) => {
+        // la foto de la escena actual viene al frente a la derecha; las demas esperan detras
+        const d = i - pos + .5; const foco = Math.max(0, 1 - Math.abs(d) * 1.4);
+        const x = movil() ? lerp(0, 0, foco) : lerp(3.6, 2.15, foco) + d * -.4;
+        const y = movil() ? lerp(-2.6, -2.0, foco) : lerp(1.6 + d * .8, .15, foco);
+        const z = lerp(-3.5, 1.2, foco);
+        g.position.set(x, y, z); g.rotation.set(lerp(.2, -.04, foco), lerp(-.9, -.32, foco) + d * .3, lerp(.15, .02, foco));
+        const sc = (movil() ? .62 : 1) * lerp(.55, 1, foco); g.scale.setScalar(sc);
+        g.visible = foco > .02 || Math.abs(d) < 2.5;
+      });
+      rnd.render(scene, cam); requestAnimationFrame(frame);
+    }
+    frame();
+  } catch (err) { sec.classList.add('sin3d'); }
+}
 </script>
 </body>
 </html>

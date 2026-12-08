@@ -165,6 +165,7 @@ TEMAS["comercio"].update({"etiqueta": "Comercio", "fantasma": "Tienda", "cta": "
     "foto_hero": "1558861122-40aa75d3a841", "fotos_escenas": ["1639696194673-67b86204b885", "1565695951564-007d8f297e48", "1564046710162-5959a502ffe6"]})
 TEMAS["comercio"].pop("objeto_png", None)
 TEMAS["comercio"].pop("objeto_foto", None)
+TEMAS["comercio"]["modo"] = "producto"
 
 
 def url_foto(f: str, w: int, h: int, q: int) -> str:
