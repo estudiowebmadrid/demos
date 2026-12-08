@@ -1,0 +1,67 @@
+{
+  "slug": "ejemplo-oficio",
+  "sector": "oficio",
+  "especialidad": "Carpintería",
+  "fantasma": "Madera",
+  "nombre": "Carpintería Robles",
+  "titular": "Carpintería|Robles",
+  "barrio": "centro",
+  "ciudad": "Talavera de la Reina",
+  "cierre": "¿Qué quieres cambiar?",
+  "lema": "Carpintería familiar desde 1987. Muebles a medida, puertas y armarios hechos en nuestro taller.",
+  "direccion": "Calle de ejemplo, 12, Talavera de la Reina",
+  "telefono": "600 000 000",
+  "whatsapp": "600000000",
+  "nota": "4,9",
+  "num_opiniones": 86,
+  "servicios": [
+    {
+      "nombre": "Muebles a medida",
+      "desc": "Diseñados para tu casa, hechos aquí.",
+      "palabra": "Muebles"
+    },
+    {
+      "nombre": "Puertas y armarios",
+      "desc": "Interior, exterior y empotrados.",
+      "palabra": "Puertas"
+    },
+    {
+      "nombre": "Restauración",
+      "desc": "Le damos otra vida a tus muebles.",
+      "palabra": "Restaurar"
+    },
+    {
+      "nombre": "Cocinas",
+      "desc": "De madera maciza, a tu medida.",
+      "palabra": "Cocinas"
+    }
+  ],
+  "opiniones": [
+    {
+      "texto": "Nos hicieron el armario empotrado y quedó perfecto. Trabajo serio, limpio y en el plazo que dijeron.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "Restauraron la cómoda de mi abuela y parece nueva. Se nota el oficio.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "Gente de confianza de toda la vida. Buen precio y mejor trato.",
+      "autor": "Cliente en Google"
+    }
+  ],
+  "horario": [
+    {
+      "dia": "Lunes a viernes",
+      "horas": "8:00 a 14:00 y 16:00 a 19:00"
+    },
+    {
+      "dia": "Sábado",
+      "horas": "9:00 a 13:00"
+    },
+    {
+      "dia": "Domingo",
+      "horas": "Cerrado"
+    }
+  ]
+}

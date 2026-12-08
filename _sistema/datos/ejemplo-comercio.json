@@ -1,0 +1,63 @@
+{
+  "slug": "ejemplo-comercio",
+  "sector": "comercio",
+  "especialidad": "Floristería",
+  "fantasma": "Flores",
+  "nombre": "Floristería La Camelia",
+  "titular": "La|Camelia",
+  "barrio": "centro",
+  "ciudad": "Cáceres",
+  "cierre": "¿Qué quieres cambiar?",
+  "lema": "Floristería de barrio en el centro de Cáceres. Ramos, plantas y flores para cada ocasión.",
+  "direccion": "Calle de ejemplo, 5, Cáceres",
+  "telefono": "600 000 000",
+  "whatsapp": "600000000",
+  "nota": "4,8",
+  "num_opiniones": 142,
+  "servicios": [
+    {
+      "nombre": "Ramos y centros",
+      "desc": "Para regalar o decorar.",
+      "palabra": "Ramos"
+    },
+    {
+      "nombre": "Plantas",
+      "desc": "De interior y de exterior.",
+      "palabra": "Plantas"
+    },
+    {
+      "nombre": "Bodas y eventos",
+      "desc": "Decoración floral completa.",
+      "palabra": "Bodas"
+    },
+    {
+      "nombre": "Encargos por WhatsApp",
+      "desc": "Pídelo y te lo preparamos.",
+      "palabra": "Encargos"
+    }
+  ],
+  "opiniones": [
+    {
+      "texto": "El ramo que encargué para el cumpleaños de mi madre era precioso, y me lo tenían listo a la hora que dije.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "Llevo años comprando aquí. Siempre te aconsejan bien y las flores duran muchísimo.",
+      "autor": "Cliente en Google"
+    },
+    {
+      "texto": "Hicieron las flores de nuestra boda y fue todo un acierto.",
+      "autor": "Cliente en Google"
+    }
+  ],
+  "horario": [
+    {
+      "dia": "Lunes a sábado",
+      "horas": "9:30 a 14:00 y 17:00 a 20:30"
+    },
+    {
+      "dia": "Domingo",
+      "horas": "10:00 a 14:00"
+    }
+  ]
+}

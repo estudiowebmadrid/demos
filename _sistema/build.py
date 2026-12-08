@@ -155,10 +155,12 @@ for _k, (_v, _m, _f) in VITRINA.items():
 # "comercio": floristeria, panaderia, pasteleria, carniceria, zapateria, ferreteria, merceria, optica...
 import copy as _copy
 TEMAS["oficio"] = _copy.deepcopy(TEMAS["reformas"])
-TEMAS["oficio"].update({"etiqueta": "Oficio", "fantasma": "Oficio", "titulo_servicios": "Lo que hacemos"})
+TEMAS["oficio"].update({"etiqueta": "Oficio", "fantasma": "Oficio", "titulo_servicios": "Lo que hacemos",
+    "foto_hero": "1590880795696-20c7dfadacde", "fotos_escenas": ["1683115097279-415af7be0209", "1678184096514-d28596346091", "1683115100702-af818681184d"]})
 TEMAS["oficio"].pop("objeto_png", None)
 TEMAS["comercio"] = _copy.deepcopy(TEMAS["restaurante"])
-TEMAS["comercio"].update({"etiqueta": "Comercio", "fantasma": "Tienda", "cta": "Preguntar por WhatsApp", "titulo_servicios": "Lo que encontrarás"})
+TEMAS["comercio"].update({"etiqueta": "Comercio", "fantasma": "Tienda", "cta": "Preguntar por WhatsApp", "titulo_servicios": "Lo que encontrarás",
+    "foto_hero": "1558861122-40aa75d3a841", "fotos_escenas": ["1639696194673-67b86204b885", "1565695951564-007d8f297e48", "1564046710162-5959a502ffe6"]})
 TEMAS["comercio"].pop("objeto_png", None)
 TEMAS["comercio"].pop("objeto_foto", None)
 
