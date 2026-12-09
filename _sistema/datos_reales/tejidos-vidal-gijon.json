@@ -1,0 +1,75 @@
+{
+ "slug": "tejidos-vidal-gijon",
+ "sector": "comercio",
+ "especialidad": "Tienda de telas",
+ "fantasma": "Telas",
+ "nombre": "Tejidos Vidal",
+ "titular": "Tejidos|Vidal",
+ "barrio": "Avenida Schulz",
+ "ciudad": "Gijón",
+ "tipo": "A",
+ "lema": "Tienda de telas en Gijón. Tejidos para tapicería, decoración y costura, con asesoramiento de verdad.",
+ "direccion": "Av. Schulz, 37, 33208 Gijón, Asturias",
+ "telefono": "610 03 72 96",
+ "nota": "4,8",
+ "num_opiniones": 86,
+ "servicios": [
+  {
+   "nombre": "Telas de tapicería",
+   "desc": "Para sofás, sillas y cabeceros.",
+   "palabra": "Tapicería"
+  },
+  {
+   "nombre": "Decoración",
+   "desc": "Cortinas, mantelería y cojines.",
+   "palabra": "Hogar"
+  },
+  {
+   "nombre": "Telas de costura",
+   "desc": "De clásicos a lo más actual.",
+   "palabra": "Costura"
+  },
+  {
+   "nombre": "Talleres",
+   "desc": "Aprende con nosotras.",
+   "palabra": "Talleres"
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Imprescindible para los amantes de la costura o la tapicería. Enorme variedad de telas y te asesoran con calma y paciencia.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Además de unas telas preciosas, la atención es exquisita. Se nota que les gusta lo que hacen.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Lo que distingue a este establecimiento es el trato tan familiar que tiene.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "10:00 a 13:30 y 17:00 a 20:00"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "10:30 a 13:30"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "Cerrado"
+  }
+ ],
+ "cierre": "¿Qué proyecto tienes entre manos?",
+ "whatsapp": "610037296",
+ "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Taoveu79v14XNguLtEWRSq71ZAPpJtjpnMmOqEj6qqFtvuTrrGWGQTuw8yyykbYAAB2559draZu_i81u3uuzJpyYZi6_t4BxnHNIKJOPRzPDLzoNHwu-EpTdsV7PIk2D60Mdf2",
+ "fotos_escenas": [
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QAR7-WGln46Y-hh05y1BlwMEeex9ozFcLFWCKsBZa8nutc-h3Nvyf0FhM-l_5gS5sKibHwJ4UEdk8pxYVt7Od6xvavB2umpfqOipj0CXcUjrfY-5t3ClfPttrauUWCVJdkmhEMdw",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qr9jRJaML5p1-la6W7WiIWFWSt4qrdteHc9b6ox6lP-3xzVZb1acDJbWl7mZLoAm7w3X_A1eeoniaqrSByAoLyL5FTrpSdLt5_7FMdCzmRRK2iQdzqXS935ylzpq2MMzBiwgg-Gg",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ru_7wK9u_MNS1vuxf1UwPZi8YnAz8ID_hpjFRgxAcvk702yFmkVjwN6eN_4SizJTHjuP7K1OsCbBKORkIezWtkcfoyZ3cMhWS5TkR5tJZ86Kx2vFVhNe9xYoFLjeJ85PsBRD3mVA"
+ ],
+ "fotos_reales": true
+}

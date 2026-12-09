@@ -1,0 +1,75 @@
+{
+ "slug": "vania-diseno-floral-lugo",
+ "sector": "comercio",
+ "especialidad": "Floristería y decoración floral",
+ "fantasma": "Flores",
+ "nombre": "Vania Deseño Floral",
+ "titular": "Vania|Deseño floral",
+ "barrio": "A Campiña",
+ "ciudad": "Lugo",
+ "tipo": "B",
+ "lema": "Floristería y decoración floral en Lugo. Bodas, bautizos y ramos hechos con mimo.",
+ "direccion": "Urb. A Campiña-Muxa, 6, 27192 Lugo",
+ "telefono": "633 14 80 86",
+ "nota": "4,9",
+ "num_opiniones": 30,
+ "servicios": [
+  {
+   "nombre": "Bodas",
+   "desc": "Iglesia, finca y mesas.",
+   "palabra": "Bodas"
+  },
+  {
+   "nombre": "Ramos de novia",
+   "desc": "A tu gusto, con tus flores.",
+   "palabra": "Novia"
+  },
+  {
+   "nombre": "Bautizos y eventos",
+   "desc": "Ideas y decoración.",
+   "palabra": "Eventos"
+  },
+  {
+   "nombre": "Ramos",
+   "desc": "Para regalar, también por encargo.",
+   "palabra": "Ramos"
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "No podemos estar más contentos con haber elegido a Andrea para la decoración floral de nuestra boda. Supo escuchar lo que queríamos y plasmar nuestras ideas.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Contratamos a Andrea para decorar la iglesia y la finca del banquete, y también para algunos detalles para los invitados.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Se nota que les gusta lo que hacen por la pasión que ponen en cada pequeño detalle.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "9:30 a 13:30 y 16:00 a 20:00"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "10:30 a 14:00"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "Cerrado"
+  }
+ ],
+ "cierre": "¿Qué celebráis?",
+ "whatsapp": "633148086",
+ "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qyfg1W3NN2I5hpTOInak6TdhjgxuENDQv2JUGIPPjyvAzi2_wlZe8awYXcuTqo8bBRU7i9ovSlIHUvN9Jkf2So3R4tyJKBppEHR2AyDhEjpOIUbugrjP0G1-23t5NjCxJiF3J36w",
+ "fotos_escenas": [
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RFmOgRezHu9hxqR2dxLKC_n74Kprl6kDQBNdPPsTGyIqYVaGBUIa8sfeDOiwvNbwBjsaIS2ii980ZHtCxna715jGSTkvnzTrc_-0MdFYoYKb3MfEOAblmjScWRi2aOqxdcp6hK",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QoIu5wnwqTdbIuR4lgbY-wWjt2MVWNJNviiNBQu9Zxld6T8b18Axq8z0pCB_iFQMByeZUNFyb60wymg4SgnJ6agnlTGXTkHHyNOcox5oZVwayOOfFL2QoW2yFnUDEzYQ0wf6I",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QxsLxWKLrzU40dECJqQBUh8ge9mrIGju8AbGlFMKrx_dduyS1IzP_aAUFJCGk-VqVEb_zT5nnk6V5tUHpmevSd4PQGJvkBLS4MHysBP4O2eD9SG9ODIOr9Jom4esiVX9tLlDUj7w"
+ ],
+ "fotos_reales": true
+}

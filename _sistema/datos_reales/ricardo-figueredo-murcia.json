@@ -1,0 +1,75 @@
+{
+ "slug": "ricardo-figueredo-murcia",
+ "sector": "oficio",
+ "especialidad": "Montaje de armarios y muebles",
+ "fantasma": "Armario",
+ "nombre": "Ricardo Figueredo",
+ "titular": "Ricardo|Figueredo",
+ "barrio": "a domicilio",
+ "ciudad": "Región de Murcia",
+ "tipo": "A",
+ "lema": "Instalación de muebles y armarios modulares y a medida. Trabajo limpio, puntual y cuidando cada detalle.",
+ "direccion": "Región de Murcia",
+ "telefono": "624 86 21 71",
+ "nota": "5,0",
+ "num_opiniones": 26,
+ "servicios": [
+  {
+   "nombre": "Armarios a medida",
+   "desc": "Aprovechando cada hueco.",
+   "palabra": "Armarios"
+  },
+  {
+   "nombre": "Armarios modulares",
+   "desc": "Montaje e instalación.",
+   "palabra": "Modular"
+  },
+  {
+   "nombre": "Vestidores",
+   "desc": "Con iluminación y a tu gusto.",
+   "palabra": "Vestidor"
+  },
+  {
+   "nombre": "Montaje de muebles",
+   "desc": "Zapateros, lavaderos y más.",
+   "palabra": "Montaje"
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Hizo un trabajo excepcional, cuidadoso y muy limpio. Dejó un vestidor precioso.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Nos ha instalado todos los armarios de la casa. Educado, amable, cumplidor y puntual.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Contratamos a Ricardo para montar un armario en nuestra habitación y ha quedado muy bien.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "9:00 a 19:00"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "9:00 a 14:00"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "Cerrado"
+  }
+ ],
+ "cierre": "¿Qué armario necesitas?",
+ "whatsapp": "624862171",
+ "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R1AFwNebk1OVd_nWo189h_XfdC4FDXCbugcEf3sfq1pt7F4etmptVYXD9_TP3fkzNYN5JWKS8ezkfp0VfmYGKg039R3l3Tw510QNeioYSmie0ha1IWex5-PDzW-8HXBx_7-_yedRu4QYY",
+ "fotos_escenas": [
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RYJw34hzNMCgXB9xUjon0TkagdUr1Xsfqlm7PCiWvpKl_nGhbgDJLLG7HP_OZW_ezimax8OEtN7G2jFHtzYG7baLxEIDTIJgr4FN3PidZjdglkJUnyGwsZU1O0BiEXdWEbu2Io35-tJ-tS",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SE4ND0bvZlo9QtR1GgzFYrZR9X3uknVZojhXeE4qKyjvtS_ud4KYKI2o4dAAJGfMkfyoumjcpoFLlV0gU5IpiJG3WgAa3ytF-Uo1kG62RS3eOi-JylAaqq8EGfiw6S938ZYlr6W36fDy7I",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T4glpDq2OUGIcZi8DpDHpccqPg2S7Dq7JDD4JUgLQLx6wRX2hmGIn3cPx2NFMAx-OC-DT7qFW8L1bG8nm-MjiTP8IIUjP5EBD2z9DYciMkMpsxKqehF79UdfHRBZPHElrUMWmm9-F4mthe"
+ ],
+ "fotos_reales": true
+}

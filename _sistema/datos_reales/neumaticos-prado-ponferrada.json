@@ -1,0 +1,72 @@
+{
+ "slug": "neumaticos-prado-ponferrada",
+ "sector": "taller",
+ "especialidad": "Neumáticos y mecánica",
+ "nombre": "Neumáticos Prado",
+ "titular": "Neumáticos|Prado",
+ "barrio": "Polígono Cantalobos",
+ "ciudad": "Ponferrada",
+ "tipo": "B",
+ "lema": "Neumáticos y mecánica en el Polígono Cantalobos. Precios claros y un trato de los de siempre.",
+ "direccion": "Polígono Cantalobos, Fase 2, Nave 15, 24411 Ponferrada, León",
+ "telefono": "686 43 87 81",
+ "nota": "4,8",
+ "num_opiniones": 118,
+ "servicios": [
+  {
+   "nombre": "Neumáticos",
+   "desc": "Te aconsejamos los que encajan con tu uso.",
+   "palabra": "Ruedas"
+  },
+  {
+   "nombre": "Montaje y equilibrado",
+   "desc": "Rápido y bien hecho.",
+   "palabra": "Equilibrado"
+  },
+  {
+   "nombre": "Mecánica",
+   "desc": "Mantenimiento y reparaciones.",
+   "palabra": "Mecánica"
+  },
+  {
+   "nombre": "Presupuesto claro",
+   "desc": "Sin sorpresas.",
+   "palabra": "Presupuesto"
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Son profesionales, honestos y transparentes con el presupuesto. El montaje y el equilibrado quedaron perfectos.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Te explican todo lo que le pasa al coche y saben lo que hacen.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Un taller de confianza donde cambiar los neumáticos y alguna cosa más del coche.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "9:00 a 13:30 y 15:30 a 20:00"
+  },
+  {
+   "dia": "Sábado y domingo",
+   "horas": "Cerrado"
+  }
+ ],
+ "cierre": "¿Le toca cambiar ruedas?",
+ "cta": "Pedir cita por WhatsApp",
+ "titulo_servicios": "Lo que hacemos",
+ "whatsapp": "686438781",
+ "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QRNtRpCW2jnxX0juP5HeHxF9nOhpmTKtkZO4hODGJXmoyl02gUHldr1qJUvhVel5fuRDhoQLMp2XQ7H-fiJOVytHOlKlrSNq3hJ8M3qQnT1tREMr6z5Bs9_deXDZq3qGCvDhk",
+ "fotos_escenas": [
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R9_95bvwxQk9GwMdLYGXLS8oPCJ3rYK2v7jnZ5_nPTLMVhLxPnpEZXPdVfgTe_OyFYF57byjpQ0oE42Wi83itrXJR97M0DlzK2E42Wv3vGrQHJEnUaUvq83KPrH3HEAEQjYvm8Tw",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SdDoPOHKzXDOoaffWTSeMWvK1X1FpJoA29j0cSEaao9JmBYuu27Mmk7DdWWjaj9fjPBCbV1N5PAEIR3zxLFQ_M81EBZX3JeEdVcmUKUhvKD5ljCee03V3W6hHAfq0lAq5C2WwB",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QKr-6eJySo78p1b-St23Hchynd83QGBUbZwPcUuQ8LCcfjS05RB4iIULJ_6M73uCZsF-D-JfkX3B7a_NtFKJAiMjZilNcqBpt0ZBN_KCBdLDlHZxHx5H7JGH2T7fzyQB7AB5bc"
+ ],
+ "fotos_reales": true
+}

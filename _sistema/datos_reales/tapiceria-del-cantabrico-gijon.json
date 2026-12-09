@@ -1,0 +1,71 @@
+{
+ "slug": "tapiceria-del-cantabrico-gijon",
+ "sector": "oficio",
+ "especialidad": "Tapicería de coche y camper",
+ "fantasma": "Tapiz",
+ "nombre": "Tapicería del Cantábrico",
+ "titular": "Tapicería|del Cantábrico",
+ "barrio": "calle Consolación",
+ "ciudad": "Gijón",
+ "tipo": "C",
+ "lema": "Tapicería de vehículos en Gijón. Techos, asientos y campers que salen como de fábrica.",
+ "direccion": "C. Consolación, 31 bis, 33210 Gijón, Asturias",
+ "telefono": "685 17 28 72",
+ "nota": "5,0",
+ "num_opiniones": 78,
+ "servicios": [
+  {
+   "nombre": "Techos de coche",
+   "desc": "Se acabó el techo descolgado.",
+   "palabra": "Techo"
+  },
+  {
+   "nombre": "Asientos",
+   "desc": "Tela y cuero.",
+   "palabra": "Asientos"
+  },
+  {
+   "nombre": "Campers y autocaravanas",
+   "desc": "Bancadas y asientos completos.",
+   "palabra": "Camper"
+  },
+  {
+   "nombre": "Puertas y paneles",
+   "desc": "Como recién salidos de fábrica.",
+   "palabra": "Puertas"
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Acabo de tapizar el techo de mi Zafira y ha quedado como de fábrica. Sin duda recomiendo este taller.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Llevamos todos los asientos de la camper, bancada trasera y delanteros, y quedaron preciosos. Mucha variedad de telas para elegir.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Arreglé el cuero del asiento del conductor y la tapicería quedó igual que recién salida de fábrica.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "9:30 a 13:00 y 15:30 a 18:00"
+  },
+  {
+   "dia": "Sábado y domingo",
+   "horas": "Cerrado"
+  }
+ ],
+ "cierre": "¿Qué le hacemos a tu vehículo?",
+ "whatsapp": "685172872",
+ "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sjoc3DP-kez_K3Q1PRdJn-g0rxx-KBs7HQ8tKig47W6zwNZItxrZa1I5SQOLldi_-EA2NKJj-B-SeNcxiBcNG3-FhaogSstP1nl0noo4FQxkBK5QmmsPpdViCKJwggkLwKEl56j-TJ6uEv",
+ "fotos_escenas": [
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QwTQ1xCrF6KJfqfZaA6d_OU89VqvXx2iF1YLoxO_j5jTDP9LCkvHx7kzE6cBtMoZUVmpAyLltFTnZDSgjYXL__aw7xHQR7ofd0tSMEvDXRR3rOalEXDaeutRcsanMsC4wGsO1QEML-ar2O",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TzQSKCsxAUssBro5D20NJvgPHDXstjGLGVZ3XExjg-sIj1XZVE6pQViOYptkOPb8CyQRb_4GbmsbfM7kbjvH6URzXa4eXDd9VqnLlHGlVndXYUwykLRUYW0i1jb12ui9a-qWup6A",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R9eDiHvw9NTNkim67g3mUT49i0kxvqgfLwqmxyDkhXMnpz1B4cTiDu9DO9MZI9WLWcPoJ9lx9yRyCw6L9efXpQtVF6s2Gs64TdSY_KLs7JGM7dV2oUUStqHGTT64ae8LZqsPhh"
+ ],
+ "fotos_reales": true
+}

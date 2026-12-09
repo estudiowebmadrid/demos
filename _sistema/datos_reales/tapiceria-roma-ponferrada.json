@@ -1,0 +1,71 @@
+{
+ "slug": "tapiceria-roma-ponferrada",
+ "sector": "oficio",
+ "especialidad": "Tapicería de coche",
+ "fantasma": "Tapiz",
+ "nombre": "Tapicería RoMa",
+ "titular": "Tapicería|RoMa",
+ "barrio": "calle Badajoz",
+ "ciudad": "Ponferrada",
+ "tipo": "A",
+ "lema": "Tapicería de coche en Ponferrada. Volantes, techos, asientos y paneles que vuelven a parecer de concesionario.",
+ "direccion": "C. Badajoz, 5, 24400 Ponferrada, León",
+ "telefono": "657 73 91 33",
+ "nota": "5,0",
+ "num_opiniones": 179,
+ "servicios": [
+  {
+   "nombre": "Volantes",
+   "desc": "Forrados a mano, a tu gusto.",
+   "palabra": "Volante"
+  },
+  {
+   "nombre": "Techos",
+   "desc": "Adiós al techo descolgado.",
+   "palabra": "Techo"
+  },
+  {
+   "nombre": "Asientos",
+   "desc": "Laterales, cuero y tela.",
+   "palabra": "Asientos"
+  },
+  {
+   "nombre": "Paneles de puerta",
+   "desc": "Como recién salidos de fábrica.",
+   "palabra": "Puertas"
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Llevé un Golf V para reparar techo, paneles laterales y el costado de los asientos, y ha quedado perfecto. Me fueron informando de cómo iba.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Trabajo artesanal, 100% recomendable. Me tapizaron los laterales de los asientos delanteros y los han dejado nuevos.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Uno de los mejores sitios para tapizar tu coche en Ponferrada, con todas las facilidades y un trato muy agradable.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "6:00 a 13:30"
+  },
+  {
+   "dia": "Sábado y domingo",
+   "horas": "Cerrado"
+  }
+ ],
+ "cierre": "¿Qué le hacemos a tu coche?",
+ "whatsapp": "657739133",
+ "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QlsJDRNyc-uYgI9KH89J0r2KiNUOYOVWM7fbXfj3fvdUUykC6BuZHFlwzKbGs_4011uC4UxhO4CI4Ldg4caLzrhxb-rPjCQbqbQ1wj5VH9YT-O6WcbmRQkYfxpnWzlFAI5dnGj",
+ "fotos_escenas": [
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SEszWcRkemcEhWFfgw2huiwpzpTiXzHE0NnePVA6j4prMzD2lBxARwe5sWVyCFOB7fgmmwfxHUAY7Af2nA6T66GCRqqZonHVAVtecm7iFnd1ptRv-2av6NaVa08lokCNEDxo0U",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RYZg8LRv1EyJpBcEYeZzVzxxbOIQCaYy-IlmzamLON9UGY4ThHI6axOrzlgVzh_JzG2wNs_33egv8RJiNd2JU4cSZnx-NC1DrLiJq9WIuV4y3gWgHUXqInT9wdC4Gpk4v7z2E1JQ",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q3MMV3cmXi-FYKtkS-z8sb1JKJZF4TWyWKYB-1CAaNsjbUULjFSBEdMrayyy1acdmDH-nQCYoPmiLV6qJ9KV_Q0jC6awFREJHkeXR4MTCPp3uxuVN7cPCjD2tvX0U3_8O4INI"
+ ],
+ "fotos_reales": true
+}

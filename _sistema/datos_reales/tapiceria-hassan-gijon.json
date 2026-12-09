@@ -1,0 +1,75 @@
+{
+ "slug": "tapiceria-hassan-gijon",
+ "sector": "oficio",
+ "especialidad": "Tapicería",
+ "fantasma": "Tapiz",
+ "nombre": "Tapicería Hassan",
+ "titular": "Tapicería|Hassan",
+ "barrio": "calle Cienfuegos",
+ "ciudad": "Gijón",
+ "tipo": "A",
+ "lema": "Tapicería en Gijón. Sofás, sillones, sillas y cabeceros que vuelven a quedar como nuevos.",
+ "direccion": "C. Cienfuegos, 24, bajo, 33205 Gijón, Asturias",
+ "telefono": "642 47 59 61",
+ "nota": "4,5",
+ "num_opiniones": 50,
+ "servicios": [
+  {
+   "nombre": "Sofás y sillones",
+   "desc": "También orejeros antiguos.",
+   "palabra": "Sofás"
+  },
+  {
+   "nombre": "Sillas",
+   "desc": "Tapizadas y encoladas.",
+   "palabra": "Sillas"
+  },
+  {
+   "nombre": "Cabeceros",
+   "desc": "A medida y a tu gusto.",
+   "palabra": "Cabeceros"
+  },
+  {
+   "nombre": "Telas a elegir",
+   "desc": "O trae la tuya para combinar.",
+   "palabra": "Telas"
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Hemos tapizado con Hassan un sillón orejero antiguo y el resultado es espectacular. Hizo el trabajo en poco tiempo y con un precio muy ajustado.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Nos ha tapizado y encolado las sillas del comedor y han quedado como nuevas. Buen profesional.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Gran variedad de telas, o puedes llevar la tuya para coordinar con otros muebles de casa.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "9:00 a 13:00 y 15:30 a 19:30"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "9:00 a 13:00"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "Cerrado"
+  }
+ ],
+ "cierre": "¿Qué mueble quieres recuperar?",
+ "whatsapp": "642475961",
+ "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RZ_VddUrUV2FlPCTOkJB4KNB3IylCtZhMrjYRdm8AjLKe4A9FYFQjn5-Kv9BxL5dS6gIpIH16VEtwg-GEefrNQ6TxOMYNNdzIQa6boZgbeQYGEE3D5vB9VkDvj8Fxdt7555J00",
+ "fotos_escenas": [
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rt8-61BRkyCBvtHiMe8jyzx9ky6FVMjNCbQZMX4fkQaHcF7ODNNeQKcwTR069e3nj0CjtJYAHM1WRE3-0yWQzhw2K7YXJk2Rj2xj0SajNQZOz8A6APH4E_Lea_p7Bn9zhf93ZywMH-SuTc",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RRUiA7F_WfZXp2XDxXBkc9gK_8UM7WLftPLtDzayH_dwQg1wQEMkHPYN2V1MUKlcKKhAFJXdtzx4dUQmzj8wIC4ximX1WLG60vEtTOZVK7PgJOprTyAgAgLTLdGZvQZx3KHgxJ",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QqDqG7uboxNVz9NMtvz8lkqqkMoy2ZsopLP_RWyVS8QKxqWRoetoUpW2kWRwFK_9vMpW2N_CGvpV4UoQIF2PBwzlsZb6hNuc3wor-4a5ce4k9A5A1VyHvfqy2Ni2e98KfgbotE0A"
+ ],
+ "fotos_reales": true
+}

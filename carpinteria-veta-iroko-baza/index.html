@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>Carpintería Veta Iroko · Baza</title>
+<meta name="description" content="Carpintería en Baza. Muebles a medida, puertas, armarios y cocinas, cuidando el detalle al milímetro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --fondo:#EEECE8;--sup:#F7F6F3;--tinta:#1E2224;
+  --prin:#22313F;--acen:#E8B04B;--suave:#5B6166;
+  --radio:2px;--display:'Archivo', sans-serif;--texto:'Archivo', sans-serif;
+  --v0:#F1F0ED;--f0:#1E2224;
+  --curva:cubic-bezier(.7,0,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--texto);background:var(--fondo);color:var(--tinta);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--acen);outline-offset:3px}
+.env{max-width:1320px;margin:0 auto;padding:0 40px}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:.95}
+.boton{display:inline-flex;align-items:center;gap:10px;background:var(--acen);color:var(--tinta);text-decoration:none;font-weight:600;font-size:.92rem;padding:14px 22px;border-radius:var(--radio);transition:transform .25s ease,opacity .25s}
+.boton:hover{transform:translateY(-2px)}
+.boton svg{width:18px;height:18px;flex:none}
+.boton.linea{background:transparent;color:inherit;box-shadow:inset 0 0 0 1px currentColor}
+.mini{font-size:.78rem;letter-spacing:.02em;opacity:.65}
+.estrellas{color:var(--acen);letter-spacing:2px}
+
+/* barra */
+.barra{position:fixed;inset:0 0 auto;z-index:40;color:var(--fg,var(--f0));transition:color .6s,background .4s}
+.barra .env{display:flex;align-items:center;justify-content:space-between;height:68px;gap:24px}
+.barra.solida{background:color-mix(in srgb,var(--fondo) 92%,transparent);backdrop-filter:blur(14px);color:var(--tinta)}
+.marca{font-family:var(--display);font-size:1.2rem;font-weight:700;text-decoration:none;white-space:nowrap}
+.barra nav{display:flex;gap:30px;font-size:.85rem}
+.barra nav a{text-decoration:none;opacity:.7;transition:opacity .2s}.barra nav a:hover{opacity:1}
+.barra .boton{padding:9px 14px;font-size:.82rem}
+
+/* ===== VITRINA: escenario fijo que cambia por estados ===== */
+.vitrina{height:calc(4 * 100vh + 30vh);position:relative}
+.escenario{position:sticky;top:0;height:100svh;overflow:hidden;background:var(--bg,var(--v0));color:var(--fg,var(--f0));transition:background .9s ease,color .9s ease}
+.lineas{position:absolute;inset:0;pointer-events:none;opacity:.14}
+.lineas::before,.lineas::after{content:"";position:absolute;background:currentColor}
+.lineas::before{left:50%;top:0;bottom:0;width:1px}
+.lineas::after{top:52%;left:0;right:0;height:1px}
+.fantasma{position:absolute;left:50%;top:52%;translate:-50% -50%;font-family:var(--display);font-weight:800;font-size:clamp(5rem,21vw,22rem);line-height:.8;letter-spacing:-.02em;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px var(--fg,var(--f0));opacity:.2;text-transform:uppercase;pointer-events:none;user-select:none}
+.fantasma span{display:inline-block;transition:transform .9s var(--curva),opacity .6s}
+.fantasma.sale span{transform:translateY(-30%);opacity:0}
+.fantasma.entra span{transform:translateY(30%);opacity:0;transition:none}
+.cab{position:absolute;left:0;right:0;top:110px;z-index:3}
+.cab .env{display:flex;justify-content:space-between;align-items:flex-start;gap:30px}
+.cab h1{font-size:clamp(2.2rem,4.4vw,4.2rem);max-width:12ch;letter-spacing:-.01em}
+.cab h1 .ln{display:block;overflow:hidden}
+.cab h1 .ln span{display:inline-block;transform:translateY(105%);animation:sube 1.1s var(--curva) forwards;animation-delay:calc(var(--i) * 90ms + .2s)}
+@keyframes sube{to{transform:none}}
+.cab .der{text-align:right;display:grid;gap:6px;justify-items:end;animation:aparece 1s ease .9s both}
+.contador{font-family:var(--display);font-size:1.4rem;font-variant-numeric:tabular-nums}
+.contador b{font-weight:600}
+.pista{display:flex;gap:6px;margin-top:4px}
+.pista i{width:22px;height:2px;background:currentColor;opacity:.25;transition:opacity .4s,width .4s}
+.pista i.on{opacity:1;width:38px}
+@keyframes aparece{from{opacity:0;transform:translateY(14px)}}
+
+.pieza{position:absolute;left:50%;top:52%;z-index:2;translate:-50% -50%;width:min(32vw,44vh,460px);aspect-ratio:var(--ar,4/5);animation:entra 1.6s var(--curva) .1s both}
+@keyframes entra{from{opacity:0;transform:translateY(60px) scale(.9)}}
+.pieza.circulo{--ar:1;width:min(38vw,52vh,520px)}
+.pieza .marco{position:absolute;inset:0;overflow:hidden;border-radius:6px;box-shadow:0 50px 100px -30px rgba(0,0,0,.45)}
+.pieza.arco .marco{border-radius:999px 999px 10px 10px}
+.pieza.circulo .marco{border-radius:50%}
+.pieza .marco img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(100% 0 0 0);transform:scale(1.15);transition:clip-path 1.1s var(--curva),transform 1.6s var(--curva)}
+.pieza .marco img.on{clip-path:inset(0 0 0 0);transform:scale(1)}
+.pieza .gira{position:absolute;inset:0;border-radius:50%;overflow:hidden;transform:rotate(var(--giro,0deg));box-shadow:0 60px 110px -30px rgba(0,0,0,.6)}
+.pieza .gira img{width:100%;height:100%;object-fit:cover;transform:scale(var(--k,1))}
+.pieza.png-obj{--ar:1;width:min(42vw,58vh,600px)}
+.pieza .png{width:100%;height:100%;object-fit:contain;transform:rotate(var(--giro,0deg)) scale(var(--esc,1));filter:drop-shadow(0 45px 45px rgba(0,0,0,.35)) drop-shadow(0 10px 12px rgba(0,0,0,.2));animation:flota 7s ease-in-out infinite}
+@keyframes flota{50%{translate:0 -14px}}
+.pieza .gira::after{content:"";position:absolute;left:50%;top:50%;width:13%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#5b6168,#1f2226 70%);box-shadow:inset 0 0 0 3px #9aa1a8}
+
+.pie{position:absolute;left:0;right:0;bottom:28px;z-index:3}
+.pie .env{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:24px}
+.lema{max-width:34ch;font-size:.95rem;opacity:.85;animation:aparece 1s ease 1s both}
+.info{text-align:center;min-width:260px}
+.info .nom{font-family:var(--display);font-size:clamp(1.2rem,1.8vw,1.6rem);letter-spacing:.02em}
+.info .det{font-size:.85rem;opacity:.7;max-width:38ch;margin:4px auto 0}
+.info .pre{font-family:var(--display);font-size:1.1rem;margin-top:6px;color:var(--acen)}
+.info>div{transition:opacity .5s,transform .6s var(--curva)}
+.info.cambia>div{opacity:0;transform:translateY(10px)}
+.acc{display:flex;gap:10px;justify-content:flex-end;animation:aparece 1s ease 1.1s both}
+
+
+/* ===== MODO SPLIT: texto sobre fondo liso a la izquierda, foto grande a la derecha ===== */
+.modo-split .lineas{display:none}
+.modo-split .pieza{left:auto;right:28px;top:88px;bottom:28px;translate:none;width:56%;aspect-ratio:auto;animation:entraD 1.4s var(--curva) .1s both}
+@keyframes entraD{from{opacity:0;clip-path:inset(0 0 0 100%)}to{opacity:1;clip-path:inset(0 0 0 0)}}
+.modo-split .pieza .marco,.modo-split.arco .marco{border-radius:8px;box-shadow:none}
+.modo-split .pieza .marco::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.18),transparent 30%);pointer-events:none}
+.modo-split .fantasma{left:40px;top:auto;bottom:22vh;translate:none;font-size:clamp(4rem,11vw,11rem);opacity:.12}
+.modo-split .cab .env,.modo-split .pie .env{max-width:none;padding-left:40px;padding-right:0}
+.modo-split .cab .env{display:block;width:40%;margin:0}
+.modo-split .cab h1{font-size:clamp(2.6rem,5vw,5rem);max-width:none}
+.modo-split .cab .der{justify-items:start;text-align:left;margin-top:28px}
+.modo-split .pie .env{display:grid;grid-template-columns:1fr;gap:22px;width:40%;padding-right:40px;margin:0}
+.modo-split .lema{display:none}
+.modo-split .info{text-align:left;min-width:0}
+.modo-split .info .nom{font-size:clamp(1.5rem,2.4vw,2.2rem);line-height:1.1}
+.modo-split .info .det{margin:8px 0 0;font-size:.95rem;opacity:.75}
+.modo-split .acc{justify-content:flex-start}
+.modo-split .num-foto{position:absolute;right:52px;bottom:48px;z-index:3;color:#fff;font-size:.8rem;opacity:.85}
+@media (max-width:900px){
+  .modo-split .pieza{left:14px;right:14px;top:72px;bottom:auto;height:44svh;width:auto}
+  .modo-split .cab{top:calc(44svh + 92px)}
+  .modo-split .cab .env,.modo-split .pie .env{width:100%;padding:0 22px}
+  .modo-split .cab h1{font-size:clamp(2.2rem,10vw,3rem)}
+  .modo-split .cab .der{margin-top:12px}
+  .modo-split .cab .der .mini{display:none}
+  .modo-split .fantasma{display:none}
+  .modo-split .pie{bottom:22px}
+  .modo-split .info .det{display:none}
+}
+
+/* ===== ELIGE: paneles que se expanden ===== */
+.seccion{padding:140px 0}
+.sec-cab{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:48px}
+.sec-cab h2{font-size:clamp(2.2rem,5vw,4.4rem);max-width:14ch;letter-spacing:-.01em}
+.sec-cab p{max-width:36ch;color:var(--suave)}
+.paneles{display:flex;gap:10px;height:min(70vh,620px)}
+.panel{position:relative;flex:1;overflow:hidden;border-radius:6px;transition:flex 1s var(--curva);cursor:pointer;text-decoration:none;color:#fff}
+.panel.on{flex:4.2}
+.panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.2s var(--curva)}
+.panel.on img{transform:scale(1)}
+.panel::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.65),transparent 55%)}
+.panel .vert{position:absolute;left:18px;bottom:20px;z-index:2;writing-mode:vertical-rl;rotate:180deg;font-family:var(--display);font-size:1.3rem;transition:opacity .4s}
+.panel.on .vert{opacity:0}
+.panel .txt{position:absolute;left:26px;right:26px;bottom:24px;z-index:2;opacity:0;transform:translateY(16px);transition:opacity .5s .3s,transform .7s var(--curva) .3s}
+.panel.on .txt{opacity:1;transform:none}
+.panel .txt b{display:block;font-family:var(--display);font-size:clamp(1.6rem,2.6vw,2.4rem);font-weight:600;line-height:1}
+.panel .txt span{display:block;margin-top:8px;opacity:.85;max-width:44ch}
+
+/* ===== LISTA con foto al pasar ===== */
+.lista{list-style:none;border-top:1px solid color-mix(in srgb,var(--tinta) 18%,transparent)}
+.lista li{display:grid;grid-template-columns:70px 1fr auto;align-items:baseline;gap:20px;padding:22px 0;border-bottom:1px solid color-mix(in srgb,var(--tinta) 18%,transparent);transition:color .3s}
+.lista .n{font-size:.8rem;color:var(--suave);font-variant-numeric:tabular-nums}
+.lista .nom{font-family:var(--display);font-size:clamp(1.6rem,3.4vw,3rem);line-height:1.05;transition:transform .5s var(--curva)}
+.lista .pre{font-family:var(--display);font-size:clamp(1.1rem,1.8vw,1.5rem);white-space:nowrap}
+.lista .desc{grid-column:2/-1;color:var(--suave);font-size:.92rem;max-width:56ch;margin-top:-10px}
+.lista li:hover .nom{transform:translateX(14px)}
+.lista li:hover{color:var(--prin)}
+.flotante{position:fixed;left:0;top:0;width:260px;aspect-ratio:4/5;border-radius:6px;overflow:hidden;pointer-events:none;z-index:30;opacity:0;scale:.85;transition:opacity .3s,scale .4s var(--curva);box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.flotante.on{opacity:1;scale:1}
+.flotante img{width:100%;height:100%;object-fit:cover}
+
+/* ===== OPINIONES: una frase grande cada vez ===== */
+.opiniones{background:var(--v0);color:var(--f0);padding:150px 0;text-align:center}
+.opiniones .nota{display:inline-flex;align-items:baseline;gap:14px;margin-bottom:46px}
+.opiniones .nota b{font-family:var(--display);font-size:clamp(3rem,6vw,5rem);line-height:1}
+.citas{position:relative;max-width:900px;margin:0 auto;min-height:240px}
+.cita{position:absolute;inset:0;opacity:0;transform:translateY(16px);transition:opacity .8s,transform 1s var(--curva)}
+.cita.on{opacity:1;transform:none}
+.cita p{font-family:var(--display);font-size:clamp(1.6rem,3.2vw,2.6rem);line-height:1.2;font-weight:400}
+.cita cite{display:block;margin-top:22px;font-style:normal;opacity:.6;font-size:.9rem}
+.puntos{display:flex;justify-content:center;gap:8px;margin-top:30px}
+.puntos button{width:26px;height:2px;border:0;background:currentColor;opacity:.25;cursor:pointer;transition:opacity .3s,width .3s}
+.puntos button.on{opacity:1;width:44px}
+
+/* ===== VISITA ===== */
+.visita{display:grid;grid-template-columns:1fr 1.3fr;gap:70px;align-items:start}
+.horario{width:100%;border-collapse:collapse;margin:26px 0}
+.horario td{padding:12px 0;border-bottom:1px solid color-mix(in srgb,var(--tinta) 14%,transparent);font-size:.95rem}
+.horario td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.datos p{margin-bottom:4px}.datos a{font-weight:600}
+.mapa{width:100%;height:480px;border:0;border-radius:6px;filter:grayscale(.6) contrast(1.05);clip-path:inset(10% 10% round 6px);transition:clip-path 1.2s var(--curva)}
+.mapa.vis{clip-path:inset(0 round 6px)}
+
+.cierre{background:var(--v0);color:var(--f0);padding:160px 0 120px;text-align:center;position:relative;overflow:hidden}
+.cierre h2{font-size:clamp(2.6rem,7vw,6.5rem);margin-bottom:34px;letter-spacing:-.02em}
+.cierre .fantasma{top:50%;opacity:.14}
+footer{background:var(--v0);color:var(--f0);padding:26px 0 100px;font-size:.8rem}
+footer .env{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid color-mix(in srgb,var(--f0) 16%,transparent);padding-top:22px;opacity:.7}
+.wa-flota{position:fixed;right:22px;bottom:22px;z-index:50;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.wa-flota svg{width:28px;height:28px}
+.rev{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform 1s var(--curva)}
+.rev.vis{opacity:1;transform:none}
+
+/* sector */
+.s-taller h1,.s-taller h2,.s-taller .fantasma,.s-taller .info .nom,.s-gimnasio h1,.s-gimnasio h2{text-transform:uppercase}
+.s-restaurante h1,.s-restaurante h2,.s-estetica h1,.s-estetica h2,.s-tatuaje h1,.s-tatuaje h2,.s-gimnasio h1,.s-gimnasio h2,.s-restaurante .fantasma,.s-estetica .fantasma,.s-tatuaje .fantasma,.s-gimnasio .fantasma{font-weight:400}
+.s-reformas h1,.s-reformas h2{font-stretch:110%;font-weight:700}
+.s-gimnasio .boton:not(.linea){color:#fff}
+
+@media (max-width:900px){
+  .env{padding:0 22px}
+  .barra nav{display:none}.barra .boton span{display:none}
+  .cab{top:92px}.cab .env{flex-direction:column;gap:14px}.cab .der{justify-items:start;text-align:left}
+  .pieza{width:62vw;top:55%}.pieza.circulo{width:72vw}
+  .pie .env{grid-template-columns:1fr;gap:12px}.lema{display:none}.acc{justify-content:center}
+  .fantasma{font-size:28vw}
+  .paneles{flex-direction:column;height:auto}.panel{height:90px;flex:none!important;transition:height 1s var(--curva)}.panel.on{height:380px}
+  .panel .vert{writing-mode:horizontal-tb;rotate:none;bottom:auto;top:30px}
+  .sec-cab{flex-direction:column;align-items:flex-start}
+  .lista li{grid-template-columns:40px 1fr}.lista .pre{grid-column:2}
+  .visita{grid-template-columns:1fr;gap:30px}
+  .seccion{padding:90px 0}
+  .flotante{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .cab h1 .ln span{transform:none}.rev{opacity:1;transform:none}.mapa{clip-path:none}
+}
+
+/* ===== OBRA: del plano a la foto (modo plano) ===== */
+.obra{position:relative;background:#0D2742}
+.obra .escena{position:sticky;top:0;height:100vh;overflow:hidden;color:#EAF3FF}
+.obra canvas{position:absolute;inset:0;width:100%;height:100%;display:block;transform-origin:50% 50%}
+.obra .reja{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(170,205,240,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(170,205,240,.08) 1px,transparent 1px);background-size:48px 48px;transition:opacity .6s}
+.obra .velo{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(8,22,38,.55) 0%,rgba(8,22,38,0) 28%,rgba(8,22,38,0) 52%,rgba(8,22,38,.82) 100%)}
+.obra .gigante{position:absolute;left:-2vw;right:-2vw;top:50%;transform:translateY(-50%);font-family:var(--display);font-weight:800;font-size:clamp(7rem,24vw,26rem);line-height:.8;white-space:nowrap;text-transform:uppercase;color:transparent;-webkit-text-stroke:1.5px rgba(220,235,250,.28);pointer-events:none;letter-spacing:-.02em;transition:opacity .5s}
+.obra .sello{position:absolute;top:92px;left:40px;font:500 .72rem/1.5 ui-monospace,Menlo,Consolas,monospace;color:#BFD8F2;opacity:.85}
+.obra .sello b{display:block;font-size:.95rem;color:#fff;font-weight:600}
+.obra .cota{position:absolute;top:92px;right:40px;text-align:right;font:500 .72rem/1.5 ui-monospace,Menlo,Consolas,monospace;color:#BFD8F2}
+.obra .cota .num{font-family:var(--display);font-size:2.4rem;line-height:1;color:#fff;font-weight:700}
+.obra .base{position:absolute;left:0;right:0;bottom:0;padding:0 40px 40px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end;max-width:1400px;margin:0 auto}
+.obra h1{font-size:clamp(3rem,7.4vw,7.2rem);color:#fff;letter-spacing:-.02em;text-transform:none}
+.obra h1 .ln{display:block;overflow:hidden}.obra h1 .ln span{display:block}
+.obra .txt{max-width:46ch;margin-top:16px;color:#D6E6F6;font-size:1.02rem;min-height:3.2em;transition:opacity .35s}
+.obra .acc{display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.obra .acc .det{font-size:.85rem;color:#D6E6F6}
+.obra .rotulo{transition:opacity .35s,transform .35s}.obra .rotulo.cambia{opacity:0;transform:translateY(14px)}
+.obra .barrita{position:absolute;left:40px;right:40px;bottom:14px;height:2px;background:rgba(255,255,255,.15)}
+.obra .barrita i{display:block;height:100%;width:0;background:var(--acen)}
+@media(max-width:760px){.obra .base{grid-template-columns:1fr;padding:0 22px 34px}.obra .acc{align-items:flex-start}.obra .sello{left:22px;top:84px}.obra .cota{right:22px;top:84px}.obra .barrita{left:22px;right:22px}}
+
+/* ===== TIENDA: producto 3D (modo producto) ===== */
+.tienda{background:var(--tb,#E9DCC8)}
+.tienda .escena{background:var(--tb,#E9DCC8);color:var(--tf,#1E1A16);transition:background-color .9s var(--curva),color .9s}
+.tienda canvas{position:absolute;inset:0;width:100%;height:100%}
+.tienda .gigante{-webkit-text-stroke:0;color:var(--tg,rgba(0,0,0,.07));font-size:clamp(8rem,27vw,30rem);transition:color .9s,opacity .4s}
+.tienda .gigante.sale{opacity:0}
+.tienda .sello,.tienda .cota,.tienda .txt,.tienda .acc .det{color:inherit;opacity:.8}
+.tienda .sello b,.tienda .cota .num,.tienda h1{color:inherit}
+.tienda .tfoto{display:none;position:absolute;right:6vw;top:18vh;width:42vw;height:56vh;object-fit:cover;border-radius:6px}
+.tienda.sin3d .tfoto{display:block}
+.tienda .barrita{background:color-mix(in srgb,currentColor 18%,transparent)}
+</style>
+</head>
+<body class="s-oficio">
+
+
+<header class="barra" id="barra">
+  <div class="env">
+    <a class="marca" href="#">Carpintería Veta Iroko</a>
+    <nav aria-label="Secciones"><a href="#elige">Servicios</a><a href="#precios">Detalle</a><a href="#opiniones">Opiniones</a><a href="#visita">Dónde estamos</a></nav>
+    <a class="boton" href="https://wa.me/34671764065?text=Hola%2C+os+escribo+desde+la+web+de+Carpinter%C3%ADa+Veta+Iroko" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg><span>WhatsApp</span></a>
+  </div>
+</header>
+
+<main>
+
+
+
+<section class="obra" id="obra" aria-label="Carpintería Veta Iroko" style="height:calc(4 * 150vh + 40vh)">
+  <div class="escena">
+    <canvas id="lienzo" aria-hidden="true"></canvas>
+    <div class="reja" id="reja" aria-hidden="true"></div>
+    <div class="velo" aria-hidden="true"></div>
+    <div class="gigante" id="gigante" aria-hidden="true">Madera</div>
+    <div class="sello" aria-hidden="true"><b>Carpintería Veta Iroko</b>Carpintería · calle Bolas, Baza<br><span id="fase">Plano</span></div>
+    <div class="cota" aria-hidden="true"><div class="num" id="onum">01</div>de 04</div>
+    <div class="base">
+      <div class="rotulo" id="rotulo">
+        <h1 id="otit"><span class="ln"><span>Veta</span></span><span class="ln"><span>Iroko</span></span></h1>
+        <p class="txt" id="otxt">Carpintería en Baza. Muebles a medida, puertas, armarios y cocinas, cuidando el detalle al milímetro.</p>
+      </div>
+      <div class="acc">
+        <span class="det"><span class="estrellas">★★★★★</span> 5,0 en 33 opiniones de Google</span>
+        <a class="boton" href="https://wa.me/34671764065?text=Hola%2C+os+escribo+desde+la+web+de+Carpinter%C3%ADa+Veta+Iroko" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg>Pedir presupuesto por WhatsApp</a>
+      </div>
+    </div>
+    <div class="barrita" aria-hidden="true"><i id="obarra"></i></div>
+  </div>
+  <script type="application/json" id="obra-datos">{"fotos": ["https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QWF4gVbyXm2lr4Rovn7oMvDCodCfNfq01c4WbA9hduk8p1lgHB_ncdvYfmogTeYjpikuF3AMDEdr_qS3kCxFa9RXXDemrn17FKpKbVkMyzT4fztUHnDZtL2tSm_u854xhl8sIW7JJVz4ym=w1400-h900-c-k-no", "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QR7JE2GSYHpX3NYVMTh9--wudpl04QCgT_GPEsyVf7hFt3tKc9RjRlkJgtiwFHNcUIt5PaM1YyMo8a7j9yVm74geuA8iaKEj03jJ3ymO5aFicJ49FiKlbBy438tyb18X02ld78zBO7AfxC=w1400-h900-c-k-no", "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T3NI0O75CGpGtL9YIkMVKxglVk2aOwVAaoL0-MsTtrgBijBkNplJMGooTvwgh043hZlZh-1DcNjvQ65y9gOAF8TVJ8h1oxhKzFQvciDpkCe4lJl-KKcWN29k5d6rTWHuwuoSD8fnA6tCnc=w1400-h900-c-k-no", "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TWK6C5a8fEUpiJyFd74AtQsukFQZ8qKfY8YTFWvEIh_lKu-tMOfwV2lkR9Z5QeKerGOOsEQypeTnZ4cjFVXTlAhMh6UthZI-Ob6SkWKTzfJ8rgw-yE12zO9vlm9UFC_plSn4LZcJGs5rxv=w1400-h900-c-k-no"], "palabras": ["Madera", "Muebles", "Puertas", "Armarios"], "textos": ["Carpinter\u00eda en Baza. Muebles a medida, puertas, armarios y cocinas, cuidando el detalle al mil\u00edmetro.", "Dise\u00f1ados para tu casa.", "Nuevas y antiguas, bien ajustadas.", "A medida y empotrados."], "titulos": ["Veta|Iroko", "Muebles a medida", "Puertas y ventanas", "Armarios"]}</script>
+</section>
+
+
+<section class="seccion" id="elige">
+  <div class="env">
+    <div class="sec-cab rev">
+      <h2>Elige lo que necesitas.</h2>
+      <p>Carpintería en Baza. Muebles a medida, puertas, armarios y cocinas, cuidando el detalle al milímetro.</p>
+    </div>
+    <div class="paneles rev">
+      
+      <a class="panel on" href="https://wa.me/34671764065?text=Hola%2C+os+escribo+desde+la+web+de+Carpinter%C3%ADa+Veta+Iroko" target="_blank" rel="noopener">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QR7JE2GSYHpX3NYVMTh9--wudpl04QCgT_GPEsyVf7hFt3tKc9RjRlkJgtiwFHNcUIt5PaM1YyMo8a7j9yVm74geuA8iaKEj03jJ3ymO5aFicJ49FiKlbBy438tyb18X02ld78zBO7AfxC=w1400-h1100-c-k-no" alt="" loading="lazy">
+        <span class="vert">Muebles a medida</span>
+        <span class="txt"><b>Muebles a medida</b><span>Diseñados para tu casa.</span></span>
+      </a>
+      
+      <a class="panel" href="https://wa.me/34671764065?text=Hola%2C+os+escribo+desde+la+web+de+Carpinter%C3%ADa+Veta+Iroko" target="_blank" rel="noopener">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T3NI0O75CGpGtL9YIkMVKxglVk2aOwVAaoL0-MsTtrgBijBkNplJMGooTvwgh043hZlZh-1DcNjvQ65y9gOAF8TVJ8h1oxhKzFQvciDpkCe4lJl-KKcWN29k5d6rTWHuwuoSD8fnA6tCnc=w1400-h1100-c-k-no" alt="" loading="lazy">
+        <span class="vert">Puertas y ventanas</span>
+        <span class="txt"><b>Puertas y ventanas</b><span>Nuevas y antiguas, bien ajustadas.</span></span>
+      </a>
+      
+      <a class="panel" href="https://wa.me/34671764065?text=Hola%2C+os+escribo+desde+la+web+de+Carpinter%C3%ADa+Veta+Iroko" target="_blank" rel="noopener">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TWK6C5a8fEUpiJyFd74AtQsukFQZ8qKfY8YTFWvEIh_lKu-tMOfwV2lkR9Z5QeKerGOOsEQypeTnZ4cjFVXTlAhMh6UthZI-Ob6SkWKTzfJ8rgw-yE12zO9vlm9UFC_plSn4LZcJGs5rxv=w1400-h1100-c-k-no" alt="" loading="lazy">
+        <span class="vert">Armarios</span>
+        <span class="txt"><b>Armarios</b><span>A medida y empotrados.</span></span>
+      </a>
+      
+      <a class="panel" href="https://wa.me/34671764065?text=Hola%2C+os+escribo+desde+la+web+de+Carpinter%C3%ADa+Veta+Iroko" target="_blank" rel="noopener">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QWF4gVbyXm2lr4Rovn7oMvDCodCfNfq01c4WbA9hduk8p1lgHB_ncdvYfmogTeYjpikuF3AMDEdr_qS3kCxFa9RXXDemrn17FKpKbVkMyzT4fztUHnDZtL2tSm_u854xhl8sIW7JJVz4ym=w1400-h1100-c-k-no" alt="" loading="lazy">
+        <span class="vert">Cocinas</span>
+        <span class="txt"><b>Cocinas</b><span>De principio a fin.</span></span>
+      </a>
+      
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="precios" style="padding-top:0">
+  <div class="env">
+    <div class="sec-cab rev"><h2>Lo que hacemos</h2><p class="mini">Pregúntanos por cualquier servicio.</p></div>
+    <ul class="lista">
+      <li class="rev" data-img="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QWF4gVbyXm2lr4Rovn7oMvDCodCfNfq01c4WbA9hduk8p1lgHB_ncdvYfmogTeYjpikuF3AMDEdr_qS3kCxFa9RXXDemrn17FKpKbVkMyzT4fztUHnDZtL2tSm_u854xhl8sIW7JJVz4ym=w520-h650-c-k-no"><span class="n">01</span><span class="nom">Muebles a medida</span><span class="pre"></span><span class="desc">Diseñados para tu casa.</span></li><li class="rev" data-img="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QR7JE2GSYHpX3NYVMTh9--wudpl04QCgT_GPEsyVf7hFt3tKc9RjRlkJgtiwFHNcUIt5PaM1YyMo8a7j9yVm74geuA8iaKEj03jJ3ymO5aFicJ49FiKlbBy438tyb18X02ld78zBO7AfxC=w520-h650-c-k-no"><span class="n">02</span><span class="nom">Puertas y ventanas</span><span class="pre"></span><span class="desc">Nuevas y antiguas, bien ajustadas.</span></li><li class="rev" data-img="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T3NI0O75CGpGtL9YIkMVKxglVk2aOwVAaoL0-MsTtrgBijBkNplJMGooTvwgh043hZlZh-1DcNjvQ65y9gOAF8TVJ8h1oxhKzFQvciDpkCe4lJl-KKcWN29k5d6rTWHuwuoSD8fnA6tCnc=w520-h650-c-k-no"><span class="n">03</span><span class="nom">Armarios</span><span class="pre"></span><span class="desc">A medida y empotrados.</span></li><li class="rev" data-img="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TWK6C5a8fEUpiJyFd74AtQsukFQZ8qKfY8YTFWvEIh_lKu-tMOfwV2lkR9Z5QeKerGOOsEQypeTnZ4cjFVXTlAhMh6UthZI-Ob6SkWKTzfJ8rgw-yE12zO9vlm9UFC_plSn4LZcJGs5rxv=w520-h650-c-k-no"><span class="n">04</span><span class="nom">Cocinas</span><span class="pre"></span><span class="desc">De principio a fin.</span></li>
+    </ul>
+  </div>
+  <div class="flotante" id="flotante" aria-hidden="true"><img alt=""></div>
+</section>
+
+<section class="opiniones" id="opiniones">
+  <div class="env">
+    <div class="nota rev"><b>5,0</b><span><span class="estrellas">★★★★★</span><br><span class="mini">33 opiniones en Google</span></span></div>
+    <div class="citas"><blockquote class="cita on"><p>«Un maestro carpintero a la antigua usanza. Le pedimos un armario a medida y el nivel de precisión y de calidad fue increíble.»</p><cite>Cliente en Google</cite></blockquote><blockquote class="cita"><p>«Me ha instalado una puerta de granero para la cueva y la puerta del leñero, y el resultado ha sido impecable.»</p><cite>Cliente en Google</cite></blockquote><blockquote class="cita"><p>«Me ha arreglado toda la carpintería de una casa antigua: puertas antiguas y nuevas, ventanas... todo perfecto.»</p><cite>Cliente en Google</cite></blockquote></div>
+    <div class="puntos"><button class="on" aria-label="Opinión 1"></button><button class="" aria-label="Opinión 2"></button><button class="" aria-label="Opinión 3"></button></div>
+  </div>
+</section>
+
+<section class="seccion" id="visita">
+  <div class="env visita">
+    <div class="rev">
+      <h2 style="font-size:clamp(2.2rem,4.5vw,3.8rem)">Dónde estamos</h2>
+      <table class="horario"><tr><td>Lunes a jueves</td><td>8:00 a 14:00 y 16:00 a 20:00</td></tr><tr><td>Viernes</td><td>8:00 a 14:00</td></tr><tr><td>Sábado y domingo</td><td>Cerrado</td></tr></table>
+      <div class="datos">
+        <p>C. Bolas, 14, 18800 Baza, Granada</p>
+        <p><a href="tel:+34671764065">671 76 40 65</a></p>
+        
+      </div>
+    </div>
+    <iframe class="mapa rev" src="https://www.google.com/maps?q=C.+Bolas%2C+14%2C+18800+Baza%2C+Granada&amp;output=embed" loading="lazy" title="Mapa de Carpintería Veta Iroko" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</section>
+
+<section class="cierre">
+  <div class="fantasma" aria-hidden="true"><span>Madera</span></div>
+  <div class="env" style="position:relative">
+    <h2>¿Qué quieres hacer en casa?</h2>
+    <a class="boton" href="https://wa.me/34671764065?text=Hola%2C+os+escribo+desde+la+web+de+Carpinter%C3%ADa+Veta+Iroko" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg>Pedir presupuesto por WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="env"><span>Carpintería Veta Iroko, C. Bolas, 14, 18800 Baza, Granada</span><span>Propuesta de diseño web para Carpintería Veta Iroko</span></div></footer>
+<a class="wa-flota" href="https://wa.me/34671764065?text=Hola%2C+os+escribo+desde+la+web+de+Carpinter%C3%ADa+Veta+Iroko" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg></a>
+
+<script>
+(() => {
+  const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const _e2 = document.getElementById('estados2');
+  const esc = _e2 ? JSON.parse(_e2.textContent) : [];
+  const colores = [["#F1F0ED", "#1E2224"], ["#E8E5DF", "#1E2224"], ["#ECEAE6", "#1E2224"], ["#F1F0ED", "#1E2224"]];
+  const base = { nom: "Carpinter\u00eda Veta Iroko", det: (document.getElementById('idet') || {}).innerHTML || '', pre: '', pal: "Madera" };
+  const estados = [base, ...esc.map(s => ({ nom: s.nombre, det: s.desc || '', pre: s.precio || '', pal: s.palabra || s.nombre.split(' ')[0].replace(/[,.]/g, '') }))];
+  const vit = document.getElementById('vitrina'), escn = document.getElementById('escenario'), barra = document.getElementById('barra');
+  const fant = document.getElementById('fantasma'), info = document.getElementById('info');
+  const cnum = document.getElementById('cnum'), pista = [...document.querySelectorAll('#pista i')];
+  const fotos = [...document.querySelectorAll('.pieza .marco img')], gira = document.querySelector('.pieza .gira'), png = document.querySelector('.pieza .png');
+  let actual = 0;
+
+  function estado(i) {
+    if (i === actual) return; actual = i;
+    const [bg, fg] = colores[i % colores.length];
+    escn.style.setProperty('--bg', bg); escn.style.setProperty('--fg', fg);
+    cnum.textContent = String(i + 1).padStart(2, '0');
+    pista.forEach((p, k) => p.classList.toggle('on', k === i));
+    fotos.forEach((f, k) => f.classList.toggle('on', k <= i));
+    fant.classList.add('sale');
+    setTimeout(() => { fant.firstElementChild.textContent = estados[i].pal; fant.classList.remove('sale'); fant.classList.add('entra'); requestAnimationFrame(() => requestAnimationFrame(() => fant.classList.remove('entra'))); }, quieto ? 0 : 450);
+    info.classList.add('cambia');
+    setTimeout(() => { document.getElementById('inom').textContent = estados[i].nom; document.getElementById('idet').innerHTML = i ? estados[i].det : base.det; document.getElementById('ipre').textContent = estados[i].pre; info.classList.remove('cambia'); }, quieto ? 0 : 350);
+  }
+
+  function marco() {
+    const h = innerHeight, r = vit.getBoundingClientRect();
+    const p = Math.min(1, Math.max(0, -r.top / (r.height - h)));
+    estado(Math.min(estados.length - 1, Math.floor(p * estados.length)));
+    if (gira && !quieto) gira.style.setProperty('--giro', (p * 720) + 'deg');
+    if (png && !quieto) { png.style.setProperty('--giro', (-12 + p * 34) + 'deg'); png.style.setProperty('--esc', 0.92 + Math.sin(p * Math.PI) * 0.12); }
+    const dentro = r.bottom > 70;
+    barra.classList.toggle('solida', !dentro);
+    barra.style.setProperty('--fg', dentro ? colores[actual % colores.length][1] : '');
+  }
+  let pend = false;
+  if (_e2) addEventListener('scroll', () => { if (!pend) { pend = true; requestAnimationFrame(() => { marco(); pend = false; }); } }, { passive: true });
+  if (_e2) { addEventListener('resize', marco); marco(); }
+
+  const paneles = [...document.querySelectorAll('.panel')];
+  paneles.forEach(p => p.addEventListener('mouseenter', () => paneles.forEach(q => q.classList.toggle('on', q === p))));
+  paneles.forEach(p => p.addEventListener('click', e => { if (!p.classList.contains('on')) { e.preventDefault(); paneles.forEach(q => q.classList.toggle('on', q === p)); } }));
+
+  const flot = document.getElementById('flotante'), fimg = flot.querySelector('img');
+  document.querySelectorAll('.lista li').forEach(li => {
+    li.addEventListener('mouseenter', () => { fimg.src = li.dataset.img; flot.classList.add('on'); });
+    li.addEventListener('mouseleave', () => flot.classList.remove('on'));
+  });
+  let mx = 0, my = 0, fx = 0, fy = 0;
+  addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
+  (function sigue() { fx += (mx - fx) * 0.12; fy += (my - fy) * 0.12; flot.style.transform = `translate(${fx + 24}px, ${fy - 160}px)`; requestAnimationFrame(sigue); })();
+
+  const citas = [...document.querySelectorAll('.cita')], puntos = [...document.querySelectorAll('.puntos button')];
+  let c = 0;
+  const ver = k => { c = k; citas.forEach((x, i) => x.classList.toggle('on', i === k)); puntos.forEach((x, i) => x.classList.toggle('on', i === k)); };
+  puntos.forEach((b, i) => b.addEventListener('click', () => ver(i)));
+  if (!quieto) setInterval(() => ver((c + 1) % citas.length), 5500);
+
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vis'); io.unobserve(e.target); } }), { threshold: 0.12 });
+  document.querySelectorAll('.rev').forEach(el => io.observe(el));
+})();
+</script>
+<script>
+(() => {
+  const obra = document.getElementById('obra'); if (!obra) return;
+  const D = JSON.parse(document.getElementById('obra-datos').textContent);
+  const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const cv = document.getElementById('lienzo'), cx = cv.getContext('2d');
+  const reja = document.getElementById('reja'), gig = document.getElementById('gigante'), barra = document.getElementById('barra');
+  const rot = document.getElementById('rotulo'), otit = document.getElementById('otit'), otxt = document.getElementById('otxt');
+  const onum = document.getElementById('onum'), fase = document.getElementById('fase'), obarra = document.getElementById('obarra');
+  const N = D.fotos.length, W = 1440, H = 900;
+  cv.width = W; cv.height = H;
+  const sc = [];
+  const ruido = (x, y) => { const s = Math.sin(x * 12.9898 + y * 78.233) * 43758.5453; return s - Math.floor(s); };
+  function prepara(img) {
+    const o = document.createElement('canvas'); o.width = W; o.height = H; const c = o.getContext('2d');
+    const r = Math.max(W / img.naturalWidth, H / img.naturalHeight), w = img.naturalWidth * r, h = img.naturalHeight * r;
+    c.drawImage(img, (W - w) / 2, (H - h) / 2, w, h);
+    let px; try { px = c.getImageData(0, 0, W, H).data; } catch (e) { return { img: o, bordes: new Int32Array(0), orden: new Float32Array(0) }; }
+    const g = new Float32Array(W * H);
+    for (let i = 0; i < W * H; i++) g[i] = px[i * 4] * .3 + px[i * 4 + 1] * .59 + px[i * 4 + 2] * .11;
+    // suavizado ligero para quitar ruido
+    const s2 = new Float32Array(W * H);
+    for (let y = 1; y < H - 1; y++) for (let x = 1; x < W - 1; x++) { const i = y * W + x; s2[i] = (g[i] * 4 + g[i - 1] + g[i + 1] + g[i - W] + g[i + W]) / 8; }
+    const m = new Float32Array(W * H), dir = new Uint8Array(W * H), hist = new Uint32Array(256);
+    for (let y = 1; y < H - 1; y++) for (let x = 1; x < W - 1; x++) {
+      const i = y * W + x, a = s2;
+      const gx = -a[i - W - 1] - 2 * a[i - 1] - a[i + W - 1] + a[i - W + 1] + 2 * a[i + 1] + a[i + W + 1];
+      const gy = -a[i - W - 1] - 2 * a[i - W] - a[i - W + 1] + a[i + W - 1] + 2 * a[i + W] + a[i + W + 1];
+      const v = Math.min(255, Math.sqrt(gx * gx + gy * gy) / 4); m[i] = v;
+      const ang = Math.atan2(gy, gx) * 4 / Math.PI; dir[i] = ((Math.round(ang) % 4) + 4) % 4;
+    }
+    // supresion de no maximos: lineas finas
+    const fina = new Float32Array(W * H); const off = [[1, 0], [1, 1], [0, 1], [-1, 1]];
+    for (let y = 2; y < H - 2; y++) for (let x = 2; x < W - 2; x++) {
+      const i = y * W + x, [dx, dy] = off[dir[i]], v = m[i];
+      if (v >= m[i + dy * W + dx] && v >= m[i - dy * W - dx]) { fina[i] = v; hist[v | 0]++; }
+    }
+    let acum = 0, umbral = 255; const meta = W * H * 0.045;
+    for (let v = 255; v > 0; v--) { acum += hist[v]; if (acum > meta) { umbral = v; break; } }
+    const b = [], ord = [];
+    for (let y = 2; y < H - 2; y++) for (let x = 2; x < W - 2; x++) { const i = y * W + x; if (fina[i] >= umbral) { b.push(i); ord.push(Math.min(.999, (x / W) * .5 + (1 - y / H) * .2 + ruido(x >> 5, y >> 5) * .3)); } }
+    return { img: o, bordes: Int32Array.from(b), orden: Float32Array.from(ord) };
+  }
+  D.fotos.forEach((u, k) => { const im = new Image(); im.crossOrigin = 'anonymous'; im.referrerPolicy = 'no-referrer';
+    im.onload = () => { sc[k] = prepara(im); pinta(); }; im.onerror = () => { sc[k] = null; }; im.src = u; });
+  const lienzo = cx.createImageData(W, H);
+  const tmp = Object.assign(document.createElement('canvas'), { width: W, height: H }), tx = tmp.getContext('2d');
+  const msk = Object.assign(document.createElement('canvas'), { width: W, height: H }), mx2 = msk.getContext('2d');
+  const cl = (v, a, b) => Math.min(1, Math.max(0, (v - a) / (b - a)));
+  const suave = t => t * t * (3 - 2 * t);
+  function lineas(s, tl, alfa) {
+    if (!s || !s.bordes.length || alfa <= 0) return;
+    const d = lienzo.data; d.fill(0);
+    for (let j = 0; j < s.bordes.length; j++) if (s.orden[j] < tl) { const p = s.bordes[j] * 4; d[p] = 226; d[p + 1] = 240; d[p + 2] = 255; d[p + 3] = 255; }
+    tx.putImageData(lienzo, 0, 0);
+    cx.globalAlpha = alfa; cx.drawImage(tmp, 0, 0); cx.globalAlpha = 1;
+  }
+  function foto(s, tf, alfa) {
+    if (!s || tf <= 0) return;
+    if (tf >= 1) { cx.globalAlpha = alfa; cx.drawImage(s.img, 0, 0); cx.globalAlpha = 1; return; }
+    // barrido diagonal suave: la foto "se construye" de abajo-izquierda a arriba-derecha
+    mx2.globalCompositeOperation = 'source-over'; mx2.clearRect(0, 0, W, H); mx2.drawImage(s.img, 0, 0);
+    const L = W + H, e = tf * (L + 500) - 250;
+    const gr = mx2.createLinearGradient(0, H, W, 0);
+    const a = Math.max(0, Math.min(1, (e - 250) / L)), b2 = Math.max(0, Math.min(1, (e + 250) / L));
+    gr.addColorStop(0, 'rgba(0,0,0,1)'); gr.addColorStop(a, 'rgba(0,0,0,1)'); gr.addColorStop(b2, 'rgba(0,0,0,0)'); gr.addColorStop(1, 'rgba(0,0,0,0)');
+    mx2.globalCompositeOperation = 'destination-in'; mx2.fillStyle = gr; mx2.fillRect(0, 0, W, H);
+    cx.globalAlpha = alfa; cx.drawImage(msk, 0, 0); cx.globalAlpha = 1;
+  }
+  function dibujaEscena(s, tl, tf, alfa) { foto(s, tf, alfa); lineas(s, tl, alfa * (1 - tf * .85)); }
+  let actual = -1;
+  function rotulo(k) {
+    if (k === actual) return; actual = k;
+    rot.classList.add('cambia');
+    setTimeout(() => {
+      const t = (D.titulos[k] || '').split('|');
+      otit.innerHTML = t.map(l => '<span class="ln"><span>' + l.replace(/</g, '&lt;') + '</span></span>').join('');
+      otxt.textContent = D.textos[k] || ''; gig.textContent = D.palabras[k] || (D.titulos[k] || '').split(' ')[0];
+      onum.textContent = String(k + 1).padStart(2, '0'); rot.classList.remove('cambia');
+    }, quieto ? 0 : 320);
+  }
+  function pinta() {
+    const r = obra.getBoundingClientRect(), h = innerHeight;
+    const p = Math.min(1, Math.max(0, -r.top / (r.height - h)));
+    obarra.style.width = (p * 100) + '%';
+    const pos = p * N, k = Math.min(N - 1, Math.floor(pos)), t = pos - k;
+    rotulo(k);
+    cx.setTransform(1, 0, 0, 1, 0, 0); cx.fillStyle = '#0D2742'; cx.fillRect(0, 0, W, H);
+    const tl = quieto ? 1 : cl(t, 0, .42), tf = quieto ? 1 : suave(cl(t, .36, .7)), tz = (k < N - 1 && !quieto) ? suave(cl(t, .74, 1)) : 0;
+    fase.textContent = tf <= 0 ? 'Plano' : tf < 1 ? 'Construyendo' : 'Terminado';
+    reja.style.opacity = String(1 - tf * .85 + tz * .85);
+    if (tz > 0) { // la camara entra: la escena se acerca y aparece el plano de la siguiente
+      const s = 1 + tz * .9; cx.setTransform(s, 0, 0, s, W / 2 * (1 - s), H / 2 * (1 - s));
+      dibujaEscena(sc[k], 1, 1, 1 - tz * .85);
+      cx.setTransform(1, 0, 0, 1, 0, 0);
+      if (tz > .35) dibujaEscena(sc[k + 1], cl(tz, .35, 1) * .35, 0, cl(tz, .35, .8));
+    } else { const s = quieto ? 1 : 1.06 - .06 * suave(cl(t, 0, .7)); cx.setTransform(s, 0, 0, s, W / 2 * (1 - s), H / 2 * (1 - s)); dibujaEscena(sc[k], tl, tf, 1); cx.setTransform(1, 0, 0, 1, 0, 0); }
+    const dentro = r.bottom > 70; barra.classList.toggle('solida', !dentro); barra.style.setProperty('--fg', dentro ? '#FFFFFF' : '');
+  }
+  let pend = false;
+  addEventListener('scroll', () => { if (!pend) { pend = true; requestAnimationFrame(() => { pinta(); pend = false; }); } }, { passive: true });
+  addEventListener('resize', pinta); pinta();
+})();
+</script>
+<script type="module">
+const sec = document.getElementById('tienda');
+if (sec) {
+  const D = JSON.parse(document.getElementById('tienda-datos').textContent);
+  const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const N = D.fotos.length;
+  const esc = document.getElementById('tescena'), gig = document.getElementById('tgig'), barra = document.getElementById('barra');
+  const trot = document.getElementById('trot'), ttit = document.getElementById('ttit'), ttxt = document.getElementById('ttxt'), tnum = document.getElementById('tnum'), tbarra = document.getElementById('tbarra');
+  const PAL = D.colores || ['#E9DCC8', '#B8432F', '#2F4A3A', '#E2B04A', '#1F2B44', '#D98C9B'];
+  const oscuro = h => { const n = parseInt(h.slice(1), 16); return ((n >> 16) * .3 + ((n >> 8) & 255) * .59 + (n & 255) * .11) < 140; };
+  let actual = -1;
+  function rotulo(k) {
+    if (k === actual) return; actual = k;
+    const bg = PAL[k % PAL.length], os = oscuro(bg);
+    sec.style.setProperty('--tb', bg); esc.style.setProperty('--tb', bg);
+    esc.style.setProperty('--tf', os ? '#FFFFFF' : '#1E1A16'); esc.style.setProperty('--tg', os ? 'rgba(255,255,255,.09)' : 'rgba(0,0,0,.07)');
+    trot.classList.add('cambia'); gig.classList.add('sale');
+    setTimeout(() => {
+      const t = (D.titulos[k] || '').split('|');
+      ttit.innerHTML = t.map(l => '<span class="ln"><span>' + l.replace(/</g, '&lt;') + '</span></span>').join('');
+      ttxt.textContent = D.textos[k] || ''; gig.textContent = D.palabras[k] || (D.titulos[k] || '').split(' ')[0];
+      tnum.textContent = String(k + 1).padStart(2, '0'); trot.classList.remove('cambia'); gig.classList.remove('sale');
+    }, quieto ? 0 : 320);
+    barra.style.setProperty('--fg', os ? '#FFFFFF' : '#1E1A16');
+  }
+  let progreso = 0;
+  function scroll() {
+    const r = sec.getBoundingClientRect(), h = innerHeight;
+    progreso = Math.min(1, Math.max(0, -r.top / (r.height - h)));
+    tbarra.style.width = (progreso * 100) + '%';
+    rotulo(Math.min(N - 1, Math.floor(progreso * N)));
+    const dentro = r.bottom > 70; barra.classList.toggle('solida', !dentro); if (!dentro) barra.style.setProperty('--fg', '');
+  }
+  addEventListener('scroll', scroll, { passive: true }); addEventListener('resize', scroll); scroll();
+
+  try {
+    const THREE = await import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js');
+    const cv = document.getElementById('t3d');
+    const rnd = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true });
+    rnd.setPixelRatio(Math.min(2, devicePixelRatio)); rnd.shadowMap.enabled = true; rnd.shadowMap.type = THREE.PCFSoftShadowMap;
+    rnd.outputColorSpace = THREE.SRGBColorSpace; rnd.toneMapping = THREE.ACESFilmicToneMapping;
+    const scene = new THREE.Scene();
+    const cam = new THREE.PerspectiveCamera(32, 1, .1, 100); cam.position.set(0, .4, 9);
+    scene.add(new THREE.HemisphereLight(0xffffff, 0x8a7a66, 1.15));
+    const sol = new THREE.DirectionalLight(0xffffff, 2.2); sol.position.set(3, 6, 5); sol.castShadow = true; sol.shadow.mapSize.set(1024, 1024); sol.shadow.radius = 6;
+    Object.assign(sol.shadow.camera, { left: -4, right: 4, top: 4, bottom: -4 }); scene.add(sol);
+    const suelo = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), new THREE.ShadowMaterial({ opacity: .18 })); suelo.rotation.x = -Math.PI / 2; suelo.position.y = -1.45; suelo.receiveShadow = true; scene.add(suelo);
+
+    // --- la bolsa de la tienda, con su nombre impreso ---
+    await (document.fonts ? document.fonts.ready : Promise.resolve());
+    const tx = document.createElement('canvas'); tx.width = 1024; tx.height = 1280; const c = tx.getContext('2d');
+    c.fillStyle = '#C9A57B'; c.fillRect(0, 0, 1024, 1280);
+    for (let i = 0; i < 9000; i++) { c.fillStyle = `rgba(${Math.random() < .5 ? '90,60,30' : '255,240,220'},${Math.random() * .06})`; c.fillRect(Math.random() * 1024, Math.random() * 1280, 2 + Math.random() * 6, 1); }
+    const disp = getComputedStyle(document.documentElement).getPropertyValue('--display') || 'serif';
+    c.fillStyle = '#2A1E14'; c.textAlign = 'center';
+    const palabras = D.nombre.split(' '); let lineas = [], l = '';
+    c.font = `700 130px ${disp}`;
+    palabras.forEach(p => { const t = l ? l + ' ' + p : p; if (c.measureText(t).width > 820 && l) { lineas.push(l); l = p; } else l = t; }); lineas.push(l);
+    const tam = Math.min(130, 900 / Math.max(...lineas.map(x => c.measureText(x).width)) * 130);
+    c.font = `700 ${tam}px ${disp}`;
+    const y0 = 640 - (lineas.length - 1) * tam * .55;
+    lineas.forEach((x, i) => c.fillText(x, 512, y0 + i * tam * 1.05));
+    c.font = `500 40px ${disp}`; c.globalAlpha = .75; c.fillText((D.especialidad + ' · ' + D.ciudad).toUpperCase(), 512, y0 + lineas.length * tam * 1.05 + 40); c.globalAlpha = 1;
+    c.strokeStyle = '#2A1E14'; c.lineWidth = 4; c.strokeRect(70, 70, 884, 1140);
+    const tex = new THREE.CanvasTexture(tx); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+    const kraft = new THREE.MeshStandardMaterial({ color: 0xC9A57B, roughness: .92 });
+    const frente = new THREE.MeshStandardMaterial({ map: tex, roughness: .9 });
+    const dentro = new THREE.MeshStandardMaterial({ color: 0x8C6A45, roughness: 1, side: THREE.BackSide });
+    const nada = new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false });
+    const W = 1.9, H = 2.4, P = .9;
+    const bolsa = new THREE.Group();
+    const caja = new THREE.Mesh(new THREE.BoxGeometry(W, H, P), [kraft, kraft, nada, kraft, frente, frente]); caja.castShadow = true; bolsa.add(caja);
+    const interior = new THREE.Mesh(new THREE.BoxGeometry(W * .98, H * .98, P * .96), [dentro, dentro, nada, dentro, dentro, dentro]); bolsa.add(interior);
+    const asaMat = new THREE.MeshStandardMaterial({ color: 0x3B2A1C, roughness: .7 });
+    [-1, 1].forEach(s => { const a = new THREE.Mesh(new THREE.TorusGeometry(.42, .035, 12, 40, Math.PI), asaMat); a.position.set(0, H / 2, s * P * .32); a.castShadow = true; bolsa.add(a); });
+    scene.add(bolsa);
+
+    // --- particulas del oficio, a varias profundidades ---
+    const e = (D.especialidad || '').toLowerCase();
+    const tipo = /flor|planta|vivero/.test(e) ? ['petalo', [0xE6788F, 0xF3C5CF, 0xFFFFFF, 0xC0394E]] :
+      /pan|paster|horno|confit|obrador/.test(e) ? ['grano', [0xE7C58C, 0xC6904B, 0xF6E9D2, 0x8F5A2B]] :
+      /carn|charc|embut/.test(e) ? ['hoja', [0x6E8B3D, 0x9DB35A, 0xF2EDE4, 0xB33A2A]] :
+      /fruta|verdu/.test(e) ? ['grano', [0xE2462E, 0xF2A33A, 0x7BA23F, 0xF4D03F]] :
+      /ferret|cerraj|herr/.test(e) ? ['disco', [0x9AA3AB, 0xC7CCD1, 0x5D646B, 0xE2B04A]] :
+      ['petalo', [0xE2B04A, 0xB8432F, 0xFFFFFF, 0x2F4A3A]];
+    const forma = new THREE.Shape();
+    if (tipo[0] === 'hoja') { forma.moveTo(0, -.18); forma.quadraticCurveTo(.12, 0, 0, .18); forma.quadraticCurveTo(-.12, 0, 0, -.18); }
+    else { forma.absellipse(0, 0, .13, .08, 0, Math.PI * 2); }
+    const geoP = tipo[0] === 'grano' ? new THREE.SphereGeometry(.07, 12, 8).scale(1, .6, 1.6) : tipo[0] === 'disco' ? new THREE.CylinderGeometry(.08, .08, .03, 6) : new THREE.ShapeGeometry(forma, 8);
+    const parts = [];
+    for (let i = 0; i < 70; i++) {
+      const m = new THREE.Mesh(geoP, new THREE.MeshStandardMaterial({ color: tipo[1][i % tipo[1].length], roughness: .6, side: THREE.DoubleSide }));
+      const ang = Math.random() * Math.PI * 2, rad = 1.6 + Math.random() * 3.2;
+      m.userData = { ang, rad, y: (Math.random() - .5) * 5, z: (Math.random() - .5) * 5, v: .3 + Math.random() * .9, r: new THREE.Vector3(Math.random() * 6, Math.random() * 6, Math.random() * 6) };
+      m.scale.setScalar(.7 + Math.random() * 1.3); m.castShadow = true; scene.add(m); parts.push(m);
+    }
+
+    // --- las fotos reales del negocio, como tarjetas en el espacio ---
+    const carga = new THREE.TextureLoader(); carga.setCrossOrigin('anonymous');
+    const fotos = D.fotos.map((u, k) => {
+      const t = carga.load(u); t.colorSpace = THREE.SRGBColorSpace;
+      const g = new THREE.Group();
+      const marco = new THREE.Mesh(new THREE.BoxGeometry(2.24, 1.6, .03), new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: .8 }));
+      const img = new THREE.Mesh(new THREE.PlaneGeometry(2.1, 1.46), new THREE.MeshBasicMaterial({ map: t, toneMapped: false })); img.position.z = .02;
+      marco.castShadow = true; g.add(marco, img); scene.add(g); return g;
+    });
+
+    const resize = () => { const w = cv.clientWidth, h = cv.clientHeight; rnd.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); };
+    addEventListener('resize', resize); resize();
+    const movil = () => cv.clientWidth < 760;
+    let suave = 0; const reloj = new THREE.Clock();
+    const lerp = (a, b, t) => a + (b - a) * t, cl = (v, a, b) => Math.min(1, Math.max(0, (v - a) / (b - a)));
+    function frame() {
+      const t = reloj.getElapsedTime();
+      suave += (progreso - suave) * (quieto ? 1 : .08);
+      const pos = suave * N, k = Math.min(N - 1, Math.floor(pos)), f = pos - k;
+      const bx = movil() ? 0 : lerp(1.1, -1.2, Math.sin(suave * Math.PI * N * .5) * .5 + .5) * 0 + (movil() ? 0 : -.2);
+      bolsa.position.set(movil() ? 0 : .15, .15 + Math.sin(t * 1.1) * .06 + (movil() ? .6 : 0), 0);
+      bolsa.rotation.y = -.5 + suave * Math.PI * 2.2 + (quieto ? 0 : Math.sin(t * .6) * .05);
+      bolsa.rotation.z = Math.sin(suave * Math.PI * 3) * .12; bolsa.rotation.x = .06 + Math.sin(suave * Math.PI * 2) * .08;
+      const s = movil() ? .8 : 1; bolsa.scale.setScalar(s);
+      parts.forEach((m, i) => { const u = m.userData, a = u.ang + suave * u.v * 4 + t * .05 * u.v;
+        m.position.set(Math.cos(a) * u.rad, u.y + Math.sin(t * .4 + i) * .15 - suave * u.v * 2.5, u.z + Math.sin(a) * 1.2);
+        m.rotation.set(u.r.x + t * .3 * u.v + suave * 6, u.r.y + suave * 4, u.r.z + t * .2); });
+      fotos.forEach((g, i) => {
+        // la foto de la escena actual viene al frente a la derecha; las demas esperan detras
+        const d = i - pos + .5; const foco = Math.max(0, 1 - Math.abs(d) * 1.4);
+        const x = movil() ? lerp(0, 0, foco) : lerp(3.6, 2.15, foco) + d * -.4;
+        const y = movil() ? lerp(-2.6, -2.0, foco) : lerp(1.6 + d * .8, .15, foco);
+        const z = lerp(-3.5, 1.2, foco);
+        g.position.set(x, y, z); g.rotation.set(lerp(.2, -.04, foco), lerp(-.9, -.32, foco) + d * .3, lerp(.15, .02, foco));
+        const sc = (movil() ? .62 : 1) * lerp(.55, 1, foco); g.scale.setScalar(sc);
+        g.visible = foco > .02 || Math.abs(d) < 2.5;
+      });
+      rnd.render(scene, cam); requestAnimationFrame(frame);
+    }
+    frame();
+  } catch (err) { sec.classList.add('sin3d'); }
+}
+</script>
+</body>
+</html>

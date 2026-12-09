@@ -1,0 +1,72 @@
+{
+ "slug": "marques-autos-ponferrada",
+ "sector": "taller",
+ "especialidad": "Chapa y pintura",
+ "nombre": "Marques Autos",
+ "titular": "Marques|Autos",
+ "barrio": "Avenida de Portugal",
+ "ciudad": "Ponferrada",
+ "tipo": "A",
+ "lema": "Taller de chapa y pintura en Ponferrada. Presupuesto claro, acabado de concesionario y el coche te lo devolvemos limpio.",
+ "direccion": "Av. de Portugal, 345, 24403 Ponferrada, León",
+ "telefono": "629 54 46 75",
+ "nota": "4,7",
+ "num_opiniones": 69,
+ "servicios": [
+  {
+   "nombre": "Chapa",
+   "desc": "Golpes en defensa, aleta y puertas.",
+   "palabra": "Chapa"
+  },
+  {
+   "nombre": "Pintura",
+   "desc": "Cabina de pintura y acabado de fábrica.",
+   "palabra": "Pintura"
+  },
+  {
+   "nombre": "Pulido de carrocería",
+   "desc": "Para que vuelva a brillar.",
+   "palabra": "Pulido"
+  },
+  {
+   "nombre": "Presupuesto sin compromiso",
+   "desc": "Claro y sin letra pequeña.",
+   "palabra": "Presupuesto"
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Le di un golpe al coche en defensa y aleta y lo dejaron como si no hubiera pasado nada. Incluso mejor que la pintura original.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Presupuesto claro sin letra pequeña, precio justo y el coche me lo entregaron puntual, incluso antes de lo previsto.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Es el tercer coche que llevo a pintar y el acabado y la seriedad son de primera calidad.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "9:00 a 17:00"
+  },
+  {
+   "dia": "Sábado y domingo",
+   "horas": "Cerrado"
+  }
+ ],
+ "cierre": "¿Le echamos un ojo a tu coche?",
+ "cta": "Pedir cita por WhatsApp",
+ "titulo_servicios": "Chapa y pintura",
+ "whatsapp": "629544675",
+ "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tk67iLrz0waKkJhVyQKC6e4n8b-EzHNsmd0htqYIkPqlJj0EXzq0Ft4wUQHwbbPC2u8Ibwv3aVw2G0VnWtO5-WlcBelIaPbZkt5tNMObhtycAPzhkqVuPgkN9jM7Tzu2e8SyyX",
+ "fotos_escenas": [
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TaoZwqE9xou532Kj5YF3ODYmr4MP99IcxMdOqRcphxwJxhT6TVdyyl2LZ01qDLK0EIIDEJUZwRiWBBSHElnx-zyulr7rVMu_V7DWTmxI8WEaEF9ckGbZJHlFRG8SyNRmVZLxm0SFyQrqfH",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SN8IKBwz_nRLCfdPlfcDvCiPeIZe5XDkWL-qHyqjmJJurbMC-QM6MQEjFnFSFKgYjH4ix_gW1_2u2aRUTh5OnxAX8heiQKuspPzmDg1pb6QO7Tyr7XOth9hWxh802yPMW7v9GXzg",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TxL1pUjcPAhLB2PWzJKHnJTanLRo7aRbtEWpxOl40PR14NSzyfHY9mEqaq3HN2k9uokj9MDpxKMAe0FgkiwjdK4NqUlK-6v1FuPBn80ZoEN_sVhnsTuvgA3Q-MWvtV2-5Xds7_9QCKcixq"
+ ],
+ "fotos_reales": true
+}

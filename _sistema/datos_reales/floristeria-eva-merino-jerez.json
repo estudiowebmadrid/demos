@@ -1,0 +1,75 @@
+{
+ "slug": "floristeria-eva-merino-jerez",
+ "sector": "comercio",
+ "especialidad": "Floristería",
+ "fantasma": "Flores",
+ "nombre": "Floristería Eva Merino",
+ "titular": "Eva|Merino",
+ "barrio": "Merca 80",
+ "ciudad": "Jerez de la Frontera",
+ "tipo": "A",
+ "lema": "Floristería en el centro comercial Merca 80. Ramos con mucho gusto, flores para bodas y plantas para casa.",
+ "direccion": "Av. Cruz Roja, s/n, C.C. Merca 80, 11407 Jerez de la Frontera, Cádiz",
+ "telefono": "652 88 64 00",
+ "nota": "4,7",
+ "num_opiniones": 53,
+ "servicios": [
+  {
+   "nombre": "Ramos",
+   "desc": "Preparados sin prisas, a tu gusto.",
+   "palabra": "Ramos"
+  },
+  {
+   "nombre": "Flores para bodas",
+   "desc": "Te asesoramos de principio a fin.",
+   "palabra": "Bodas"
+  },
+  {
+   "nombre": "Plantas",
+   "desc": "De interior y de exterior.",
+   "palabra": "Plantas"
+  },
+  {
+   "nombre": "Centros y detalles",
+   "desc": "Para cualquier ocasión especial.",
+   "palabra": "Centros"
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Te atienden con mucha amabilidad y te ayudan a elegir sin prisas. Combinan las flores de maravilla y cuidan hasta el último detalle.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Buscábamos quien se encargase de las flores de nuestra boda y, después de hablar con Eva, lo tuvimos clarísimo.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Un trato de categoría y los ramos más bonitos.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "9:30 a 14:00 y 17:00 a 20:00"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "9:30 a 14:00"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "Cerrado"
+  }
+ ],
+ "cierre": "¿Para quién son las flores?",
+ "whatsapp": "652886400",
+ "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QQ-2FNZ47fE2SqcSn8aIyR2PU3yoo8s5c2tj0SWgpo71w-xnJtYG2qluFbYJRzhugF0ZBvxk_wI00dZN4WV_UoCuwQbG8fytw92w0EyNBWwlBdL5W557apUoxmc6ras1Uf1G8-2zxnbB4",
+ "fotos_escenas": [
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QdXb2FNQmcjjl88DQUYAM2UQjrq1-adZzXRFsRz2VQUTQj5pREG2bVyt2aQcXtwE5dsdrBZhpeXvTYfV7RvATeBf5nkVF55TE3H3Nst7_tJLvqc14hQ0IanhRqQ8-LfC0NQ38",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SF-_fR1wBjQ_dMVPD5baJw3Iq6ixINHSHOwc43kfxun5rsnFKFE7jd2rsT4jpt10-sD4CQgfVojElKHSmywGLMNFSHCIyo0aGWPwNhxnkA-pZTqXJG6kiLhO6H3Ihz9aGLDdIo5Q",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QMsqB_Sbg-SI-cXSsZFlLwM3QK6yEmHa_pT8GcSWeLeAusX2oNwo7HaFnIeeB4V_nmR4V_9pj38LtO2A7WazpHw86dJHLSCY85AC3OavtfsaFlyjEGVa0kVISSL4w0kb97swoLM3utj-UK"
+ ],
+ "fotos_reales": true
+}

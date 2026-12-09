@@ -1,0 +1,75 @@
+{
+ "slug": "carpinteria-veta-iroko-baza",
+ "sector": "oficio",
+ "especialidad": "Carpintería",
+ "fantasma": "Madera",
+ "nombre": "Carpintería Veta Iroko",
+ "titular": "Veta|Iroko",
+ "barrio": "calle Bolas",
+ "ciudad": "Baza",
+ "tipo": "B",
+ "lema": "Carpintería en Baza. Muebles a medida, puertas, armarios y cocinas, cuidando el detalle al milímetro.",
+ "direccion": "C. Bolas, 14, 18800 Baza, Granada",
+ "telefono": "671 76 40 65",
+ "nota": "5,0",
+ "num_opiniones": 33,
+ "servicios": [
+  {
+   "nombre": "Muebles a medida",
+   "desc": "Diseñados para tu casa.",
+   "palabra": "Muebles"
+  },
+  {
+   "nombre": "Puertas y ventanas",
+   "desc": "Nuevas y antiguas, bien ajustadas.",
+   "palabra": "Puertas"
+  },
+  {
+   "nombre": "Armarios",
+   "desc": "A medida y empotrados.",
+   "palabra": "Armarios"
+  },
+  {
+   "nombre": "Cocinas",
+   "desc": "De principio a fin.",
+   "palabra": "Cocinas"
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Un maestro carpintero a la antigua usanza. Le pedimos un armario a medida y el nivel de precisión y de calidad fue increíble.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Me ha instalado una puerta de granero para la cueva y la puerta del leñero, y el resultado ha sido impecable.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Me ha arreglado toda la carpintería de una casa antigua: puertas antiguas y nuevas, ventanas... todo perfecto.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a jueves",
+   "horas": "8:00 a 14:00 y 16:00 a 20:00"
+  },
+  {
+   "dia": "Viernes",
+   "horas": "8:00 a 14:00"
+  },
+  {
+   "dia": "Sábado y domingo",
+   "horas": "Cerrado"
+  }
+ ],
+ "cierre": "¿Qué quieres hacer en casa?",
+ "whatsapp": "671764065",
+ "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QWF4gVbyXm2lr4Rovn7oMvDCodCfNfq01c4WbA9hduk8p1lgHB_ncdvYfmogTeYjpikuF3AMDEdr_qS3kCxFa9RXXDemrn17FKpKbVkMyzT4fztUHnDZtL2tSm_u854xhl8sIW7JJVz4ym",
+ "fotos_escenas": [
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QR7JE2GSYHpX3NYVMTh9--wudpl04QCgT_GPEsyVf7hFt3tKc9RjRlkJgtiwFHNcUIt5PaM1YyMo8a7j9yVm74geuA8iaKEj03jJ3ymO5aFicJ49FiKlbBy438tyb18X02ld78zBO7AfxC",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T3NI0O75CGpGtL9YIkMVKxglVk2aOwVAaoL0-MsTtrgBijBkNplJMGooTvwgh043hZlZh-1DcNjvQ65y9gOAF8TVJ8h1oxhKzFQvciDpkCe4lJl-KKcWN29k5d6rTWHuwuoSD8fnA6tCnc",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TWK6C5a8fEUpiJyFd74AtQsukFQZ8qKfY8YTFWvEIh_lKu-tMOfwV2lkR9Z5QeKerGOOsEQypeTnZ4cjFVXTlAhMh6UthZI-Ob6SkWKTzfJ8rgw-yE12zO9vlm9UFC_plSn4LZcJGs5rxv"
+ ],
+ "fotos_reales": true
+}

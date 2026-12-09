@@ -1,0 +1,79 @@
+{
+ "slug": "floristeria-madre-de-dios-jerez",
+ "sector": "comercio",
+ "especialidad": "Floristería",
+ "fantasma": "Flores",
+ "nombre": "Floristería Madre de Dios",
+ "titular": "Madre|de Dios",
+ "barrio": "Plaza Madre de Dios",
+ "ciudad": "Jerez de la Frontera",
+ "tipo": "A",
+ "lema": "Floristería pequeña en la Plaza Madre de Dios. Flores bonitas a buen precio, y abrimos el domingo por la mañana.",
+ "direccion": "Plaza Madre de Dios, C. Diego Fernández Herrera, 11401 Jerez de la Frontera, Cádiz",
+ "telefono": "662 90 72 57",
+ "nota": "4,8",
+ "num_opiniones": 43,
+ "servicios": [
+  {
+   "nombre": "Ramos",
+   "desc": "Como lo pides, a buen precio.",
+   "palabra": "Ramos"
+  },
+  {
+   "nombre": "Rosas",
+   "desc": "Sueltas o en ramo.",
+   "palabra": "Rosas"
+  },
+  {
+   "nombre": "Coronas y centros",
+   "desc": "Para despedir con respeto.",
+   "palabra": "Centros"
+  },
+  {
+   "nombre": "Plantas",
+   "desc": "Para casa y para regalar.",
+   "palabra": "Plantas"
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Es difícil encontrar hoy en día una floristería con flores tan bonitas y a unos precios tan buenos.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Me encanta cómo cada ramo que compro me lo dan como lo he pedido. La mejor floristería que he encontrado en Jerez.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Es pequeña, pero con un personal ejemplar, educados, serviciales y cariñosos.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Martes a viernes",
+   "horas": "9:30 a 14:00 y 17:30 a 20:00"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "9:30 a 14:00"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "10:00 a 13:00"
+  },
+  {
+   "dia": "Lunes",
+   "horas": "Cerrado"
+  }
+ ],
+ "cierre": "¿Para quién son las flores?",
+ "whatsapp": "662907257",
+ "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RrEhpdQKNAlgePADOhoe7Z6HydAxEFkZp9SY50sRjbW87WDH-icqqk-7bPx8KywTdATyfhDGQ2MbMsE3Z79l2TiXP9DQlw5JzjC09bItVjfR8onC7MTo6tkpMZ6ccqG9RfGLxhQQ",
+ "fotos_escenas": [
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q-DgcyGsrB9JftFMIFyGezrR_bGE3Zr1-qeX6z_OZjor7zczo46jw23iOg1OqoV6u8cg0kvhFb6_59WSaTEqwogMBKjIV7KS-wjAL6pupU-cr7Pec4nXr0ILHHQpheLm_6I_mx2g",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SuKntx8p4kc1kmjUcP8C0JMBZxno4OnATYm9DMMQvmkdaTdH21VVS2VDZ4_o8R79W7xX1R8mWSFvI90Cg6T3N0OmZwG2OjCqPTW4Q14s86uFRd1UJgAHNQb89kbaZ9Cq3h_Nhl1fDoFg4",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qt7q6vHxhPSL1nSEGb4WLQVad6b61jvlsZC5KtXi2DwjC7Weuavt4Njw58stQtRU3OQ-yLtQbtsPl9GHYc5FYl-beo-jog0JeZ_G9IAIK2G6CLqscSSNsBFHFOML72ylO6nNNOUPyegSsy"
+ ],
+ "fotos_reales": true
+}

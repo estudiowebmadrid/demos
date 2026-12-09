@@ -1,0 +1,76 @@
+{
+ "slug": "kanguro-expres-talavera",
+ "sector": "oficio",
+ "especialidad": "Mudanzas y portes",
+ "fantasma": "Mudanza",
+ "nombre": "Kanguro Exprés",
+ "titular": "Kanguro|Exprés",
+ "barrio": "Ronda del Cañillo",
+ "ciudad": "Talavera de la Reina",
+ "tipo": "A",
+ "lema": "Mudanzas, portes y trasteros en Talavera de la Reina. Cuidamos tus cosas como un canguro a su cría.",
+ "direccion": "Rda. del Cañillo, 8, 45600 Talavera de la Reina, Toledo",
+ "telefono": "628 37 04 17",
+ "nota": "4,9",
+ "num_opiniones": 512,
+ "servicios": [
+  {
+   "nombre": "Mudanzas",
+   "desc": "De casa, de oficina y con varios destinos.",
+   "palabra": "Mudanza"
+  },
+  {
+   "nombre": "Portes",
+   "desc": "Muebles, electrodomésticos y lo que haga falta.",
+   "palabra": "Portes"
+  },
+  {
+   "nombre": "Almacenaje y trasteros",
+   "desc": "Guarda tus cosas el tiempo que necesites.",
+   "palabra": "Trastero"
+  },
+  {
+   "nombre": "Embalaje",
+   "desc": "Todo bien protegido para que llegue entero.",
+   "palabra": "Embalaje"
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Hicieron una mudanza bastante compleja con varios destinos. Presupuesto ajustado, puntuales y el encargado pendiente en todo momento por WhatsApp.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Fueron a recoger el colchón y la base muy rápido y en un par de días lo tenía en Madrid. Muy bien embalado.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Es la segunda mudanza que hago con ellos y estoy encantada. Repetiré si me vuelvo a mudar.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "8:30 a 20:30"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "8:30 a 16:00"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "Cerrado"
+  }
+ ],
+ "cierre": "¿Cuándo te mudas?",
+ "cta": "Pedir presupuesto por WhatsApp",
+ "whatsapp": "628370417",
+ "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QYv1UCcH4kyeY5GWlIKvrN_yaoj7HBEnMu2TMlwFa8kC6r2lOYt1i1ZodKAvyDZnMFHj1Ci9t1M-YbwZBfe1u1QElFkF9rc-shxm1rqNMIyrL5kW7V-pNFFsN8yx89gf4AiKC-YtiXal3K",
+ "fotos_escenas": [
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T-W8B3gQXBbXZT7AeqqS0cUH7quL1_kBbO7OTDUrhI9UmUlJWM0IthJSv9ND6cP_utvCKOcIB8R_-1am6KT67cbaSQT7t-K7V_RIBjJWoImateWD58i1TYNIsCnGOWYTQ1hec",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SvfuAvXmNdXeFme4A_FbSVKbjL_mrPvM8usStbl6ZSARWyDpnrhcmR57q2mef2uX6dOs5Zs96t4OzrzZ1d8G6rzz59SFaS31B11HM76lCtDVCoAMEh9tyl8yjq5KPMwgLiZGmUtg",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QWZf6b9sqVTEUTUgBBQcGVpe_sniDTZ3RRSGKwoQmoKPXrdYaJRCYySoD4n_cbuSQvjle17kxfsljQGds1nduKH4hnbf8lh5cn2ghbFkwIHC-Fq4SdbVaWiGiUfN5lIKvPNp-ZPw"
+ ],
+ "fotos_reales": true
+}

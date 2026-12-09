@@ -1,0 +1,69 @@
+{
+ "slug": "ferreteria-matias-elche",
+ "sector": "comercio",
+ "especialidad": "Ferretería",
+ "fantasma": "Ferretería",
+ "nombre": "Ferretería Matías",
+ "titular": "Ferretería|Matías",
+ "barrio": "Carrer Fra Pere Balaguer",
+ "ciudad": "Elche",
+ "tipo": "A",
+ "lema": "Ferretería de toda la vida en Elche. Tenemos de todo y te ayudamos a encontrar lo que buscas.",
+ "direccion": "Carrer Fra Pere Balaguer, 36, 03202 Elche, Alicante",
+ "telefono": "610 02 31 07",
+ "nota": "4,6",
+ "num_opiniones": 70,
+ "servicios": [
+  {
+   "nombre": "Tornillería por unidad",
+   "desc": "Te llevas solo lo que necesitas.",
+   "palabra": "Tornillos"
+  },
+  {
+   "nombre": "Herramientas",
+   "desc": "Para casa y para el oficio.",
+   "palabra": "Herramientas"
+  },
+  {
+   "nombre": "Bricolaje",
+   "desc": "Lo que no encuentras en otro sitio.",
+   "palabra": "Bricolaje"
+  },
+  {
+   "nombre": "Asesoramiento",
+   "desc": "Te ayudamos a resolverlo.",
+   "palabra": "Consejo"
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "No encontraba los tubillones en ningún otro sitio y aquí los tenían; además pude comprar por unidad los que necesitaba.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Servicio impecable, buenos precios y calidad excelente. Da gusto entrar a negocios de toda la vida con esta calidez.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Tienen de todo, absolutamente de todo. Le solucionaron a mi marido en cinco minutos un problema de meses.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "9:00 a 14:00 y 17:00 a 20:30"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "9:30 a 14:00"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "Cerrado"
+  }
+ ],
+ "cierre": "¿Qué estás buscando?",
+ "whatsapp": "610023107",
+ "fotos_reales": false
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "kenia-florista-lugo",
+ "sector": "comercio",
+ "especialidad": "Floristería",
+ "fantasma": "Flores",
+ "nombre": "Kenia Florista",
+ "titular": "Kenia|Florista",
+ "barrio": "Rúa Gravador Castro Gil",
+ "ciudad": "Lugo",
+ "tipo": "A",
+ "lema": "Floristería en Lugo. Ramos y centros con flor fresca, también por encargo desde cualquier parte.",
+ "direccion": "Rúa Gravador Castro Gil, 5, 27004 Lugo",
+ "telefono": "628 88 17 70",
+ "nota": "4,7",
+ "num_opiniones": 66,
+ "servicios": [
+  {
+   "nombre": "Ramos",
+   "desc": "Con flor fresca y variada.",
+   "palabra": "Ramos"
+  },
+  {
+   "nombre": "Centros de flores",
+   "desc": "Para celebraciones y despedidas.",
+   "palabra": "Centros"
+  },
+  {
+   "nombre": "Plantas",
+   "desc": "Rosales, orquídeas y más.",
+   "palabra": "Plantas"
+  },
+  {
+   "nombre": "Encargos a distancia",
+   "desc": "Lo pides por teléfono y lo entregamos en Lugo.",
+   "palabra": "Encargos"
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Encargué un ramo desde otra provincia, y el trato y la amabilidad fueron exquisitos. La entrega fue perfecta.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Vanesa capta al momento lo que te gusta y crea composiciones originales, con flor fresca y a un precio inmejorable.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Encargué un ramo de flores variadas, precioso y cuidando cada detalle. Mil gracias.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a jueves",
+   "horas": "10:00 a 14:00"
+  },
+  {
+   "dia": "Viernes",
+   "horas": "10:00 a 14:00 y 16:30 a 19:00"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "10:00 a 13:00"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "Cerrado"
+  }
+ ],
+ "cierre": "¿Para quién son las flores?",
+ "whatsapp": "628881770",
+ "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q6xStz006Hw1zzvR40Fyr_Duj21dejq8w6MmZmIDJqYpWY1WGGnpmFWpTiIBUqSkYFLT3nO9V8OlcE2cOGnD5qVubqYTX2kDtT9_EDw2PNiW8V6u6OR3TKpap1XzeY2ZxLDeE",
+ "fotos_escenas": [
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q9mdkqi3XcGFbvmtQ2ld9be1fCspAM2sFQkRF9imokkl2hjXaMBdwGhkSdPjh-VGaGL3KtVTGhrvd-CsmfF0bYsURWlkr6_jkaoKNffYmaALEOs9fU45dhbvmkEwCnDA50XknVaR9xhNjA",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RasBcelor_Kd0wTNlk2TxubKgqP3GHWhxw5clL7XR9rPBigjNFATgQ2aEGxnGyALguu76GnKCnPPTjuxSC7qvWW8SJKmG4lQ4f8ZUCQXGI05pPu-zPhiI0AfNHeA9KAdzvAsL_mpZCNwVu",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TbqNnTVo9FdHr-6kSMnopLgUVd-862SMIlRcNVBCUl4qAttR_rzG1sXZqA5y039SDVwBxGSHK1yyuhIKdrv__l9NtCrO7NZSQ4Cd4l2s5mJQdRPBGmHGdxf8cb2-TeNIOGvud5"
+ ],
+ "fotos_reales": true
+}

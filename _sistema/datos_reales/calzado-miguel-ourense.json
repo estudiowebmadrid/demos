@@ -1,0 +1,75 @@
+{
+ "slug": "calzado-miguel-ourense",
+ "sector": "oficio",
+ "especialidad": "Reparación de calzado",
+ "fantasma": "Suela",
+ "nombre": "Reparación de Calzado Miguel",
+ "titular": "Calzado|Miguel",
+ "barrio": "junto al Auditorio",
+ "ciudad": "Ourense",
+ "tipo": "A",
+ "lema": "Zapatero de oficio al lado del Auditorio de Ourense. Suelas, ajustes, bolsos y copias de llaves.",
+ "direccion": "Rúa da Canle, 32004 Ourense",
+ "telefono": "646 61 12 67",
+ "nota": "5,0",
+ "num_opiniones": 971,
+ "servicios": [
+  {
+   "nombre": "Suelas y tapas",
+   "desc": "Botas y zapatos que vuelven a andar.",
+   "palabra": "Suelas"
+  },
+  {
+   "nombre": "Ensanchar y ajustar",
+   "desc": "Para el zapato que aprieta.",
+   "palabra": "Ajuste"
+  },
+  {
+   "nombre": "Bolsos, correas y maletas",
+   "desc": "Costuras, hebillas y arreglos.",
+   "palabra": "Bolsos"
+  },
+  {
+   "nombre": "Copias de llaves",
+   "desc": "Al momento, mientras esperas.",
+   "palabra": "Llaves"
+  }
+ ],
+ "opiniones": [
+  {
+   "texto": "Necesitaba unas suelas para unas botas de piel de más de 20 años y han quedado como nuevas. Un trabajo impecable.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Mi madre pudo volver a disfrutar de unos zapatos que le apretaban. Los ensanchó y parecen hechos a medida.",
+   "autor": "Cliente en Google"
+  },
+  {
+   "texto": "Un verdadero maestro de los de antes. Trabajo artesanal de altísima calidad y un trato estupendo.",
+   "autor": "Cliente en Google"
+  }
+ ],
+ "horario": [
+  {
+   "dia": "Lunes a viernes",
+   "horas": "9:30 a 14:00 y 16:00 a 20:30"
+  },
+  {
+   "dia": "Sábado",
+   "horas": "9:30 a 14:00"
+  },
+  {
+   "dia": "Domingo",
+   "horas": "Cerrado"
+  }
+ ],
+ "cierre": "¿Qué te arreglamos?",
+ "whatsapp": "646611267",
+ "foto_hero": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SEQD7XmoDuTctO4nrrBhN2SIeop8u5rc58UnzisN1CAohlgf2iy5763CzbQhOqH3YlDyD1DVobW89h9oXeW-JG6bxA-ryOaimwzX2nUEosiw6wKxKk0t0Jx-cR06MHbxqZr9FGq2yosnP5",
+ "fotos_escenas": [
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SGAbnX7aw9mt7-K2cQ3tk9uBPaMQNYX8Zf2TJ6pbyMweeyGW3w7rC2Td1DcgAlYLv6t_eJ2xf8ZejvN6EngqUpd4TvS6RO58koRizIbla89S1LDgg6KHmMLKfMiCh8kI1ZeMd_",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S6Rqb-r12tiydFgud9XBN73o88U3ZU_3hciSPSAvE3hb96QjiRQS1GQlGhol6GAnNKdIyrEWAhUyhDDevAojAnjkZxeemprarUxniuAKcKrLxVGo7tXNN9Xdsr_cX22D-dL0uWwWs1vrrl",
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QVbFAwjeRzOkRy_KIyjtb-eG9Qdw0hk2qAmKPMYDVR85K3IOMM3cI50fXyK4La_IxZTAW0zmpv0RUc7nExftsQAUL9UXsFQv9iqyyzsmLuW1zVW_L9wjwD5yW6vWwbyiYjBmOjrxiDMh3L"
+ ],
+ "fotos_reales": true
+}
