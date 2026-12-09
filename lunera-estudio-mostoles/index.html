@@ -67,6 +67,7 @@ nav a.call{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
 section.pad{padding:clamp(90px,15vh,180px) 0}
 .kicker{display:inline-block;margin-bottom:22px}
 .big{font-size:clamp(42px,6.4vw,100px)}
+.split .big{font-size:clamp(40px,4.8vw,78px)}
 .lead{color:var(--mut);font-size:clamp(16px,1.35vw,19px);max-width:48ch}
 
 .manif{text-align:center}
@@ -510,7 +511,7 @@ const obj=(B[OBJ]||B.bolsa)();tool.add(obj.g);
 const SC=obj.sc||1;
 function pose(a,b,mob,t){
   const s=(mob?.62:.92)*SC*(1+a*.12+b*.15);tool.scale.setScalar(s);
-  tool.position.set(0,(obj.dy||0)-2.4+a*1.5-b*.05+(RM?0:Math.sin(t*1.1)*.03),0);
+  tool.position.set(0,(obj.dy||0)-2.4+a*1.1-b*.05+(RM?0:Math.sin(t*1.1)*.03),0);
   tool.rotation.y=(.85-a*1.05+b*.15)+mx*.3+(RM?0:t*.05*(1-a));
   tool.rotation.x=(.3-a*.3)+my*.15;
 }
