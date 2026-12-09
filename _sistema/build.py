@@ -168,6 +168,112 @@ TEMAS["comercio"].pop("objeto_foto", None)
 TEMAS["comercio"]["modo"] = "producto"
 
 
+# ---------- Plantilla v2 (estilo Rilova): paletas, objeto 3D y textos por tipo ----------
+import colorsys, hashlib
+
+def _hx(h):
+    h = h.lstrip("#"); return tuple(int(h[i:i+2], 16) for i in (0, 2, 4))
+def _mix(a, b, t):
+    A, Bc = _hx(a), _hx(b); return "#%02X%02X%02X" % tuple(round(A[i] + (Bc[i] - A[i]) * t) for i in range(3))
+def _rgb(h): return ",".join(str(x) for x in _hx(h))
+def _lum(h):
+    r, g, b = (x / 255 for x in _hx(h)); return .2126 * r + .7152 * g + .0722 * b
+
+PALETAS = {
+    "rojo": ("#120B0C", "#FF3131", "#FFB199", "#5A1214"),
+    "azul": ("#0A0F1A", "#3D7BFF", "#9CC1FF", "#14305E"),
+    "ambar": ("#120E09", "#F2A33A", "#F7D79B", "#5A3A12"),
+    "verde": ("#09120D", "#3DDC84", "#B6F2CF", "#124A2C"),
+    "rosa": ("#140A10", "#FF5C93", "#FFC2D6", "#5A1634"),
+    "violeta": ("#0F0B16", "#9B6BFF", "#D6C4FF", "#36206A"),
+    "amarillo": ("#0F0F0B", "#FFD23F", "#FFF0A8", "#4F4310"),
+    "turquesa": ("#081212", "#2EC4B6", "#A8EDE6", "#0F4744"),
+    "coral": ("#140C0A", "#FF7A59", "#FFC9B8", "#5A2416"),
+    "naranja": ("#120C08", "#FF8A1F", "#FFD0A0", "#5A2E0A"),
+    "oro": ("#0E0D0A", "#D9B46A", "#F1DFB2", "#4A3A18"),
+}
+
+def paleta(nombre):
+    bg, acc, acc2, glow = PALETAS[nombre]
+    fg = _mix("#F7F3EE", acc, .05); paper = _mix("#F6F2EC", acc, .05); deep = _mix(bg, "#000000", .35)
+    accdark = acc if _lum(acc) < .45 else _mix(acc, "#000000", .38)
+    return {"bg": bg, "bg2": _mix(bg, "#FFFFFF", .04), "bg3": _mix(bg, "#FFFFFF", .02), "deep": deep, "fg": fg,
+            "mut": _mix(fg, bg, .38), "acc": acc, "acc2": acc2, "onacc": "#111111" if _lum(acc) > .55 else "#FFFFFF",
+            "paper": paper, "ink": bg, "mut2": _mix(bg, paper, .45), "glow": glow, "soft": _mix(fg, bg, .14), "accdark": accdark,
+            "fgrgb": _rgb(fg), "deeprgb": _rgb(deep), "inkrgb": _rgb(bg)}
+
+# (palabras clave en especialidad/nombre, objeto 3D, paletas posibles). Gana la primera que encaje.
+OBJETOS = [
+    (("neumát",), "neumatico", ["amarillo", "azul"]),
+    (("tapicería de coche", "tapiceria de coche", "camper"), "volante", ["azul", "rojo", "naranja"]),
+    (("tapicer",), "sillon", ["oro", "coral", "violeta"]),
+    (("calzado", "zapat"), "suela", ["ambar", "naranja"]),
+    (("mudanza", "porte"), "caja", ["verde", "naranja"]),
+    (("armario", "montaje", "mueble"), "armario", ["oro", "ambar"]),
+    (("carpinter", "ebanist", "madera"), "madera", ["ambar", "verde"]),
+    (("florist", "floral", "vivero"), "flor", ["rosa", "violeta", "coral"]),
+    (("ferreter", "cerrajer", "tornill"), "tornillo", ["amarillo", "naranja"]),
+    (("telas", "tejid", "mercer"), "rollo", ["coral", "violeta", "turquesa"]),
+    (("costura", "arreglos"), "bobina", ["rosa", "coral"]),
+]
+OBJ_SECTOR = {"taller": ("disco", ["rojo", "naranja", "azul"]), "reformas": ("rodillo", ["naranja", "turquesa", "amarillo"]),
+              "oficio": ("tornillo", ["ambar", "azul"]), "comercio": ("bolsa", ["coral", "verde", "oro"]),
+              "restaurante": ("cuenco", ["naranja", "oro", "verde"]), "barberia": ("poste", ["oro", "rojo"]),
+              "tatuaje": ("gota", ["rojo", "turquesa", "violeta"]), "estetica": ("esmalte", ["rosa", "violeta", "coral"]),
+              "gimnasio": ("pesa", ["azul", "amarillo"]), "clinica": ("orbes", ["turquesa", "azul"])}
+
+TIPO = {"taller": "cita", "reformas": "obra", "oficio": "obra", "comercio": "tienda", "restaurante": "mesa",
+        "barberia": "persona", "tatuaje": "persona", "estetica": "persona", "gimnasio": "persona", "clinica": "persona"}
+PASOS = {
+    "cita": (("Claro", "y sin sorpresas"), "Cuatro pasos y ni una sorpresa en la factura.",
+             [("Nos escribes", "Por WhatsApp o por teléfono, cuando te venga bien."), ("Revisamos", "Miramos el coche y te decimos qué necesita de verdad."),
+              ("Presupuesto", "Sabes el precio antes de empezar."), ("Entrega", "Te avisamos en cuanto está listo.")]),
+    "obra": (("Hecho", "a tu medida"), "Del primer mensaje al trabajo terminado, sin líos.",
+             [("Nos cuentas", "Por WhatsApp, con una foto si quieres, nos dices qué necesitas."), ("Lo vemos", "Valoramos el trabajo y te aconsejamos la mejor opción."),
+              ("Presupuesto", "Sabes el precio y el plazo antes de empezar."), ("Manos a la obra", "Hacemos el trabajo con cuidado y te lo dejamos listo.")]),
+    "tienda": (("Trato", "de los de siempre"), "Como en las tiendas de toda la vida, pero también por WhatsApp.",
+               [("Pásate o escríbenos", "En la tienda o por WhatsApp, como te venga mejor."), ("Te asesoramos", "Te ayudamos a elegir lo que necesitas."),
+                ("Lo preparamos", "Si es un encargo, lo dejamos listo para cuando quieras."), ("Te lo llevas", "Recoges en la tienda sin esperas.")]),
+    "mesa": (("Mesa", "sin complicaciones"), "Reservar es tan fácil como mandar un mensaje.",
+             [("Reservas", "Por WhatsApp o por teléfono."), ("Te esperamos", "Tu mesa lista a la hora que nos digas."),
+              ("Comes a gusto", "Cocina de verdad, sin prisas."), ("Vuelves", "Eso dicen las opiniones.")]),
+    "persona": (("A tu", "manera"), "Te escuchamos antes de empezar.",
+                [("Pides cita", "Por WhatsApp o por teléfono."), ("Te asesoramos", "Hablamos de lo que quieres antes de empezar."),
+                 ("Manos a la obra", "Con calma y cuidando el detalle."), ("Sales contento", "Y si no, nos lo dices.")]),
+}
+FORM = {"cita": (("Pide tu", "cita"), "Cuéntanos qué necesita el coche y te contestamos por WhatsApp con hueco y presupuesto.", "Servicio", "Marca, modelo y qué le pasa..."),
+        "obra": (("Pide", "presupuesto"), "Cuéntanos qué necesitas y te contestamos por WhatsApp con precio y plazo.", "Qué necesitas", "Medidas, fotos que nos puedas mandar, cuándo lo necesitas..."),
+        "tienda": (("Haz tu", "encargo"), "Escríbenos qué buscas y te decimos si lo tenemos o te lo preparamos.", "Qué buscas", "Qué necesitas y para cuándo..."),
+        "mesa": (("Reserva", "mesa"), "Dinos día, hora y cuántos sois y te confirmamos por WhatsApp.", "Motivo", "Día, hora y número de personas..."),
+        "persona": (("Pide tu", "cita"), "Dinos qué quieres y cuándo te viene bien y te confirmamos por WhatsApp.", "Servicio", "Qué quieres y qué días te vienen bien...")}
+VERBO = {"cita": "pido cita", "obra": "pido presupuesto", "tienda": "hago un encargo", "mesa": "reservo", "persona": "pido cita"}
+
+
+def extras_v2(datos, tema):
+    clave = ((datos.get("especialidad") or "") + " " + datos.get("nombre", "")).lower()
+    obj, pals = OBJ_SECTOR.get(datos["sector"], ("bolsa", ["coral"]))
+    for kws, o, ps in OBJETOS:
+        if any(k in clave for k in kws):
+            obj, pals = o, ps
+            break
+    obj = datos.get("objeto3d") or obj
+    h = int(hashlib.md5(datos["slug"].encode()).hexdigest(), 16)
+    pal = paleta(datos.get("paleta") or pals[h % len(pals)])
+    tipo = TIPO.get(datos["sector"], "obra")
+    pt, pl, pasos = PASOS[tipo]
+    ft, flead, fcampo, fph = FORM[tipo]
+    horas = "; ".join(f"{x['dia']}: {x['horas']}" for x in datos.get("horario", []))
+    servs = ", ".join(s["nombre"].lower() for s in datos.get("servicios", []))
+    faq = [("¿Dónde estáis?", datos["direccion"] + "."), ("¿Qué horario tenéis?", horas + "."),
+           ("¿Qué hacéis?", servs[:1].upper() + servs[1:] + "."),
+           (f"¿Cómo {VERBO[tipo]}?", f"Por WhatsApp o llamando al {datos['telefono']}, o con el formulario de esta página.")]
+    partes = (datos.get("titular") or datos["nombre"]).split("|")
+    genericas = ("tapicería", "floristería", "carpintería", "ferretería", "neumáticos", "calzado", "talleres", "taller", "reformas", "barbería", "tejidos", "cerrajería")
+    huge = partes[1] if len(partes) > 1 and partes[0].lower() in genericas else partes[0]
+    return {"pal": pal, "objeto": obj, "pasos_titulo": pt, "pasos_lead": pl, "pasos": pasos, "form_titulo": ft, "form_lead": flead,
+            "form_campo": fcampo, "form_placeholder": fph, "faq": faq, "huge": huge, "huge_vw": round(min(13, 120 / max(len(huge), 4)), 1)}
+
+
 def url_foto(f: str, w: int, h: int, q: int) -> str:
     """Admite: id de Unsplash, URL de Google (googleusercontent) o ruta local relativa a la demo."""
     f = str(f)
@@ -197,6 +303,8 @@ def construir(ruta_json: Path, env: Environment) -> Path:
         "tema": tema,
         "wa_link": f"https://wa.me/{wa}?text=" + quote_plus(f"Hola, os escribo desde la web de {datos['nombre']}") if wa else None,
         "mapa": "https://www.google.com/maps?q=" + quote_plus(datos["direccion"]) + "&output=embed",
+        "wa_num": wa,
+        **extras_v2(datos, tema),
         "tel_link": "tel:+" + ("34" + solo_digitos(datos["telefono"]) if not solo_digitos(datos["telefono"]).startswith("34") else solo_digitos(datos["telefono"])),
     }
     html = env.get_template("plantilla.html").render(**contexto)
